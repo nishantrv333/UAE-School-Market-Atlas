@@ -1,0 +1,26 @@
+run_at,source,step,rows,mode,seconds,note
+2026-12-09 15:31:46,KHDA open data,download xlsx,1,cached,0.22,host not reachable from this run; used the Nov 2025 release saved on 9 Dec 2026
+2026-12-09 15:31:55,KHDA open data,parse schools,226,file,8.94,3 coordinates repaired
+2026-12-09 15:31:55,KHDA open data,parse enrolment (wide to long),2606,file,8.94,
+2026-12-09 15:31:55,KHDA open data,parse ratings,1939,file,8.94,
+2026-12-09 15:31:55,KHDA open data,parse 14 fee sheets,2037,file,8.94,458 fee rows unmatched to a current school
+2026-12-09 15:31:55,DLD open data,GET market_yearly.csv,17,live,0.15,
+2026-12-09 15:31:55,DLD open data,GET market_monthly.csv,120,live,0.32,
+2026-12-09 15:31:55,DLD open data,GET communities.csv,108,live,0.33,
+2026-12-09 15:31:56,DLD open data,GET community_yearly.csv,1350,live,0.33,
+2026-12-09 15:31:56,DLD open data,GET rents_by_community.csv,99,live,0.34,
+2026-12-09 15:31:56,DLD open data,GET community_bedrooms.csv,408,live,0.3,
+2026-12-09 15:31:57,DLD open data,GET projects.csv,690,live,0.33,
+2026-12-09 15:31:57,DLD open data,communities -> zones,108,file,0.05,data through 2026-12-04
+2026-12-09 15:31:57,DLD open data,project registry -> pipeline,690,file,0.05,"495 active projects, 264,630 units not yet handed over (44 projects past their registered completion date)"
+2026-12-09 15:31:57,World Bank API,GET indicator SP.POP.TOTL,16,cached,0.2,host not reachable from this run; replayed the saved API response of 9 Dec 2026
+2026-12-09 15:31:57,World Bank API,GET indicator SP.POP.0014.TO,16,cached,0.03,host not reachable from this run; replayed the saved API response of 9 Dec 2026
+2026-12-09 15:31:57,World Bank API,GET indicator NY.GDP.PCAP.CD,15,cached,0.03,host not reachable from this run; replayed the saved API response of 9 Dec 2026
+2026-12-09 15:31:58,IMF DataMapper API,GET NGDP_RPCH/ARE,52,cached,0.28,host not reachable from this run; replayed the saved API response of 9 Dec 2026
+2026-12-09 15:31:58,IMF DataMapper API,GET LP/ARE,52,cached,0.28,host not reachable from this run; replayed the saved API response of 9 Dec 2026
+2026-12-09 15:31:58,ADREC API,market headline,6,cached,0.0,API response of 2026-12-09 (endpoint needs the dashboard session token)
+2026-12-09 15:31:58,Curated public records,load 6 files,71,file,0.02,"KHDA releases, DDSE/DHA population, new schools, deal log, market events"
+2026-12-09 15:31:58,DuckDB,load tables + build views,29,file,0.32,"20 tables, 9 views in atlas.duckdb"
+2026-12-09 15:31:58,Forecast,backtest 3 models + scenarios,5,model,0.02,"base case = Drift (average growth) (5.38% a year); backtest MAPE Damped trend: 13.9%, Naive (last year): 17.6%, Drift (average growth): 7.0%"
+2026-12-09 15:31:58,Signals,evaluate rules,11,model,0.05,
+2026-12-09 15:31:58,Data quality,run tests,32,model,0.08,"30 pass, 2 warn, 0 fail"

@@ -1,0 +1,45 @@
+{
+ "provider": "ADREC (Abu Dhabi Real Estate Centre) market-intelligence API via Firecrawl Alexandria adrec-gov-ae/real-estate/market_headline",
+ "fetched": "2026-12-09",
+ "dashboard_url": "https://adrec.gov.ae/en/property_and_index/adrec-dashboard",
+ "source_urls": [
+  "https://adrec.gov.ae/api/feature/MarketPerformance/AdrecStatistics",
+  "https://www.dari.ae/api/quanta/adrec/sale-price-index?propertyType=apartment&language=en",
+  "https://www.dari.ae/api/quanta/adrec/sale-price-index?propertyType=villa&language=en"
+ ],
+ "data": {
+  "currency": "AED",
+  "rent_price_index": {
+   "apartment": {
+    "index_value": 108.0054,
+    "yoy_change": 6.6422
+   },
+   "villa": {
+    "index_value": 105.1357,
+    "yoy_change": 3.0405
+   }
+  },
+  "rented_residential_units": 233546,
+  "rented_residential_units_yoy_change": 0.014,
+  "sale_price_index": {
+   "apartment": {
+    "index_value": 160.5645,
+    "yoy_change": 19.7214
+   },
+   "villa": {
+    "index_value": 177.4353,
+    "yoy_change": 14.8136
+   }
+  },
+  "transaction_value_aed": 221572892197.44,
+  "transaction_value_yoy_change": 0.5784,
+  "transaction_volume": 50314,
+  "transaction_volume_yoy_change": 0.2146,
+  "year_to_date": {
+   "fdi_value_aed": 32475070730.98,
+   "mortgage_value_aed": 58039916780.15,
+   "sale_value_aed": 146674408014,
+   "transaction_value_aed": 211459511743.39
+  }
+ }
+}

@@ -1,0 +1,33 @@
+test_id,area,test,result,observed,rule,note
+K01,KHDA,Schools in file vs KHDA's 2024/25 count,PASS,226 vs 227,within 2,The open-data file lists current schools only
+K02,KHDA,School-level enrolment sums to KHDA's total (2023/24),PASS,99.79%,99.5-100.5%,
+K03,KHDA,School-level enrolment sums to KHDA's total (2024/25),PASS,99.98%,99.5-100.5%,
+K04,KHDA,No zero or negative enrolment,PASS,0,0 rows,
+K05,KHDA,School IDs unique,PASS,0,0 duplicates,
+K06,KHDA,School coordinates inside Dubai after repair,PASS,226/226,all,2 swapped lat/lng; 1 filled from location median
+K07,KHDA,Every school assigned to a planning zone,PASS,0,0 unassigned,
+K08,KHDA,Ratings use KHDA's six-point scale only,PASS,0,0 other values,Case variants such as 'Very Good' were standardised
+K09,KHDA,2024/25 fees matched to schools,PASS,214/226,>= 90%,"Names matched exactly, after removing legal suffixes, fuzzily (>=0.86) or by override"
+K10,KHDA,Top-grade fee >= entry fee,PASS,100.0%,>= 99%,
+K11,KHDA,Year-on-year fee change between -10% and +15%,WARN,36 of 1072,<= 3% of school-years,"Outliers usually mean a renamed school matched to the wrong row, or a new grade structure"
+K12,KHDA,Enrolment more than doubling in a year (schools with 200+ students),WARN,33,"<= 5, reviewed",New schools ramping up are expected
+K13,KHDA,Nord Anglia's two Dubai schools found,PASS,2,2,
+D01,DLD,Real estate files pulled live this run,PASS,7/7 live,all live,
+D02,DLD,Real estate data no older than 14 days,PASS,5 days (to 2026-12-04),<= 14 days,
+D03,DLD,Every DLD community mapped to a zone,PASS,0,0 unmapped,
+D04,DLD,Pipeline units mapped to a zone,PASS,100.0%,>= 98%,88 active projects mapped from the address because the community field was blank
+D05,DLD,Active projects with a completion date,PASS,27 undated,<= 30,
+D06,DLD,Build progress between 0 and 100%,PASS,0,0 rows,
+D07,DLD,Community sales add up to the market's last 12 months,PASS,87.9%,80-100%,The gap is small communities below the publishing threshold
+M01,Macro,World Bank population series complete 2010-2024,PASS,15,15 years,
+M02,Macro,IMF projections reach 2030,PASS,2031,>= 2030,
+M03,Population,Age groups add up to the published total (2021),PASS,"3,478,300 vs 3,478,300",exact,
+M04,Population,Age groups add up to the published total (2025),PASS,"4,580,300 vs 4,580,300",exact,
+M05,Macro,World Bank and IMF UAE population agree (2024),PASS,-2.7%,within 5%,
+C01,Deals,Deal IDs unique and stages valid,PASS,26,"unique, Announced/Completed",
+C02,Lineage,Every typed-in record carries a source URL,PASS,0,0 missing,
+C03,Supply,New schools 2026-27 match KHDA's count of 7,PASS,7,7,
+F01,Forecast,Chosen model beats the naive forecast in the backtest,PASS,7.0% vs 17.6%,lower error,
+F02,Forecast,Scenarios ordered low <= base <= high,PASS,5 years,every year,
+F03,Screen,16 zones scored 0-100 and weights sum to 100,PASS,"16 zones, 27.3-77.0","16 zones, 0-100",
+F04,Screen,Premium enrolment agrees across two views,PASS,"98,306 vs 98,306",exact,

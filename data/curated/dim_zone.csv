@@ -1,0 +1,18 @@
+zone_id,zone_name,short_name,lat,lng
+Z01,"Al Barsha South, JVC & Arjan",Al Barsha South/JVC,25.065,55.215
+Z02,"Sports City, Motor City & Damac Hills",Sports City/Motor City,25.035,55.245
+Z03,"Marina, JLT, Palm & Emirates Hills",Marina/Emirates Hills,25.065,55.158
+Z04,"Al Barsha, Al Sufouh & Dubai Hills",Al Barsha/Dubai Hills,25.105,55.215
+Z05,"Jumeirah, Umm Suqeim & Al Quoz",Jumeirah/Umm Suqeim,25.165,55.235
+Z06,"Downtown, Business Bay & Al Wasl",Downtown/Business Bay,25.2,55.268
+Z07,"Oud Metha, Healthcare City & Al Jaddaf",Oud Metha/Al Jaddaf,25.228,55.322
+Z08,"Deira, Bur Dubai & Karama",Deira/Bur Dubai,25.262,55.3
+Z09,"Al Qusais, Al Nahda & Muhaisnah",Al Qusais/Muhaisnah,25.278,55.385
+Z10,"Mirdif, Al Warqa & Al Mizhar",Mirdif/Al Warqa,25.215,55.435
+Z11,"Silicon Oasis, Academic City & International City",Silicon Oasis/Academic City,25.125,55.385
+Z12,"Meydan, MBR City & Nad Al Sheba",Meydan/Nad Al Sheba,25.16,55.315
+Z13,"Arabian Ranches, Mudon, Majan & Al Barari",Arabian Ranches/Mudon,25.06,55.295
+Z14,"Town Square, Damac Lagoons & Al Yelayiss",Town Square/Damac Lagoons,25.0,55.29
+Z15,"Jebel Ali, Al Furjan & Discovery Gardens",Al Furjan/Jebel Ali,25.025,55.14
+Z16,"Dubai South, Expo City & DIP",Dubai South/Expo City,24.95,55.18
+Z99,Outside core city (Hatta),Hatta,24.8,56.12

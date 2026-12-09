@@ -1,0 +1,691 @@
+project_no,project,developer,status,build_progress_pct,completion_date,completion_year,total_units,community,zone_id,zone_via,in_pipeline,overdue,psf_median,offplan_share
+3073,Azizi Venice 14,Azizi Developments L.L.C,Active,30.29,2026-05-30,2026.0,3438,Dubai World Central,Z16,community,True,True,1647.04,100.0
+4102,Binghatti Vintage,Binghatti Developers Fze,Active,10.6,2027-03-31,2027.0,1572,Majan,Z13,community,True,False,1859.66,100.0
+3226,Damac Lagoons - Valencia,Island Oasis Properties,Active,5.21,2028-02-28,2028.0,1558,DAMAC Lagoons,Z14,community,True,False,1754.11,100.0
+4321,Maybach Six,Binghatti Developers Fze,Active,17.46,2027-08-31,2027.0,1878,Meydan Racecourse Community,Z12,community,True,False,3599.82,100.0
+4327,Binghatti Skyterraces,Binghatti Developers Fze,Active,6.99,2027-10-31,2027.0,1886,Motor City,Z02,community,True,False,1735.71,100.0
+3474,Azizi Venice 6,Azizi Developments L.L.C,Active,27.42,2027-12-31,2027.0,2965,Dubai World Central,Z16,community,True,False,2029.93,100.0
+4393,Binghatti Skyflame 1,Binghatti Developers Fze,Active,15.27,2027-12-31,2027.0,1407,Majan,Z13,community,True,False,1390.25,100.0
+2956,Azizi Venice 7,Azizi Developments L.L.C,Active,29.19,2026-01-28,2026.0,2277,Dubai World Central,Z16,community,True,True,1853.93,100.0
+3741,Azizi Venice 15,Azizi Developments L.L.C,Active,3.29,2027-05-30,2027.0,1855,Dubai World Central,Z16,community,True,False,1717.06,100.0
+4079,Azizi Milan Heights,Azizi Developments L.L.C,Active,0.0,2028-09-08,2028.0,2852,City Of Arabia,Z13,community,True,False,1754.61,100.0
+4338,Serenz by Danube,Danube Properties Development L.L.C,Active,4.0,2029-12-31,2029.0,1227,Jumeirah Village Circle,Z01,community,True,False,2274.69,99.9
+3204,Damac Lagoons - Lagoon Views 13,Island Oasis Properties,Active,5.96,2027-12-31,2027.0,1509,DAMAC Lagoons,Z14,community,True,False,1811.04,100.0
+4104,Binghatti Titania,Binghatti Developers Fze,Active,14.7,2027-02-28,2027.0,789,Majan,Z13,community,True,False,1752.38,100.0
+4198,Creek Bay,Dubai Creek Harbour L.L.C,Active,0.62,2030-04-30,2030.0,766,Dubai Creek Harbour,Z07,community,True,False,2737.52,100.0
+4081,Breez by Danube,Danube Properties Development L.L.C,Active,0.68,2029-06-30,2029.0,1199,Dubai Maritime City,Z08,community,True,False,3492.42,100.0
+3297,Azizi Venice 13,Azizi Developments L.L.C,Active,45.87,2027-09-16,2027.0,1888,Dubai World Central,Z16,community,True,False,1673.57,100.0
+4328,Sobha Central,Sobha L.L.C,Active,2.38,2031-12-31,2031.0,2169,DMCC-EZ2,Z15,community,True,False,3225.01,100.0
+3318,Azizi Venice 12,Azizi Developments L.L.C,Active,21.62,2027-09-25,2027.0,1428,Dubai World Central,Z16,community,True,False,1684.18,100.0
+4116,Eltiera Views,Ellington Pcfc Developers L.L.C,Active,0.0,2029-12-31,2029.0,1185,Jumeirah Islands,Z03,community,True,False,2508.9,100.0
+4500,Raw District by Imtiaz R,Imtiaz Ja Real Estate Development L.L.C,Active,0.0,2029-12-15,2029.0,672,Down Town Jabal Ali,Z15,community,True,False,1759.74,100.0
+4526,Raw District 2 by Imtiaz,Imtiaz Ja Real Estate Development L.L.C,Active,0.0,2029-12-01,2029.0,778,Down Town Jabal Ali,Z15,community,True,False,1776.0,100.0
+4210,Hado by Beyond,Sandy Shores Real Estate L.L.C S.O.C,Active,0.01,2029-06-30,2029.0,692,Palm Deira,Z08,community,True,False,3152.55,100.0
+4064,Damac District,Damac Crescent Properties,Active,4.07,2029-03-30,2029.0,1139,DAMAC HILLS,Z02,community,True,False,1808.24,100.0
+4456,Lunaya,Lunaya Zaya Real Estate Development L.L.C S.O.C,Active,4.06,2029-03-31,2029.0,910,,Z15,area from address,True,False,2357.33,99.8
+4166,Shahrukhz by Danube,Danube Properties Development L.L.C,Active,1.86,2029-06-30,2029.0,662,Sufouh Gardens,Z04,community,True,False,,100.0
+4498,Raw District by Imtiaz Cr,Imtiaz Ja Real Estate Development L.L.C,Active,0.0,2029-12-15,2029.0,610,Down Town Jabal Ali,Z15,community,True,False,1767.54,99.8
+2955,Azizi Venice 10,Azizi Developments L.L.C,Active,36.27,,,1264,Dubai World Central,Z16,community,True,False,1707.33,100.0
+4185,Grand Polo - Equiterra,Emaar Development P.J.S.C.,Active,0.83,2029-08-31,2029.0,547,,Z16,area from address,True,False,2254.26,93.3
+4247,Binghatti Cullinan,Binghatti Developers Fze,Active,18.26,2027-06-30,2027.0,652,Sama Al Jadaf,Z07,community,True,False,2194.99,100.0
+3835,Sierra by Iman,Iman Developers L.L.C,Active,3.74,2029-06-30,2029.0,598,Motor City,Z02,community,True,False,1679.78,100.0
+3435,Skyvue,Sobha L.L.C,Active,16.14,2030-03-31,2030.0,2738,,Z12,area from address,True,False,2995.03,100.0
+3205,Samana Boulevard Heights,Samana International Real Estate Development L.L.C,Active,6.62,2028-12-31,2028.0,541,Dubai Land Residence Complex,Z13,community,True,False,1618.03,100.0
+4346,The Meriva Collection,Crestarc Developers L.L.C,Active,0.1,2031-12-31,2031.0,939,Palm Deira,Z08,community,True,False,3447.51,100.0
+3239,Azizi Venice 11,Azizi Developments L.L.C,Active,25.92,2027-08-30,2027.0,1094,Dubai World Central,Z16,community,True,False,1668.11,100.0
+4399,Binghatti Skyflame 2,Binghatti Developers Fze,Active,12.2,2027-12-31,2027.0,801,Majan,Z13,community,True,False,1402.97,100.0
+4367,Terra Woods,Dwtc Emaar L.L.C,Active,0.08,2030-03-31,2030.0,824,EXPO CITY,Z16,community,True,False,2194.37,100.0
+4244,Damac Islands 2 - Bahamas 2,Damac Prime Development L.L.C,Active,0.33,2030-06-30,2030.0,666,,Z14,area from address,True,False,1821.93,100.0
+3661,Damac Riverside Views - Azure 2,Damac Mry Investment L.L.C,Active,5.8,2029-03-31,2029.0,720,,Z16,area from address,True,False,1450.73,100.0
+4243,Damac Islands 2 - Bahamas 1,Damac Prime Development L.L.C,Active,0.33,2030-06-30,2030.0,544,,Z14,area from address,True,False,1821.93,96.5
+4225,Creek Haven,Dubai Creek Harbour L.L.C,Active,0.87,2030-03-31,2030.0,594,Dubai Creek Harbour,Z07,community,True,False,2688.73,100.0
+4448,Valia,Dubai Creek Harbour L.L.C,Active,0.0,2030-08-31,2030.0,492,Dubai Creek Harbour,Z07,community,True,False,2581.04,100.0
+4292,Damac Islands 2 - Cuba,Damac Prime Development L.L.C,Active,0.18,2030-06-30,2030.0,541,,Z14,area from address,True,False,1771.61,100.0
+4291,Damac Islands 2 - Bermuda,Damac Prime Development L.L.C,Active,0.22,2030-06-30,2030.0,469,,Z14,area from address,True,False,1811.89,98.9
+4035,Windsor House,Ellington Sb Development L.L.C,Active,3.08,2029-07-31,2029.0,424,Dubai South Residential District,Z16,community,True,False,1458.92,100.0
+3585,Binghatti Aquarise,Binghatti Developers Fze,Active,28.0,2026-10-31,2026.0,1592,Business Bay,Z06,community,True,True,2595.16,100.0
+3510,Arian by Azizi,Azizi Developments L.L.C,Active,2.0,2028-01-16,2028.0,629,Down Town Jabal Ali,Z15,community,True,False,1641.1,100.0
+4300,Windsor House II,Ellington Properties Development L.L.C,Active,0.6,2029-07-31,2029.0,424,Dubai South Residential District,Z16,community,True,False,1541.33,100.0
+4263,Damac Islands 2 - Tahiti 2,Damac Prime Development L.L.C,Active,0.32,2030-06-30,2030.0,484,,Z14,area from address,True,False,1821.93,100.0
+3552,Binghatti Amberhall,Binghatti Developers Fze,Active,70.01,2026-02-28,2026.0,710,Jumeirah Village Circle,Z01,community,True,True,1695.2,100.0
+4042,Sobha Central Phase II,Sobha L.L.C,Active,6.42,2030-06-30,2030.0,2143,DMCC-EZ2,Z15,community,True,False,2970.0,100.0
+4162,Grand Polo - Equiterra 2,Emaar Development P.J.S.C.,Active,3.65,2029-07-31,2029.0,384,,Z16,area from address,True,False,2102.52,100.0
+4240,Salva the Heights,Emaar Development P.J.S.C.,Active,0.5,2030-07-31,2030.0,483,,Z14,area from address,True,False,,0.0
+4160,Terra Gardens,Dwtc Emaar L.L.C,Active,3.62,2029-10-31,2029.0,561,Dubai World Central,Z16,community,True,False,2110.18,100.0
+3838,Aspirz by Danube,Danube Properties Development L.L.C,Active,8.62,2028-12-31,2028.0,706,Dubai Sports City,Z02,community,True,False,2215.57,100.0
+4139,Ellington Sands I,Ellington Properties Development L.L.C,Active,0.37,2028-12-31,2028.0,471,Palm Deira,Z08,community,True,False,2771.31,100.0
+4296,Damac Islands 2 - Maui,Damac Prime Development L.L.C,Active,0.18,2030-06-30,2030.0,434,,Z14,area from address,True,False,1872.25,100.0
+4485,The Woods,Sobha L.L.C,Active,0.0,2030-12-30,2030.0,1267,,Z14,area from address,True,False,1929.99,100.0
+4238,Serro 2 the Heights,Emaar Development P.J.S.C.,Active,0.5,2030-05-31,2030.0,397,,Z14,area from address,True,False,,0.0
+4140,Ellington Sands II,Ellington Properties Development L.L.C,Active,0.38,2028-12-31,2028.0,460,Palm Deira,Z08,community,True,False,2800.39,100.0
+3713,Sobha Central Phase I,Sobha L.L.C,Active,7.08,2030-06-30,2030.0,2383,DMCC-EZ2,Z15,community,True,False,2835.0,100.0
+3480,Skyhills Astra by HRE,Hre Real Estate Development L.L.C,Active,50.63,2028-06-30,2028.0,1911,Dubai Science Park,Z01,community,True,False,1760.13,100.0
+3043,Beach Oasis 2,Azizi Developments L.L.C,Active,57.01,2026-04-30,2026.0,704,Dubai Studio City,Z02,community,True,True,1546.63,100.0
+3662,Azizi Milan 20,Azizi Developments L.L.C,Active,0.0,2027-04-30,2027.0,741,City Of Arabia,Z13,community,True,False,1605.58,100.0
+2829,Azizi Venice 9,Azizi Developments L.L.C,Active,53.97,,,778,Dubai World Central,Z16,community,True,False,1880.81,100.0
+4050,Kanyon by Beyond,Cobia Real Estate Development L.L.C,Active,4.14,2028-09-30,2028.0,412,Dubai Maritime City,Z08,community,True,False,2892.66,100.0
+4017,Franck Muller Yachting,London Gate Real Estate Development L.L.C,Active,1.45,2028-07-29,2028.0,585,Dubai Maritime City,Z08,community,True,False,2579.53,100.0
+3656,Azizi Milan 30,Azizi Developments L.L.C,Active,0.0,2027-04-04,2027.0,780,City Of Arabia,Z13,community,True,False,1650.77,100.0
+4186,Grand Polo - Equestra,Emaar Development P.J.S.C.,Active,2.64,2029-08-31,2029.0,361,,Z16,area from address,True,False,2323.76,92.2
+4211,Boulevard Park 2,Jag Development L.L.C,Active,0.0,2029-11-30,2029.0,555,Wasl Gate,Z15,community,True,False,1699.74,100.0
+4294,Damac Islands 2 - Barbados 1,Damac Prime Development L.L.C,Active,0.18,2030-06-30,2030.0,382,,Z14,area from address,True,False,1821.93,100.0
+3871,Samana Barari Heights,Samana International Real Estate Development L.L.C,Active,5.71,2028-10-31,2028.0,737,Majan,Z13,community,True,False,1822.28,100.0
+4177,THE Edit at D3,Dhre 2 Bts L.L.C,Active,0.24,2030-01-31,2030.0,557,Business Park,Z06,community,True,False,3304.87,100.0
+4175,Vista by Vision,Clear Vision Real Estate Development L.L.C,Active,12.2,2027-09-01,2027.0,328,International Media Production Zone,Z02,community,True,False,1248.1,100.0
+3357,Empire Lakeviews,Empire Crown Real Estate Development L.L.C,Active,2.05,2028-06-24,2028.0,634,Liwan1,Z13,community,True,False,1636.87,100.0
+4143,HQ by Rove,Irth Urban Development L.L.C,Active,0.7,2029-03-31,2029.0,414,Business Bay,Z06,community,True,False,,100.0
+3465,Reportage Hills,Reportage Prime Properties L.L.C,Active,0.39,2028-06-30,2028.0,905,,Z14,area from address,True,False,1438.04,100.0
+4529,Arancia Yards 2 by Beyond,Peninsula Altera Real Estate Development L.L.C,Active,0.0,2029-01-30,2029.0,380,City Of Arabia,Z13,community,True,False,1786.02,100.0
+4105,Binghatti Hillcrest,Binghatti Developers Fze,Active,60.0,2026-12-31,2026.0,396,Arjan,Z01,community,True,False,2240.24,100.0
+3702,Marquis One,Marquis Home Developer L.L.C,Active,0.29,2028-12-31,2028.0,489,Arjan,Z01,community,True,False,1690.53,100.0
+4159,Greenfield by Samana Developers,Samana Platinum Real Estate Development L.L.C,Active,3.17,2028-10-31,2028.0,310,International City Phase 3,Z11,community,True,False,1415.08,100.0
+3066,Binghatti Apex,Binghatti Developers Fze,Finished,100.0,2026-04-30,2026.0,552,Jumeirah Village Circle,Z01,community,False,False,1509.96,22.8
+3814,Azizi Venice 16,Azizi Developments L.L.C,Active,3.67,2027-06-02,2027.0,1055,Dubai World Central,Z16,community,True,False,1899.28,100.0
+4174,Le Blanc Residence by Imtiaz,Imtiaz Cove Real Estate Development L.L.C,Active,5.95,2028-10-15,2028.0,323,Dubai Land Residence Complex,Z13,community,True,False,1658.55,100.0
+4015,Palace Residences Hillside A,Dubai Hills Estate L.L.C,Active,16.03,2029-06-30,2029.0,360,Dubai Hills Estate,Z04,community,True,False,2574.11,100.0
+4320,Maybach Ultimate Luxury,Binghatti Developers Fze,Active,17.68,2027-08-31,2027.0,1233,Meydan Racecourse Community,Z12,community,True,False,3669.16,100.0
+4482,Binghatti Wraith,Binghatti Developers Fze,Active,0.0,2027-12-30,2027.0,903,Sama Al Jadaf,Z07,community,True,False,1880.93,100.0
+4553,Bay Estate,Dubai Islands L.L.C,Active,0.0,2030-08-15,2030.0,357,Palm Deira,Z08,community,True,False,,0.0
+4295,Damac Islands 2 - Barbados 2,Damac Prime Development L.L.C,Active,0.18,2030-06-30,2030.0,362,,Z14,area from address,True,False,1821.93,100.0
+3797,Samana Imperial Garden,Samana Signature Real Estate Developments L.L.C,Active,4.22,2028-12-31,2028.0,344,Arjan,Z01,community,True,False,1883.27,100.0
+3642,Sol Levante,S O L Properties Development L.L.C,Active,7.19,2028-09-15,2028.0,674,Jumeirah Village Triangle,Z01,community,True,False,1752.8,100.0
+3503,Distrikt,Majid Al Futtaim Ghaf Woods L.L.C,Active,8.39,2028-09-30,2028.0,550,,Z13,area from address,True,False,1985.3,100.0
+4270,Mareva 2 the Oasis,Emaar Development P.J.S.C.,Active,1.32,2030-02-28,2030.0,347,,Z02,area from address,True,False,,0.0
+2676,Luma Park Views,Townx Real Estate Development L.L.C,Finished,100.0,2025-11-26,2025.0,606,Jumeirah Village Circle,Z01,community,False,False,1582.94,0.0
+4193,Imtiaz Symphony Tower,Imtiaz Symphony Development L.L.C,Active,6.3,2029-06-15,2029.0,369,,Z12,area from address,True,False,2456.59,100.0
+794,Sky Courts,Sky Courts (L.L.C),Finished,100.0,2011-02-21,2011.0,2859,Dubai Land Residence Complex,Z13,community,False,False,716.65,0.0
+2830,Azizi Venice 8,Azizi Developments L.L.C,Active,53.0,,,778,Dubai World Central,Z16,community,True,False,1708.76,100.0
+4262,Damac Islands 2 - Tahiti 1,Damac Prime Development L.L.C,Active,0.32,2030-06-30,2030.0,306,,Z14,area from address,True,False,1821.69,100.0
+3757,Taiyo Residences,Continental Investments Lmd L.L.C,Active,12.09,2027-12-31,2027.0,379,Wasl Gate,Z15,community,True,False,1596.21,100.0
+4299,Binghatti Luxuria,Binghatti Developers Fze,Active,7.04,2027-07-30,2027.0,469,Jumeirah Village Triangle,Z01,community,True,False,2069.77,100.0
+4007,Expo Valley Views,Expo City Valley Apartments Fzco,Active,0.0,2029-10-31,2029.0,490,Dubai World Central,Z16,community,True,False,1925.31,100.0
+1324,Living Legends Phase 5,Amer Alghurair Real Estate Development Co. L.L.C,Active,48.89,2025-03-31,2025.0,928,Living Legends,Z13,community,True,True,1430.62,86.6
+3370,The First Collection at Dubai Studio City,Tfg S C Development L.L.C,Active,31.86,2028-01-31,2028.0,593,Dubai Studio City,Z02,community,True,False,,100.0
+3403,Interstellar Tower,Boujee Real Estate Development L.L.C,Active,0.02,2028-09-30,2028.0,285,Jumeirah Village Triangle,Z01,community,True,False,1710.01,100.0
+4269,Mareva the Oasis,Emaar Development P.J.S.C.,Active,2.05,2030-02-28,2030.0,311,,Z02,area from address,True,False,,0.0
+3736,Voxa Residences,Pantheon Elysee Real Estate Development L.L.C,Active,4.46,2028-12-31,2028.0,599,Jumeirah Village Triangle,Z01,community,True,False,1952.89,100.0
+4062,Reef 996,Reef Luxury Development L.L.C,Active,0.1,2028-09-30,2028.0,505,International Media Production Zone,Z02,community,True,False,1646.94,100.0
+4013,Stax,Pashaone Real Estate Development L.L.C,Active,5.7,2028-03-31,2028.0,530,Jumeirah Village Circle,Z01,community,True,False,1457.03,100.0
+4480,Arancia Yards by Beyond,Peninsula Elit Real Estate Development L.L.C S.O.C,Active,0.0,2028-10-30,2028.0,284,City Of Arabia,Z13,community,True,False,1719.35,100.0
+3001,Damac City 2,Pinnacle Real Estate Developments L.L.C,Active,13.82,,,731,Dubai Water Canal,Z06,community,True,False,3005.56,100.0
+3340,Verdana Residence 4,Reportage Plus A Real Estate Development L.L.C,Active,0.04,2028-09-30,2028.0,392,Dubai Investment Park First,Z16,community,True,False,1114.79,100.0
+3481,Binghatti Hillside,Binghatti Developers Fze,Active,80.0,2026-06-30,2026.0,411,Dubai Science Park,Z01,community,True,True,2152.02,100.0
+3160,Skyscape,Sobha L.L.C,Active,38.27,2029-12-31,2029.0,1852,,Z12,area from address,True,False,2435.02,100.0
+4430,Greenz by Danube,Danube Properties Development L.L.C,Active,0.1,2029-12-31,2029.0,1458,,Z11,area from address,True,False,2716.56,100.0
+2461,Peninsula Four,Select Global Development L.L.C,Finished,100.0,2026-02-01,2026.0,1063,Business Bay,Z06,community,False,False,2532.51,59.3
+4044,Rise by Athlon 1,Aurora Spv 3 L.L.C,Active,3.72,2029-12-30,2029.0,650,,Z13,area from address,True,False,1669.77,100.0
+4416,Golf Vale,Emaar Dubai South Dwc Llc,Active,0.0,2030-03-31,2030.0,262,Dubai World Central,Z16,community,True,False,1662.56,100.0
+4124,Verde by Vision,Clear Vision Real Estate Development L.L.C,Active,11.97,2027-09-30,2027.0,253,Dubai Sports City,Z02,community,True,False,1379.08,100.0
+4111,Sakura Gardens by HRE,Hre Real Estate Development L.L.C,Active,3.58,2029-06-30,2029.0,1429,Falcon City,Z13,community,True,False,1610.25,100.0
+4293,Avenew888-Loom,Avenew Real Estate Development L.L.C,Active,2.87,2028-03-31,2028.0,661,Dubai South Residential District,Z16,community,True,False,1429.4,100.0
+4273,"Ayami Residence, By Ayat Development",Ayat Real Estate Development L.L.C,Active,0.1,2028-12-31,2028.0,376,WARSAN FIRST DEVELOPMENT,Z11,community,True,False,1366.14,100.0
+3777,Downtown Residences,Deyaar Development (P.J.S.C),Active,1.25,2030-12-30,2030.0,524,,Z06,area from address,True,False,2762.06,100.0
+4213,Portside Square,Ellington Pcfc Mr Development L.L.C,Active,0.0,2029-12-31,2029.0,413,Mina Rashid,Z08,community,True,False,2949.96,100.0
+4237,Serro the Heights,Emaar Development P.J.S.C.,Active,0.5,2030-03-31,2030.0,383,,Z14,area from address,True,False,,0.0
+2034,Azizi Mirage 1,Azizi Developments L.L.C,Finished,100.0,2025-04-30,2025.0,762,Dubai Studio City,Z02,community,False,False,1406.34,0.9
+3696,Azizi Milan 55,Azizi Developments L.L.C,Active,0.0,2027-04-30,2027.0,465,City Of Arabia,Z13,community,True,False,1713.57,100.0
+4264,Verdana Residence 5,Reportage Plus A Real Estate Development L.L.C,Active,0.0,2028-09-30,2028.0,392,Dubai Investment Park First,Z16,community,True,False,1223.81,100.0
+4319,Project Maybach,Binghatti Developers Fze,Active,19.07,2027-06-30,2027.0,831,Meydan Racecourse Community,Z12,community,True,False,3545.25,100.0
+3761,South Garden E,Jag Development L.L.C,Active,8.0,2028-05-31,2028.0,256,Wasl Gate,Z15,community,True,False,1419.5,100.0
+4222,Cybele by Wadan,Wadan Real Estate Development L.L.C,Active,13.11,2027-12-30,2027.0,232,Dubai Land Residence Complex,Z13,community,True,False,1432.4,100.0
+3334,Sobha Solis,Sobha L.L.C,Active,17.92,2028-12-31,2028.0,2351,Motor City,Z02,community,True,False,2005.02,100.0
+2036,Azizi Grand,Azizi Developments L.L.C,Active,82.06,2025-02-02,2025.0,411,Dubai Sports City,Z02,community,True,True,1348.69,100.0
+4184,Boulevard Park 1,Jag Development L.L.C,Active,0.0,2030-04-30,2030.0,717,Wasl Gate,Z15,community,True,False,1732.65,100.0
+4369,Damac Islands 2 - Antigua 1,Damac Prime Development L.L.C,Active,0.32,2030-12-31,2030.0,468,,Z14,area from address,True,False,1931.61,100.0
+3004,Amaal 8,Amaal Emirates L.L.C,Active,11.27,2028-12-31,2028.0,533,,Z07,area from address,True,False,2251.55,100.0
+4098,Lyvia by Palace,Dubai Creek Harbour L.L.C,Active,4.77,2029-07-31,2029.0,481,Dubai Creek Harbour,Z07,community,True,False,2640.66,100.0
+4019,Elaris Sky,Object One Real Estate Development L.L.C,Active,1.24,2028-09-30,2028.0,409,Jumeirah Village Triangle,Z01,community,True,False,1614.82,100.0
+3760,South Garden D,Jag Development L.L.C,Active,5.67,2028-05-31,2028.0,256,Wasl Gate,Z15,community,True,False,1485.51,100.0
+3053,Binghatti Hills,Binghatti Developers Fze,Active,90.0,,,1701,Dubai Science Park,Z01,community,True,False,2018.92,100.0
+4426,Palm Central Private Residences - Frond N,The Palm - Jebel Ali Co. (L.L.C),Active,0.0,2030-12-13,2030.0,222,Palm Jabal Ali,Z15,community,True,False,3565.84,100.0
+4156,Palm Central Private Residences - Frond M,The Palm - Jebel Ali Co. (L.L.C),Active,0.08,2029-07-31,2029.0,212,Palm Jabal Ali,Z15,community,True,False,3488.65,100.0
+2822,Azizi Venice 5,Azizi Developments L.L.C,Active,63.48,2025-10-30,2025.0,484,Dubai World Central,Z16,community,True,True,1660.69,100.0
+2820,Azizi Venice 2,Azizi Developments L.L.C,Active,57.22,2025-12-30,2025.0,526,Dubai World Central,Z16,community,True,True,1979.99,100.0
+4330,Oxford Cove,Iman Developers L.L.C,Active,0.0,2029-03-30,2029.0,253,Jumeirah Village Circle,Z01,community,True,False,1544.05,100.0
+4255,Nad Al Sheba Gardens Phase 11,Nas Estates L.L.C,Active,0.15,2029-07-01,2029.0,210,,Z12,area from address,True,False,3140.84,52.1
+3107,One by Binghatti,Binghatti Developers Fze,Active,50.21,2026-05-30,2026.0,755,Business Bay,Z06,community,True,True,2852.31,100.0
+4531,The Greens at Sobha Sanctuary,Sobha L.L.C,Active,0.0,2030-08-31,2030.0,376,,Z14,area from address,True,False,2171.71,32.5
+4394,Samana Business Hub,Samana Premium Real Estate Development L.L.C,Active,0.8,2029-09-30,2029.0,323,Down Town Jabal Ali,Z15,community,True,False,,100.0
+4024,Azizi Abraham,Azizi Developments L.L.C,Active,2.0,2027-08-04,2027.0,420,Down Town Jabal Ali,Z15,community,True,False,1546.47,100.0
+3225,Saas Hills,Saas Properties L.L.C - Dubai Branch,Active,17.01,2027-03-31,2027.0,859,Dubai Science Park,Z01,community,True,False,1766.81,100.0
+2447,Sobha Hartland - The Crest,Sobha L.L.C,Finished,100.0,2025-12-31,2025.0,1518,SOBHA HARTLAND,Z12,community,False,False,2204.63,0.0
+3349,Binghatti Skyrise,Binghatti Developers Fze,Active,35.89,2026-12-31,2026.0,3358,Business Bay,Z06,community,True,False,2890.62,100.0
+3734,Auresta Tower,Tiger Properties,Active,4.44,2028-12-31,2028.0,840,Jumeirah Village Circle,Z01,community,True,False,1511.08,100.0
+4108,Nourelle,Jumeirah Hills Development L.L.C,Active,6.29,2029-03-01,2029.0,236,,Z05,area from address,True,False,2793.85,100.0
+975,Remraam,Remraam L.L.C,Finished,100.0,2013-09-16,2013.0,4125,Remraam,Z14,community,False,False,929.03,0.0
+2948,Sobha One,Sobha L.L.C,Active,86.21,,,3057,,Z07,area from address,True,False,2295.0,100.0
+3311,Eden Hills,Eden Hills L.L.C,Active,3.54,2026-12-25,2026.0,281,,Z04,area from address,True,False,,0.0
+3060,Butterfly,Desert Falcon Real Estate Development L.L.C,Active,8.15,2029-01-31,2029.0,596,Arjan,Z01,community,True,False,1654.31,100.0
+4181,Holm One,Holm Avenue Real Estate Development L.L.C,Active,17.71,2028-03-30,2028.0,218,Jumeirah Garden City,Z06,community,True,False,2241.96,100.0
+4331,Linea by Holm,Holm Avenue Real Estate Development L.L.C,Active,17.96,2028-06-15,2028.0,210,Jumeirah Garden City,Z06,community,True,False,2601.0,100.0
+4278,Verdana 4,Reportage Plus A Real Estate Development L.L.C,Active,0.13,2028-09-30,2028.0,306,Dubai Investment Park First,Z16,community,True,False,1258.65,100.0
+3643,Azizi Milan 51,Azizi Developments L.L.C,Active,0.0,2027-03-26,2027.0,579,City Of Arabia,Z13,community,True,False,1739.99,100.0
+4230,Azizi Noura,Azizi Developments L.L.C,Active,2.12,2028-07-04,2028.0,269,Down Town Jabal Ali,Z15,community,True,False,1721.38,100.0
+1740,Ciel,T F G Real Estate L.L.C,Finished,100.0,2025-04-30,2025.0,2619,Dubai Marina,Z03,community,False,False,,1.0
+3711,South Square,Dubai South Properties Dwc Llc,Active,2.62,2028-06-30,2028.0,571,Dubai World Central,Z16,community,True,False,1508.94,100.0
+4051,Ivy at Park Five,Deyaar Development (P.J.S.C),Active,6.28,2027-12-31,2027.0,210,International Media Production Zone,Z02,community,True,False,1458.06,100.0
+2784,Reportage Village 1,Reportage Prime Properties L.L.C,Active,28.03,2027-12-31,2027.0,1753,,Z13,area from address,True,False,1239.5,100.0
+2482,Sobha Hartland - Crest Grande,Sobha L.L.C,Finished,100.0,2026-06-30,2026.0,985,SOBHA HARTLAND,Z12,community,False,False,1951.93,25.4
+3723,Ashley Hills,Townx Real Estate Development L.L.C,Active,74.05,2027-03-31,2027.0,616,Arjan,Z01,community,True,False,1500.54,100.0
+2656,Al Habtoor Tower,Al Habtoor City Real Estate Development (Br. Of Dubai National Investment Co L.L.C),Active,90.01,2026-12-31,2026.0,1739,,Z06,area from address,True,False,2732.81,100.0
+4008,Binghatti Flare 02,Binghatti Developers Fze,Active,17.83,2027-06-15,2027.0,613,Jumeirah Village Triangle,Z01,community,True,False,1736.97,100.0
+3321,Binghatti Hillviews,Binghatti Developers Fze,Active,32.6,2026-04-01,2026.0,1581,Dubai Science Park,Z01,community,True,True,1711.3,100.0
+3383,Peace Lagoons II by Peace Homes,Peace Homes Development L.L.C,Active,5.68,2029-01-01,2029.0,831,Dubai Land Residence Complex,Z13,community,True,False,1581.27,100.0
+4163,Waada - Altura 1,Bt Properties Dwc Llc,Active,6.92,2029-04-12,2029.0,381,Dubai World Central,Z16,community,True,False,1168.96,100.0
+4034,Hadley Heights 2,Leos Development L.L.C,Active,0.0,2027-10-20,2027.0,230,Dubai Sports City,Z02,community,True,False,1314.93,100.0
+4286,City Walk Crestlane 4,Citywalk Residential 1 L.L.C,Active,0.01,2030-04-25,2030.0,204,City Walk,Z06,community,True,False,3366.38,100.0
+4519,Weston,Wadan Real Estate Development L.L.C,Active,0.0,2028-12-31,2028.0,373,Dubai Land Residence Complex,Z13,community,True,False,1456.27,100.0
+4076,Azizi Wares,Azizi Developments L.L.C,Active,2.0,2028-03-04,2028.0,336,Down Town Jabal Ali,Z15,community,True,False,1707.09,100.0
+3303,Verdana Residence 3,Reportage Plus A Real Estate Development L.L.C,Active,0.04,2028-09-30,2028.0,278,Dubai Investment Park First,Z16,community,True,False,1064.2,100.0
+4109,Seraph by Wadan,Wadan Real Estate Development L.L.C,Active,20.87,2027-12-15,2027.0,190,Dubai Land Residence Complex,Z13,community,True,False,1273.06,100.0
+4415,Golf Fields,Emaar Dubai South Dwc Llc,Active,0.0,2030-02-28,2030.0,181,Dubai World Central,Z16,community,True,False,1579.76,100.0
+3774,Cove Grand Residence by Imtiaz,Imtiaz Cove Real Estate Development L.L.C,Active,13.4,2027-12-15,2027.0,538,Dubai Land Residence Complex,Z13,community,True,False,1505.39,100.0
+4120,Sky Gate Tower,Tiger Properties,Active,4.68,2028-02-29,2028.0,431,Jumeirah Village Triangle,Z01,community,True,False,1592.2,100.0
+4150,Evelyn on the Park,Nshama Properties Owned By Nshmi Development One Person Company L.L.C,Active,0.02,2029-02-28,2029.0,259,TOWN SQUARE,Z14,community,True,False,1842.86,100.0
+4148,Vincitore Wellness Estate,Vincitore Premium Real Estate Development L.L.C,Active,0.0,2030-02-15,2030.0,1475,Majan,Z13,community,True,False,1852.27,100.0
+4290,Nuve by Zoya,Zoya One Real Estate Developments L.L.C,Active,0.79,2028-06-30,2028.0,234,Dubai Land Residence Complex,Z13,community,True,False,1572.77,100.0
+3743,Chelsea Residences 2 by Damac,Damac Crest Development L.L.C,Active,6.51,2029-12-31,2029.0,958,Dubai Maritime City,Z08,community,True,False,3214.75,100.0
+3564,Kensington Gardens,Leos Development L.L.C,Active,0.0,2027-09-27,2027.0,361,Dubai Land Residence Complex,Z13,community,True,False,1359.2,100.0
+4266,Verdana Residence 7,Reportage Plus A Real Estate Development L.L.C,Active,0.0,2028-12-31,2028.0,392,Dubai Investment Park First,Z16,community,True,False,1225.48,100.0
+4141,Azizi Lina,Azizi Developments L.L.C,Active,2.36,2028-09-30,2028.0,242,Down Town Jabal Ali,Z15,community,True,False,1756.06,100.0
+3627,Hills View at Wasl Gate,Suncrest Hills Property L.L.C,Active,9.05,2028-06-30,2028.0,350,Wasl Gate,Z15,community,True,False,1425.01,100.0
+3725,Binghatti Skyblade,Binghatti Developers Fze,Active,40.02,2027-11-30,2027.0,596,DownTown Dubai,Z06,community,True,False,3908.86,100.0
+3688,Longford Residences by Devan Real Estate Development,Devan Real Estate Development L.L.C,Active,32.72,2028-05-01,2028.0,280,International City Phase 1,Z11,community,True,False,1083.93,100.0
+2611,The Edge,Select Global Development L.L.C,Finished,100.0,2026-10-11,2026.0,1030,Business Bay,Z06,community,False,False,2377.07,59.5
+3719,Chelsea Residences by Damac,Damac Crest Development L.L.C,Active,6.51,2029-12-31,2029.0,703,Dubai Maritime City,Z08,community,True,False,3192.71,100.0
+3358,Laguna Residence,One International Real Estate Development L.L.C,Active,8.14,2027-12-31,2027.0,1628,City Of Arabia,Z13,community,True,False,1653.58,100.0
+3886,Passo by Beyond,Estate Grand Real Estate Development L.L.C,Active,4.17,2029-12-31,2029.0,552,Palm Jumeirah,Z03,community,True,False,4632.7,100.0
+4129,Pearl House IV by Imtiaz,Imtiaz Luxury Real Estate Development L.L.C,Active,17.93,2028-02-29,2028.0,211,Jumeirah Village Circle,Z01,community,True,False,1644.7,100.0
+4125,Sky Line by Peace Homes,Peace Homes Real Estate L.L.C,Active,0.0,2030-05-30,2030.0,565,Dubai Land Residence Complex,Z13,community,True,False,1496.16,100.0
+4377,The Wilds Residences,Aurora Spv 2 L.L.C,Active,0.02,2030-06-30,2030.0,747,,Z13,area from address,True,False,1790.48,100.0
+1202,Qpoint Liwan-Plot R062,Al Mazaya Holding Company,Cancelled,0.0,,,1,Liwan1,Z13,community,False,False,1000.0,0.0
+4232,Azizi Gabriel,Azizi Developments L.L.C,Active,1.13,2028-07-04,2028.0,234,Down Town Jabal Ali,Z15,community,True,False,1712.95,100.0
+1325,Living Legends Phase 6,Dawn Real Estate Development L.L.C,Active,76.73,2026-07-16,2026.0,652,Living Legends,Z13,community,True,True,1163.09,85.1
+4149,Rosewell,Nshama Properties Owned By Nshmi Development One Person Company L.L.C,Active,0.02,2028-12-31,2028.0,217,TOWN SQUARE,Z14,community,True,False,1780.79,100.0
+1042,Ritaj,Dubai Investment Real Estate (L L C),Finished,100.0,2011-06-05,2011.0,2043,Dubai Investment Park Second,Z16,community,False,False,770.28,0.0
+3594,The Hillgate,Ellington Properties Development L.L.C,Active,3.12,2028-06-30,2028.0,356,Silicon Oasis,Z11,community,True,False,1639.57,100.0
+2895,Samana Resorts,Samana International Real Estate Development L.L.C,Active,5.89,2028-05-30,2028.0,969,International Media Production Zone,Z02,community,True,False,1300.41,100.0
+4045,Rise by Athlon 2,Aurora Spv 3 L.L.C,Active,3.73,2030-01-30,2030.0,407,,Z13,area from address,True,False,1671.93,100.0
+3735,Azizi Milan 9,Azizi Developments L.L.C,Active,0.0,2027-05-30,2027.0,1180,,Z13,area from address,True,False,1758.96,100.0
+4029,Ashwood Estates,Jge Real Estate L.L.C,Active,0.05,2028-09-18,2028.0,187,Jumeirah Golf Estates - Phase B,Z02,community,True,False,,0.0
+3559,Timez by Danube,Danube Properties Development L.L.C,Active,21.45,2028-07-31,2028.0,1191,Silicon Oasis,Z11,community,True,False,1899.66,100.0
+3442,Binghatti Haven,Binghatti Developers Fze,Active,76.13,2026-03-31,2026.0,501,Dubai Sports City,Z02,community,True,True,1484.09,100.0
+2297,Azizi Riviera Beachfront,Azizi Developments L.L.C,Finished,100.0,2025-12-30,2025.0,609,Meydan One Community,Z12,community,False,False,2139.42,5.6
+4460,Enchante by Grid,Grid Viv Real Estate Development L.L.C,Active,1.64,2028-12-15,2028.0,286,Arjan,Z01,community,True,False,1764.59,100.0
+4085,Waada - Altura 2,Bt Properties Dwc Llc,Active,7.19,2029-03-14,2029.0,365,Dubai World Central,Z16,community,True,False,1175.73,100.0
+1912,Paradise View 1,Al Maskan Al Hadeeth Real Estate Developmant L.L.C,Finished,100.0,2018-11-22,2018.0,203,Majan,Z13,community,False,False,896.59,0.0
+4227,Avarra by Palace,Emaar Development P.J.S.C.,Active,0.08,2031-06-30,2031.0,694,Business Bay,Z06,community,True,False,3490.38,100.0
+4200,Grove Ridge,Emaar Dubai South Dwc Llc,Active,0.0,2029-09-30,2029.0,193,Dubai World Central,Z16,community,True,False,1625.06,100.0
+4201,Vista Ridge,Emaar Dubai South Dwc Llc,Active,0.0,2029-09-30,2029.0,198,Dubai World Central,Z16,community,True,False,1630.78,100.0
+3108,Taormina Village 1,Reportage Prime Properties L.L.C,Active,20.4,2027-12-20,2027.0,530,,Z13,area from address,True,False,2391.41,100.0
+4158,Mirdad,Mirdad Real Estate Development L.L.C,Active,6.02,2028-12-31,2028.0,1114,Motor City,Z02,community,True,False,1890.6,100.0
+4084,Soulever' By Beyond,Beyond 1 Real Estate Development L.L.C,Active,1.64,2028-12-30,2028.0,517,Dubai Maritime City,Z08,community,True,False,3758.94,100.0
+4259,Artistry One Residences,Select Global Development L.L.C,Active,0.0,2029-02-09,2029.0,232,Business Park,Z06,community,True,False,3140.48,100.0
+436,Lakeside,The Waves Fz-Llc,Finished,100.0,2014-08-07,2014.0,1967,International Media Production Zone,Z02,community,False,False,1042.49,0.0
+4090,Lumena South Tower by Omniyat,Azure Horizon Real Estate Developments L.L.C,Active,0.0,2031-04-30,2031.0,186,Business Bay,Z06,community,True,False,,100.0
+4006,Binghatti Flare 01,Binghatti Developers Fze,Active,20.0,2027-07-14,2027.0,845,Jumeirah Village Triangle,Z01,community,True,False,1639.97,100.0
+2372,Peninsula Three,Select Global Development L.L.C,Finished,100.0,2025-06-01,2025.0,859,Business Bay,Z06,community,False,False,2672.36,0.7
+4221,Bararigate by ADE,A D E Properties L.L.C,Active,1.67,2028-12-31,2028.0,282,Majan,Z13,community,True,False,1604.85,100.0
+4496,Avenue Park Towers II,Park 1 L.L.C,Active,0.0,2030-03-06,2030.0,596,Wasl 1,Z06,community,True,False,2275.18,100.0
+3533,Binghatti Ruby,Binghatti Developers Fze,Active,65.01,2026-02-28,2026.0,628,Jumeirah Village Circle,Z01,community,True,True,1958.62,100.0
+4117,Golf Hills,Emaar Dubai South Dwc Llc,Active,3.67,2029-09-30,2029.0,204,Dubai World Central,Z16,community,True,False,1612.04,100.0
+4265,Verdana Residence 6,Reportage Plus A Real Estate Development L.L.C,Active,0.0,2028-12-30,2028.0,363,Dubai Investment Park First,Z16,community,True,False,1238.08,100.0
+4274,City Walk Crestlane 5,Citywalk Residential 1 L.L.C,Active,0.01,2030-04-25,2030.0,161,City Walk,Z06,community,True,False,3406.52,100.0
+3651,Reef 998,Reef Luxury Development L.L.C,Active,2.07,2028-06-30,2028.0,339,Dubai Land Residence Complex,Z13,community,True,False,1543.63,100.0
+3778,California Residences,Gfh Real Estate L.L.C,Active,1.74,2028-04-01,2028.0,372,,Z13,area from address,True,False,1409.43,100.0
+4106,Celesto Tower,Tarrad Development L.L.C,Active,3.89,2027-12-31,2027.0,271,Dubai Land Residence Complex,Z13,community,True,False,1402.73,100.0
+2917,Adeba Azizi,Azizi Developments L.L.C,Active,92.83,,,304,Dubai Health Care City Phase 2,Z07,community,True,False,2030.18,100.0
+2965,Eleve by Deyaar,Deyaar Development (P.J.S.C),Active,20.01,,,818,Down Town Jabal Ali,Z15,community,True,False,1346.69,100.0
+4096,Azizi David,Azizi Developments L.L.C,Active,2.0,2028-09-30,2028.0,256,Sama Al Jadaf,Z07,community,True,False,2358.99,100.0
+2356,Damac Lagoons - Portofino,Island Oasis Properties,Finished,100.0,2025-06-29,2025.0,867,DAMAC Lagoons,Z14,community,False,False,,0.0
+4136,Greencrest,Dubai Hills Estate L.L.C,Active,1.2,2029-06-30,2029.0,195,Dubai Hills Estate,Z04,community,True,False,2141.79,100.0
+3020,Azizi Jewel,Azizi Developments L.L.C,Active,43.03,,,280,Al Furjan,Z15,community,True,False,1518.72,100.0
+4119,Golf Hills 2,Emaar Dubai South Dwc Llc,Active,4.16,2029-09-30,2029.0,204,Dubai World Central,Z16,community,True,False,1586.16,100.0
+4074,Samana Hills South 3,Samana Signature Real Estate Developments L.L.C,Active,14.95,2028-08-31,2028.0,147,,Z15,area from address,True,False,1485.59,100.0
+3192,Binghatti Ghost,Binghatti Developers Fze,Finished,100.0,2026-03-31,2026.0,785,Dubai Health Care City Phase 2,Z07,community,False,False,1875.76,50.3
+4472,Samana South Haven,Samana Premium Real Estate Development L.L.C,Active,0.0,2028-12-31,2028.0,200,,Z15,area from address,True,False,1525.9,100.0
+4455,Sera Gardens by Vision,Clear Vision Real Estate Development L.L.C,Active,0.0,2028-04-01,2028.0,246,International Media Production Zone,Z02,community,True,False,1512.66,100.0
+3842,Alta View Skyhomes,Object One Real Estate Development L.L.C,Active,5.82,2029-06-30,2029.0,507,Jumeirah Village Circle,Z01,community,True,False,1618.03,100.0
+3320,311 Boulevard by Bam Eskan,Bam Eskan Real Estate Development L.L.C,Active,14.35,2027-10-01,2027.0,399,Jumeirah Village Circle,Z01,community,True,False,1360.78,100.0
+1620,Damac Hills - Carson,Damac Crescent Properties,Finished,100.0,2022-03-29,2022.0,1575,DAMAC HILLS,Z02,community,False,False,1356.61,0.0
+3791,Samana Parkville,Samana Signature Real Estate Developments L.L.C,Active,13.88,2028-09-30,2028.0,428,Dubai Land Residence Complex,Z13,community,True,False,1512.92,100.0
+3603,Floarea Oasis,Mashriq Elite Real Estate Development L.L.C,Active,12.63,2028-12-30,2028.0,257,Dubai Land Residence Complex,Z13,community,True,False,1470.08,100.0
+4133,Wynwood Horizon by Imtiaz,Imtiaz Gi Real Estate Development L.L.C,Active,9.59,2028-10-30,2028.0,165,,Z12,area from address,True,False,2319.44,100.0
+4504,Sunrise Valley,Sunrise Valley L.L.C,Active,0.0,2030-03-01,2030.0,216,,Z12,area from address,True,False,,0.0
+4246,Empire Gardens,Empire Gardens Real Estate Development L.L.C,Active,0.04,2028-12-31,2028.0,221,Dubai Land Residence Complex,Z13,community,True,False,1627.55,100.0
+4336,Enre Residence by Imtiaz,Imtiaz South Real Estate Development L.L.C,Active,24.23,2028-08-15,2028.0,170,Dubai South Residential District,Z16,community,True,False,1565.13,100.0
+443,Damac Towers by Paramount,Damac Star Properties (L L C),Finished,100.0,2018-10-23,2018.0,2041,Business Bay,Z06,community,False,False,1404.93,0.0
+3216,Arisha Terraces,Qube Development L.L.C,Active,41.23,2027-10-01,2027.0,420,Dubai Studio City,Z02,community,True,False,1590.99,100.0
+3341,Binghatti Elite,Binghatti Developers Fze,Active,53.25,2026-06-30,2026.0,1745,International Media Production Zone,Z02,community,True,True,1532.53,100.0
+3663,Damac Riverside Views - Capri 1,Damac Mry Investment L.L.C,Active,8.18,2029-03-31,2029.0,824,,Z16,area from address,True,False,1453.24,100.0
+3195,Binghatti Starlight,Binghatti Developers Fze,Active,63.11,2026-03-31,2026.0,511,Dubai Health Care City Phase 2,Z07,community,True,True,2048.94,100.0
+4288,Verdana 6,Reportage Plus A Real Estate Development L.L.C,Active,0.14,2028-12-31,2028.0,280,Dubai Investment Park First,Z16,community,True,False,1145.2,100.0
+1612,The Fields at D11 - Mbrmc,G&Co Real Estate Development Llc - Fz,Finished,100.0,2023-05-31,2023.0,1028,Mohammed Bin Rashid AL Maktoum District 11,Z13,community,False,False,1612.94,0.0
+4005,Weybridge Gardens 5,Leos Development L.L.C,Active,0.04,2027-09-15,2027.0,168,Dubai Land Residence Complex,Z13,community,True,False,1526.09,100.0
+3659,Burj Capital,Centurion Capital One Properties L.L.C,Active,2.59,2028-12-22,2028.0,296,Business Bay,Z06,community,True,False,,100.0
+4217,Yigo26,Yangtze International Real Estate Developer L.L.C,Active,1.13,2027-12-31,2027.0,190,International City Phase 1,Z11,community,True,False,1189.26,100.0
+4248,Omya Residences,Pantheon Elysee Real Estate Development L.L.C,Active,0.02,2028-06-30,2028.0,416,Wasl Gate,Z15,community,True,False,1694.68,100.0
+2270,Regalia,Deyaar Development (P.J.S.C),Finished,100.0,2024-12-31,2024.0,913,Business Bay,Z06,community,False,False,1797.4,47.7
+3125,Bayz 102 by Danube,Danube Properties Development L.L.C,Active,6.52,2029-12-31,2029.0,1088,,Z06,area from address,True,False,3072.16,100.0
+4146,Peace Avenue by Peace Homes,Peace Homes Development L.L.C,Active,10.04,2029-01-31,2029.0,266,Down Town Jabal Ali,Z15,community,True,False,1132.91,100.0
+2217,Rukan 3,Continental Investments Lmd L.L.C,Finished,100.0,2022-12-31,2022.0,1089,Rukan,Z13,community,False,False,1642.67,0.0
+3855,Samana Sky Views,Samana World Real Estate Development L.L.C,Active,4.38,2028-07-31,2028.0,556,International Media Production Zone,Z02,community,True,False,1494.25,100.0
+3818,AUM 99 Residences,Aum 99 Home Real Estate Developments L.L.C,Active,0.0,2029-03-31,2029.0,186,Dubai Land Residence Complex,Z13,community,True,False,1525.0,100.0
+3337,Avenue Park Towers,Park 1 L.L.C,Active,7.67,2028-12-31,2028.0,671,Wasl 1,Z06,community,True,False,2338.67,100.0
+3759,Divine Al Barari,Takmeel Real Estate Development L.L.C,Active,20.32,2028-03-31,2028.0,291,Majan,Z13,community,True,False,1360.43,100.0
+4281,Serenia District - East,Palma Homes Real Estate Development L.L.C,Active,1.12,2030-06-30,2030.0,813,Jumeirah Islands,Z03,community,True,False,2643.17,100.0
+4258,The Cape,Barari Three Real Estate Development L.L.C,Active,0.71,2028-12-31,2028.0,286,Al Barari,Z13,community,True,False,2939.43,100.0
+3256,Binghatti Pinnacle,Binghatti Developers Fze,Finished,100.0,2025-12-31,2025.0,178,Dubai Health Care City Phase 2,Z07,community,False,False,2097.46,83.3
+1941,Tonino Lamborghini Residences,Gulf Land Property Developers L.L.C,Active,60.0,2026-12-31,2026.0,553,Meydan Racecourse Community,Z12,community,True,False,2550.0,100.0
+3722,Binghatti Moonlight,Binghatti Developers Fze,Active,19.24,2026-06-15,2026.0,286,Jaddaf Waterfront,Z07,community,True,True,1988.06,100.0
+3852,Eltiera Heights,Ellington Pcfc Developers L.L.C,Active,3.01,2028-12-31,2028.0,357,Jumeirah Islands,Z03,community,True,False,2519.51,100.0
+4279,Verdana 5,Reportage Plus A Real Estate Development L.L.C,Active,0.1,2028-09-30,2028.0,271,Dubai Investment Park First,Z16,community,True,False,1213.94,100.0
+2861,The Central Downtown,Aqua Properties Fz -Llc,Active,10.48,2028-03-31,2028.0,1254,Arjan,Z01,community,True,False,1453.15,100.0
+2717,Sobha Creek Vista Heights,Sobha L.L.C,Active,91.53,,,1354,SOBHA HARTLAND,Z12,community,True,False,2075.94,100.0
+1637,Town Square Zahra,Nshmi Development L.L.C,Finished,100.0,2019-08-30,2019.0,1518,TOWN SQUARE,Z14,community,False,False,1232.56,0.0
+3163,One Beverly,H M B Homes Real Estate Development,Active,72.94,2026-12-01,2026.0,389,Arjan,Z01,community,True,True,1667.21,100.0
+2871,Laya Courtyard,Laya Developers L.L.C,Active,50.57,2026-12-26,2026.0,289,Dubai Studio City,Z02,community,True,False,1549.5,100.0
+4215,The Caden by Prescott,Prescott Real Estate Development L.L.C,Active,0.47,2028-05-15,2028.0,229,,Z12,area from address,True,False,2265.96,100.0
+4176,368 Park Ln,Tabeer Real Estate Development L.L.C,Active,1.68,2028-08-31,2028.0,213,Jumeirah Village Circle,Z01,community,True,False,1383.8,100.0
+4422,Hayat 1,Dubai South Properties Dwc Llc,Active,0.0,2029-03-30,2029.0,122,Dubai World Central,Z16,community,True,False,1447.76,100.0
+3070,Sobha Orbis,Sobha L.L.C,Active,21.77,2028-12-31,2028.0,3002,Motor City,Z02,community,True,False,1979.99,100.0
+1816,"The St. Regis Residences, Downtown Dubai",Emaar Development P.J.S.C.,Active,87.93,2026-12-25,2026.0,1108,DownTown Dubai,Z06,community,True,False,3115.31,100.0
+2066,Sobha Creek Vistas,Sobha L.L.C,Finished,100.0,2022-01-17,2022.0,784,SOBHA HARTLAND,Z12,community,False,False,1937.32,0.0
+3680,Soul by Vision,Vision Platinum Real Estate Development L.L.C,Active,77.03,2026-12-31,2026.0,176,International Media Production Zone,Z02,community,True,False,1162.84,100.0
+4442,Tresora by Wadan,Wadan Real Estate Development L.L.C,Active,3.22,2028-03-30,2028.0,160,Jumeirah Village Circle,Z01,community,True,False,1468.73,100.0
+2329,Damac Lagoons - Costa Brava (1),Island Oasis Properties,Finished,100.0,2025-07-29,2025.0,555,DAMAC Lagoons,Z14,community,False,False,,0.0
+3146,Peace Lagoons by Peace Homes,Peace Homes Development L.L.C,Active,4.16,2028-09-30,2028.0,1000,Dubai Land Residence Complex,Z13,community,True,False,1423.45,100.0
+4534,The Wow Tower,Riviera Vista Real Estate Development L.L.C,Active,0.0,2029-09-30,2029.0,1382,Dubai Land Residence Complex,Z13,community,True,False,1649.1,100.0
+2313,Skyz by Danube,Danube Properties Development L.L.C,Finished,100.0,2024-11-01,2024.0,827,Arjan,Z01,community,False,False,1493.11,0.0
+3343,Elm at Park Five,Deyaar Development (P.J.S.C),Active,16.18,2027-06-01,2027.0,532,International Media Production Zone,Z02,community,True,False,1326.82,100.0
+4183,31 Above by Beyond,Beyond Vespera Real Estate Development L.L.C,Active,0.51,2028-12-30,2028.0,118,Dubai Maritime City,Z08,community,True,False,,100.0
+3803,Cove Edition Residence 6 by Imtiaz,Imtiaz Cove Real Estate Development L.L.C,Active,25.86,2027-09-10,2027.0,264,Dubai Land Residence Complex,Z13,community,True,False,1677.77,100.0
+1527,Al Khail Heights,Al Khail Heights L.L.C,Finished,100.0,2017-01-21,2017.0,392,Al Khail Towers,Z04,community,False,False,921.62,0.0
+3767,Beverly Grande,H M B Homes Real Estate Development,Active,0.47,2027-12-31,2027.0,296,Motor City,Z02,community,True,False,1582.72,100.0
+4532,The Brooks at Sobha Sanctuary,Sobha L.L.C,Active,0.0,2030-08-31,2030.0,186,,Z14,area from address,True,False,2283.41,16.2
+1619,Seventh Heaven - Ashjar,Abwab Real Estate Limited Co (L.L.C),Finished,100.0,2022-12-30,2022.0,302,Al Barari,Z13,community,False,False,1738.23,0.0
+2961,Binghatti Royale,Binghatti Developers Fze,Finished,100.0,,,370,Jumeirah Village Circle,Z01,community,False,False,1925.57,0.0
+4191,Liv Oceanside,Liv Island Real Estate Development L.L.C,Active,14.14,2027-11-30,2027.0,118,Palm Deira,Z08,community,True,False,3160.3,100.0
+1538,The Polo Residence,Igo Property Development L.L.C - Fz,Finished,100.0,2017-05-17,2017.0,840,Meydan Racecourse Community,Z12,community,False,False,1535.69,0.0
+2855,Vincitore Aqua Dimore,Vincitore Elite Real Estate Development L.L.C,Active,14.07,,,987,Dubai Science Park,Z01,community,True,False,1630.29,100.0
+3112,Takaya,Takaya Real Estate Development L.L.C,Active,15.62,2027-12-31,2027.0,822,Motor City,Z02,community,True,False,1912.39,100.0
+3203,Azizi Neila,Azizi Developments L.L.C,Active,38.53,2027-07-30,2027.0,274,Al Furjan,Z15,community,True,False,1596.37,100.0
+1462,Burj Khalifa Towers,Emaar Properties (P.J.S.C),Finished,100.0,2012-01-01,2012.0,1078,DownTown Dubai,Z06,community,False,False,2868.94,0.0
+1280,Bay Square,Business Bay (L.L.C),Finished,100.0,2014-08-24,2014.0,1036,Business Bay,Z06,community,False,False,1397.48,0.0
+2400,Damac Lagoons - Malta (1),Island Oasis Properties,Finished,100.0,2025-09-29,2025.0,760,,Z14,area from address,False,False,,0.0
+3512,Belgravia Gardens,Ellington Karma Developers L.L.C,Active,3.08,2028-09-30,2028.0,743,Falcon City,Z13,community,True,False,1593.38,100.0
+2780,Damac Hills - Golf Greens 2,Damac Crescent Properties,Active,45.21,,,606,DAMAC HILLS,Z02,community,True,False,1658.18,100.0
+3775,Antalya by Karma,Karma D S C Developers L.L.C,Active,0.06,2028-09-30,2028.0,192,Dubai Sports City,Z02,community,True,False,1492.94,100.0
+3710,Silva,Dubai Creek Harbour L.L.C,Active,10.16,2029-09-30,2029.0,437,Dubai Creek Harbour,Z07,community,True,False,2215.4,100.0
+3249,Enso Jade,Enso Development L.L.C,Active,42.13,2026-06-30,2026.0,105,Jumeirah Garden City,Z06,community,True,True,2153.39,100.0
+4170,Celia Homes,Abou Eid Real Estate Development L.L.C,Active,40.74,2027-11-01,2027.0,207,Dubai Land Residence Complex,Z13,community,True,False,1258.47,100.0
+4505,Portside by Samana Developers,Samana Islands Real Estate Development L.L.C,Active,0.0,2029-06-30,2029.0,148,Down Town Jabal Ali,Z15,community,True,False,1709.43,100.0
+2450,The Cove Ll,The Lagoons Phase One L.L.C,Finished,100.0,2026-12-31,2026.0,806,Dubai Creek Harbour,Z07,community,False,False,2361.84,32.7
+3664,Damac Riverside Views - Capri 2,Damac Mry Investment L.L.C,Active,8.33,2029-03-31,2029.0,576,,Z16,area from address,True,False,1496.74,100.0
+2379,Torino by Oro24,Oro24 Real Estate Development L.L.C,Finished,100.0,2024-07-08,2024.0,625,Arjan,Z01,community,False,False,1673.19,0.0
+3528,15 Cascade,Iman Developers L.L.C,Active,5.5,2028-09-30,2028.0,442,Motor City,Z02,community,True,False,1854.0,100.0
+3344,Ember at Park Five,Deyaar Development (P.J.S.C),Active,18.24,2027-06-01,2027.0,205,International Media Production Zone,Z02,community,True,False,1338.86,100.0
+4350,South Lofts by Premier Choice,P C I Real Estate Developers L.L.C,Active,0.64,2029-01-30,2029.0,149,,Z15,area from address,True,False,1335.38,100.0
+4423,Hayat 6,Dubai South Properties Dwc Llc,Active,0.0,2029-03-30,2029.0,104,Dubai World Central,Z16,community,True,False,1367.95,100.0
+2033,MAG Eye Phase 1,Mag Eye Real Estate Development - Fz,Finished,100.0,2024-08-16,2024.0,128,HADAEQ SHEIKH MOHAMMED BIN RASHID - DISRICT 7,Z04,community,False,False,1816.01,0.0
+3504,Binghatti Skyhall,Binghatti Developers Fze,Active,31.14,2026-08-31,2026.0,728,Business Bay,Z06,community,True,True,2413.72,100.0
+3009,Binghatti Phoenix,Binghatti Developers Fze,Finished,100.0,,,464,Jumeirah Village Circle,Z01,community,False,False,1502.27,1.0
+3562,Al Haseen Residence 4,Dugasta Properties Development L.L.C,Active,11.76,2026-12-30,2026.0,248,,Z15,area from address,True,False,1470.0,100.0
+4289,Verdana 7,Reportage Plus A Real Estate Development L.L.C,Active,0.12,2028-12-31,2028.0,293,Dubai Investment Park First,Z16,community,True,False,1197.42,100.0
+2259,Aura,Majid Al Futtaim Tilal Al Ghaf Phase A L.L.C,Finished,100.0,2024-08-31,2024.0,540,TILAL AL GHAF,Z13,community,False,False,2582.39,0.0
+1726,Aykon City,Damac Canal One Property Development L.L.C,Finished,100.0,2023-08-30,2023.0,1231,,Z06,area from address,False,False,1551.74,0.0
+2800,Azizi Venice 4,Azizi Developments L.L.C,Active,62.16,2025-12-30,2025.0,389,Dubai World Central,Z16,community,True,True,1665.53,100.0
+4038,Hayat 4,Dubai South Properties Dwc Llc,Active,4.52,2028-07-31,2028.0,200,Dubai World Central,Z16,community,True,False,1320.73,100.0
+3473,Oakyard Residences,One Yard Real Estate Development L.L.C,Active,26.16,2027-02-15,2027.0,191,Jumeirah Village Circle,Z01,community,True,False,1463.73,100.0
+3758,Lumena by Omniyat,Creek Views Real Estate Development L.L.C,Active,0.0,2029-12-30,2029.0,112,Business Bay,Z06,community,True,False,,100.0
+4082,Ryah Living by Alyakka,Alyakka Developers L.L.C,Active,54.1,2026-07-30,2026.0,128,Dubai Studio City,Z02,community,True,True,1617.43,100.0
+1288,International City Emarati,International City ( L.L.C ),Finished,100.0,2012-01-30,2012.0,1594,International City Phase 1,Z11,community,False,False,652.07,0.0
+2056,Dune Residency Dubai,Beaver Gulf Real Estate Development L.L.C,Finished,100.0,2019-06-30,2019.0,99,Jumeirah Village Circle,Z01,community,False,False,762.24,0.0
+3817,Azizi Milan 28,Azizi Developments L.L.C,Active,0.0,2027-06-03,2027.0,610,City Of Arabia,Z13,community,True,False,1646.03,100.0
+4523,Golf Trails,Emaar Dubai South Dwc Llc,Active,0.0,2030-10-31,2030.0,161,Dubai World Central,Z16,community,True,False,1710.97,100.0
+3017,Diamondz by Danube,Danube Properties Development L.L.C,Active,18.5,,,1225,DMCC Master Community,Z03,community,True,False,2494.14,100.0
+2330,Damac Lagoons - Costa Brava (2),Island Oasis Properties,Finished,100.0,2025-07-29,2025.0,497,DAMAC Lagoons,Z14,community,False,False,,0.0
+3529,Azizi Ruby,Azizi Developments L.L.C,Active,4.1,2028-01-23,2028.0,264,Jumeirah Village Circle,Z01,community,True,False,1736.69,100.0
+3717,Floarea Skies,Mashriq Elite Real Estate Development L.L.C,Active,4.53,2028-12-31,2028.0,195,Jumeirah Village Circle,Z01,community,True,False,1495.01,100.0
+2065,Seven City JLT,Seven Tides Real Estate Development L.L.C,Active,28.37,2025-11-24,2025.0,2666,DMCC Master Community,Z03,community,True,True,1210.78,100.0
+1673,Mag 5 Boulevard,Mag 5 Property Development L.L.C,Finished,100.0,2020-02-06,2020.0,1452,Dubai South Residential District,Z16,community,False,False,1129.18,0.0
+3317,W Residences at Dubai Harbour,Arada Developments L.L.C S.O.C,Active,3.99,2028-12-31,2028.0,494,Dubai Harbour,Z03,community,True,False,4660.56,100.0
+3382,Eden House the Park,H & H Development L.L.C,Active,63.56,2027-02-25,2027.0,466,Dubai Water Canal,Z06,community,True,False,3924.0,100.0
+2929,One River Point,Dutco Ellington Canal Front Real Estate L.L.C,Active,47.83,2027-06-09,2027.0,298,Business Bay,Z06,community,True,False,2641.95,100.0
+4016,Sol Luxe,S O L Properties Development L.L.C,Active,1.99,2029-03-15,2029.0,370,,Z06,area from address,True,False,3366.11,100.0
+1393,"Qasr Sabah I , II ,III",Rs Realty Fz - L.L.C,Finished,100.0,2015-08-06,2015.0,406,International Media Production Zone,Z02,community,False,False,729.44,0.0
+2897,Samana Ibiza,Samana International Real Estate Development L.L.C,Active,5.45,2028-02-28,2028.0,455,Dubai Land Residence Complex,Z13,community,True,False,1425.27,100.0
+3535,Ananda Residences,Tiger Properties,Active,3.2,2028-05-31,2028.0,1027,Motor City,Z02,community,True,False,1492.04,100.0
+3695,Azizi Milan 53,Azizi Developments L.L.C,Active,0.0,2027-04-30,2027.0,306,City Of Arabia,Z13,community,True,False,1729.53,100.0
+3845,Azizi Sikander,Azizi Developments L.L.C,Active,3.18,2027-06-17,2027.0,226,Al Furjan,Z15,community,True,False,1771.37,100.0
+1983,The Grand,The Lagoons Phase One L.L.C,Finished,100.0,2022-10-30,2022.0,574,Dubai Creek Harbour,Z07,community,False,False,2704.65,0.0
+3829,Samana Barari Avenue,Samana Signature Real Estate Developments L.L.C,Active,6.01,2028-10-31,2028.0,349,Majan,Z13,community,True,False,,100.0
+3708,Zenith Residences,Art Of Amber Real Estate Development L.L.C,Active,24.09,2028-03-01,2028.0,267,International City Phase 3,Z11,community,True,False,1059.96,100.0
+4268,Verdana Residence 10,Reportage Plus A Real Estate Development L.L.C,Active,0.0,2029-03-31,2029.0,191,Dubai Investment Park First,Z16,community,True,False,1195.92,100.0
+4437,Eira,Neoterra Dpc Developments L.L.C,Active,0.0,2029-06-30,2029.0,271,International Media Production Zone,Z02,community,True,False,1596.55,100.0
+3472,Bellavion by Sunrise,Sunrise Capital Real Estate Development L.L.C,Active,18.64,2027-12-01,2027.0,275,Wasl Gate,Z15,community,True,False,1419.35,100.0
+4304,Golf Terrace Residences by Asak,Asak Real Estate Development L.L.C,Active,24.4,2027-10-02,2027.0,105,International Media Production Zone,Z02,community,True,False,1433.48,100.0
+2335,Damac Lagoons - Nice 1,Island Oasis Properties,Active,93.71,2025-07-29,2025.0,509,DAMAC Lagoons,Z14,community,True,True,,0.0
+3819,Binghatti Circle,Binghatti Developers Fze,Active,22.1,2027-05-31,2027.0,822,Jumeirah Village Circle,Z01,community,True,False,1608.82,100.0
+2745,The First Collection at Dubai Sports City,Tfg International Real Estate Development L.L.C,Active,65.7,2027-11-30,2027.0,478,Dubai Sports City,Z02,community,True,False,,100.0
+4303,Binghatti Etherea,Binghatti Developers Fze,Active,7.24,2027-12-31,2027.0,287,Jumeirah Village Circle,Z01,community,True,False,2184.01,100.0
+3154,Vincitore Aqua Flora,Vincitore Luxury Real Estate Development L.L.C,Active,1.28,2028-06-30,2028.0,546,Dubai Science Park,Z01,community,True,False,1791.81,100.0
+2619,Biltmore Sufouh,G J R E Real Estate L.L.C,Active,90.02,2026-01-29,2026.0,477,Sufouh Gardens,Z04,community,True,True,2582.54,100.0
+3611,Sparklz by Danube,Danube Properties Development L.L.C,Active,7.75,2028-05-31,2028.0,358,Al Furjan,Z15,community,True,False,1671.35,98.9
+3540,The Element at Sobha One,Sobha L.L.C,Active,17.04,2029-12-31,2029.0,401,,Z07,area from address,True,False,2589.99,100.0
+2976,Verdana Residence 2,Reportage Prime Properties L.L.C,Active,20.01,2026-04-30,2026.0,239,Dubai Investment Park First,Z16,community,True,True,1232.28,100.0
+3881,Ocean Bay by Samana Developers,Samana Platinum Real Estate Development L.L.C,Active,3.17,2028-06-30,2028.0,143,Palm Deira,Z08,community,True,False,2301.79,100.0
+447,The Crescent,Damac Properties Co (L.L.C),Finished,100.0,2008-12-25,2008.0,863,International Media Production Zone,Z02,community,False,False,827.52,0.0
+336,Hera Tower,Titans Real Estate Developers L.L.C,Finished,100.0,2022-02-07,2022.0,531,Dubai Sports City,Z02,community,False,False,983.83,0.0
+3556,Trussardi Residences 2,M I R A Developments L.L.C,Active,6.64,2027-07-03,2027.0,389,Discovery Gardens,Z15,community,True,False,2119.36,100.0
+3302,Verdana 3,Reportage Plus A Real Estate Development L.L.C,Active,0.11,2028-09-30,2028.0,131,Dubai Investment Park First,Z16,community,True,False,1176.28,100.0
+3732,Waada - Cascada 2,Bt Properties Dwc Llc,Active,0.0,2029-03-17,2029.0,249,Dubai World Central,Z16,community,True,False,1138.42,100.0
+4134,The Residences at the Dubai Beach Edition,Ed Residences L.L.C,Active,0.15,2029-11-30,2029.0,169,Dubai Harbour,Z03,community,True,False,4312.98,100.0
+4306,Seacliff by Imtiaz,Imtiaz Luxury Real Estate Development L.L.C,Active,7.7,2028-08-15,2028.0,170,Palm Deira,Z08,community,True,False,2390.19,100.0
+2957,Address Residences Zabeel,Zabeel Square L.L.C,Active,14.7,,,1754,,Z06,area from address,True,False,2745.42,100.0
+2409,The Valley - Orania,Emaar Development P.J.S.C.,Finished,100.0,2025-12-31,2025.0,308,The Valley,Z14,community,False,False,1414.9,0.0
+1323,Living Legends Phase 4,Amer Alghurair Real Estate Development Co. L.L.C,Active,62.08,2027-03-31,2027.0,555,Living Legends,Z13,community,True,False,1086.97,62.4
+3614,Azizi Riviera 50,Azizi Developments L.L.C,Active,60.92,2027-03-13,2027.0,234,Meydan One Community,Z12,community,True,False,2286.58,100.0
+4372,Marquis Horizon,Marquis Home Developer L.L.C,Active,0.04,2028-09-05,2028.0,174,Dubai South Residential District,Z16,community,True,False,1574.28,100.0
+1371,Prive by Damac,Namaa Properties Development L.L.C,Finished,100.0,2019-09-25,2019.0,1056,Business Bay,Z06,community,False,False,2189.42,0.0
+1795,Bluewaters Residences,Blue Waters Residential L.L.C,Finished,100.0,2019-02-13,2019.0,751,Bluewaters Island,Z03,community,False,False,3826.63,0.0
+3496,Neem at Park Five,Deyaar Development (P.J.S.C),Active,15.22,2027-12-01,2027.0,145,International Media Production Zone,Z02,community,True,False,1333.26,100.0
+4326,Cedarwood Estates,Jge Real Estate L.L.C,Active,0.0,2028-10-04,2028.0,121,Jumeirah Golf Estates - Phase B,Z02,community,True,False,,0.0
+4440,Celesto Tower 2,Tarrad Development L.L.C,Active,0.02,2028-06-28,2028.0,231,Dubai Land Residence Complex,Z13,community,True,False,1471.88,100.0
+3868,Sunset Bay Grand by Imtiaz,Imtiaz Ghd Real Estate Development L.L.C,Active,23.09,2028-02-15,2028.0,98,Palm Deira,Z08,community,True,False,2303.69,100.0
+4219,The Valley - Ovelle,Emaar Development P.J.S.C.,Active,2.36,2029-12-31,2029.0,133,,Z14,area from address,True,False,,0.0
+1675,Damac Hills (2) - Viridis,Front Line Investment Management L.L.C,Finished,100.0,2022-08-26,2022.0,870,DAMAC HILLS 2,Z14,community,False,False,1007.21,0.0
+2862,Binghatti Azure,Binghatti Developers Fze,Finished,100.0,2024-12-31,2024.0,650,Jumeirah Village Circle,Z01,community,False,False,1573.84,0.0
+3744,Montiva,Dubai Creek Harbour L.L.C,Active,13.04,2029-09-30,2029.0,475,Dubai Creek Harbour,Z07,community,True,False,2510.34,100.0
+3816,Velos Residence,City View Urban Real Estate Development L.L.C,Active,6.6,2028-10-31,2028.0,413,Motor City,Z02,community,True,False,2011.1,100.0
+4004,Rivo,Grovy Homes Real Estate Development L.L.C,Active,10.35,2027-12-31,2027.0,133,Dubai Land Residence Complex,Z13,community,True,False,1226.71,100.0
+4065,Elle Residences,Anax Developments L.L.C,Active,0.0,2027-09-01,2027.0,98,Palm Deira,Z08,community,True,False,3294.6,100.0
+4137,Sobha Skyparks,Sobha L.L.C,Active,0.0,2032-12-31,2032.0,684,,Z06,area from address,True,False,4250.03,100.0
+1888,Bloom Towers,Bloom Heights Properties L.L.C,Finished,100.0,2020-08-07,2020.0,944,Jumeirah Village Circle,Z01,community,False,False,1431.8,0.0
+3175,The Valley - Vindera,Emaar Development P.J.S.C.,Active,1.98,2028-12-31,2028.0,578,The Valley,Z14,community,True,False,1556.31,100.0
+3076,Serra,Majid Al Futtaim Ghaf Woods L.L.C,Active,50.2,,,535,,Z13,area from address,True,False,1885.86,100.0
+2434,Azizi Riviera Reve,Azizi Developments L.L.C,Active,76.57,2025-02-05,2025.0,455,Meydan One Community,Z12,community,True,True,2934.63,100.0
+3281,Maison Elysee III by Pantheon,Pantheon Elysee Real Estate Development L.L.C,Active,6.0,2027-10-31,2027.0,379,Jumeirah Village Circle,Z01,community,True,False,1707.94,100.0
+2721,Azizi Central,Azizi Developments L.L.C,Finished,100.0,,,97,Al Furjan,Z15,community,False,False,1175.19,65.9
+3790,Avana Residences by Deca Real Estate Development,Deca Real Estate Development L.L.C,Active,3.08,2027-11-30,2027.0,167,Jumeirah Village Circle,Z01,community,True,False,1904.31,100.0
+4314,Rabdan Gardens,Rabdan Gardens Real Estate Developments L.L.C,Active,1.05,2028-03-01,2028.0,90,Jumeirah Garden City,Z06,community,True,False,2215.41,100.0
+1282,Jumeirah Park,Jumeirah Park (L.L.C),Finished,100.0,2014-02-26,2014.0,1,Jumeirah Park,Z03,community,False,False,,0.0
+2403,Tria by Deyaar,Deyaar Bay Real Estate Development L.L.C,Finished,100.0,2025-06-30,2025.0,717,Silicon Oasis,Z11,community,False,False,1327.72,100.0
+2551,Creek Beach - Savanna-Cedar-Mangrove,Dubai Creek Harbour L.L.C,Finished,100.0,2026-07-31,2026.0,595,Dubai Creek Harbour,Z07,community,False,False,2243.29,0.0
+2700,The Hamilton,Nshama Properties Owned By Nshmi Development One Person Company L.L.C,Finished,100.0,2025-10-31,2025.0,242,TOWN SQUARE,Z14,community,False,False,1371.19,7.4
+3792,Avant Garde Residences II by Skyline,Skyline Builders Real Estate L.L.C,Active,8.89,2028-09-30,2028.0,223,Jumeirah Village Circle,Z01,community,True,False,1435.37,100.0
+3041,Urban Life,Urban Properties Development L.L.C,Active,80.01,2026-06-15,2026.0,147,Business Bay,Z06,community,True,True,2224.3,100.0
+3289,Allura Residences by Citi Developers,Citi Developers Real Estate Development L.L.C,Active,7.79,2027-07-27,2027.0,264,Jumeirah Village Circle,Z01,community,True,False,1465.2,100.0
+3605,Tomorrow Commercial Tower,Tomorrow World Real Estate Development L.L.C,Active,70.01,2026-07-31,2026.0,133,International City Phase 1,Z11,community,True,True,,100.0
+3613,Azizi Riviera 49,Azizi Developments L.L.C,Active,54.4,2027-03-13,2027.0,234,Meydan One Community,Z12,community,True,False,2310.49,100.0
+1781,"No.17, No.18a,No.18b and No.19 Citywalk Residential",Citywalk Residential 1 L.L.C,Finished,100.0,2017-01-15,2017.0,196,City Walk,Z06,community,False,False,2673.5,0.0
+2648,Mudon Al Ranim 6,Mudon Bts Real Estate L.L.C,Finished,100.0,2026-07-30,2026.0,242,Mudon,Z13,community,False,False,1764.49,27.8
+4033,Belmore Residences,Ellington Properties Development L.L.C,Active,6.53,2027-12-31,2027.0,214,,Z12,area from address,True,False,2211.24,100.0
+3839,Camden,Nshama Properties Owned By Nshmi Development One Person Company L.L.C,Active,7.24,2028-03-31,2028.0,168,TOWN SQUARE,Z14,community,True,False,1727.03,100.0
+3563,Wasl by Azizi,Azizi Developments L.L.C,Active,2.0,2028-02-12,2028.0,227,Palm Deira,Z08,community,True,False,3241.28,100.0
+439,Lago Vista,Damac Properties Co (L.L.C),Finished,100.0,2011-01-27,2011.0,1018,International Media Production Zone,Z02,community,False,False,820.26,0.0
+3525,Capria West,Majid Al Futtaim Ghaf Woods L.L.C,Active,8.41,2029-05-08,2029.0,714,,Z13,area from address,True,False,2150.9,100.0
+2511,The Valley - Elora,Emaar Development P.J.S.C.,Finished,100.0,2026-09-30,2026.0,430,The Valley,Z14,community,False,False,1685.84,9.0
+2723,The Mayfair,Nshama Properties Owned By Nshmi Development One Person Company L.L.C,Finished,100.0,,,242,TOWN SQUARE,Z14,community,False,False,1330.87,39.7
+4018,Elaris Rise,Object One Real Estate Development L.L.C,Active,3.63,2028-09-30,2028.0,214,Jumeirah Village Triangle,Z01,community,True,False,1541.66,100.0
+4245,Ahs Tower,Ahs Tower Holding Development L.L.C S.O.C,Active,67.43,2027-01-31,2027.0,83,,Z06,area from address,True,False,,100.0
+2562,Palace Residences - North,The Lagoons Phase One L.L.C,Finished,100.0,2027-06-30,2027.0,340,Dubai Creek Harbour,Z07,community,False,False,2648.59,0.0
+2444,Mudon Al Ranim 3,Mudon Bts Real Estate L.L.C,Finished,100.0,2026-01-31,2026.0,242,Mudon,Z13,community,False,False,1734.79,0.0
+3165,Binghatti Aurora,Binghatti Developers Fze,Finished,100.0,2025-12-31,2025.0,275,Jumeirah Village Circle,Z01,community,False,False,1467.36,1.3
+2526,Holland Gardens,Nshama Properties Owned By Nshmi Development One Person Company L.L.C,Finished,100.0,2025-09-30,2025.0,228,TOWN SQUARE,Z14,community,False,False,1422.85,0.0
+4036,Riverton House,Riverton House Development L.L.C,Active,0.0,2027-12-31,2027.0,151,,Z12,area from address,True,False,2713.0,100.0
+4112,Nest,Andi Real Estate Development L.L.C,Active,0.79,2027-04-01,2027.0,112,International City Phase 3,Z11,community,True,False,1093.14,100.0
+4475,Verdana Residence 9,Reportage Plus A Real Estate Development L.L.C,Active,0.0,2029-03-31,2029.0,256,Dubai Investment Park First,Z16,community,True,False,1222.78,98.7
+3143,Athlon by Al Dar 1,Aurora Spv 3 L.L.C,Active,27.25,2028-05-31,2028.0,893,,Z13,area from address,True,False,1567.28,56.6
+2490,Maha Townhouses,Nshama Properties Owned By Nshmi Development One Person Company L.L.C,Finished,100.0,2025-08-31,2025.0,501,TOWN SQUARE,Z14,community,False,False,1497.63,0.0
+2274,The Valley-Nara,Emaar Development P.J.S.C.,Finished,100.0,2024-12-30,2024.0,372,The Valley,Z14,community,False,False,1414.9,0.0
+3534,Vida Residences Hillside,Dubai Hills Estate L.L.C,Active,10.0,2029-05-31,2029.0,500,Dubai Hills Estate,Z04,community,True,False,2485.66,100.0
+3745,Akala Hotels and Residences,Arada Developments L.L.C S.O.C,Active,1.88,2029-10-31,2029.0,546,Dubai International Financial Center,Z06,community,True,False,3725.93,100.0
+3832,Pinewood Estate Homes,Jge Real Estate L.L.C,Active,0.32,2028-11-17,2028.0,247,Jumeirah Golf Estates - Phase B,Z02,community,True,False,,0.0
+1849,Downtown Views II,Emaar Development P.J.S.C.,Finished,100.0,2022-08-31,2022.0,1515,,Z06,area from address,False,False,2685.86,0.0
+2536,Elvira,Dubai Hills Estate L.L.C,Finished,100.0,2026-12-31,2026.0,902,Dubai Hills Estate,Z04,community,False,False,2444.57,64.0
+2544,Neva Residences,Tiger Properties,Finished,100.0,2025-12-31,2025.0,409,Jumeirah Village Circle,Z01,community,False,False,1125.43,24.0
+3800,Damac Islands - Seychelles 2,Damac Elite Investment Co. L.L.C,Active,2.7,2029-06-30,2029.0,474,,Z14,area from address,True,False,,0.0
+3833,The Borough,Iconic Vista Real Estate Development L.L.C,Active,5.45,2028-03-31,2028.0,157,Jumeirah Village Circle,Z01,community,True,False,1478.93,100.0
+4030,Future Residence,True Future Real Estate Development L.L.C,Active,0.0,2027-06-30,2027.0,152,,Z12,area from address,True,False,1987.41,100.0
+1487,Celestia,Damac Development(L L C),Finished,100.0,2019-08-07,2019.0,974,Dubai South Residential District,Z16,community,False,False,1109.17,0.0
+3188,Verdes by Haven 1,Aurora Spv 1 L.L.C,Active,17.66,2028-05-31,2028.0,988,,Z13,area from address,True,False,1363.48,100.0
+3397,Binghatti Twilight,Binghatti Developers Fze,Active,55.41,2026-04-30,2026.0,277,Jaddaf Waterfront,Z07,community,True,True,1836.6,100.0
+3537,Tulip Oasis 10,A M E Real Estate Development L.L.C,Finished,100.0,2026-06-30,2026.0,130,Majan,Z13,community,False,False,1264.32,68.9
+872,Selicon Star 2,Adel Mohammad Saleh Ali Naqi Al Zarooni,Finished,100.0,2012-12-31,2012.0,119,Silicon Oasis,Z11,community,False,False,931.24,0.0
+4267,Verdana Residence 8,Reportage Plus A Real Estate Development L.L.C,Active,0.0,2028-12-31,2028.0,210,Dubai Investment Park First,Z16,community,True,False,1218.6,100.0
+618,Oxbridge Gardens,Moonjiz Properties Limited,Cancelled,0.0,,,74,Jumeirah Village Circle,Z01,community,False,False,890.3,0.0
+2316,Damac Lagoons - Santorini (1),Island Oasis Properties,Finished,100.0,2025-07-29,2025.0,459,DAMAC Lagoons,Z14,community,False,False,,0.0
+3288,Damac Hills (2) - Violet 4,Front Line Investment Management L.L.C,Active,14.17,2027-08-30,2027.0,803,DAMAC HILLS 2,Z14,community,True,False,,0.0
+3550,Lume Residences,S And S Real Estate Development L.L.C,Active,21.69,2027-09-30,2027.0,182,Jumeirah Village Circle,Z01,community,True,False,1642.98,100.0
+3545,Bliss Tower,Pure Bliss Development L.L.C,Active,92.52,2026-12-15,2026.0,131,Dubai Land Residence Complex,Z13,community,True,False,1255.38,100.0
+3335,Azizi Zain,Azizi Developments L.L.C,Active,80.15,2027-10-11,2027.0,115,Al Furjan,Z15,community,True,False,1173.64,100.0
+2806,Hilton Residences Dubai Jumeirah Lakes Towers,Emirates Mezna For Real Estate Development L L C - Dubai Branch,Active,65.86,,,401,DMCC Master Community,Z03,community,True,False,3102.5,100.0
+4153,Khk 31,Khk Realestate Development L.L.C,Active,25.84,2027-03-22,2027.0,160,Dubai Land Residence Complex,Z13,community,True,False,1582.0,100.0
+3524,Capria East,Majid Al Futtaim Ghaf Woods L.L.C,Active,7.09,2029-05-15,2029.0,553,,Z13,area from address,True,False,2281.01,100.0
+3456,La Tilia at Villanova Phase 2,North Dubailand Projects L.L.C,Active,10.57,2028-08-21,2028.0,440,,Z13,area from address,True,False,1493.15,100.0
+3348,Treppan Tower,Fakhruddin Properties Development L.L.C,Active,16.07,2027-04-01,2027.0,263,Jumeirah Village Triangle,Z01,community,True,False,1758.42,100.0
+4462,Greenfield 2 by Samana Developers,Samana Platinum Real Estate Development L.L.C,Active,0.0,2029-08-31,2029.0,307,International City Phase 3,Z11,community,True,False,1429.61,100.0
+3788,Aura Prestige,Aura Infinite Real Estate Development L.L.C,Active,40.06,2026-11-01,2026.0,81,Silicon Oasis,Z11,community,True,True,1281.0,100.0
+1670,Al Habtoor City,Al Habtoor City Real Estate Development (Br. Of Dubai National Investment Co L.L.C),Finished,100.0,2022-02-17,2022.0,1506,,Z06,area from address,False,False,1819.42,0.0
+2548,Damac Hills (2) - Camelia,Front Line Investment Management L.L.C,Finished,100.0,2025-06-30,2025.0,515,DAMAC HILLS 2,Z14,community,False,False,,0.0
+3612,Reem by Vision,Clear Vision Real Estate Development L.L.C,Active,70.35,2026-12-31,2026.0,200,Liwan1,Z13,community,True,False,1153.39,100.0
+3484,Al Haseen Residence 3,Dugasta Properties Development L.L.C,Active,10.08,2027-05-15,2027.0,180,,Z15,area from address,True,False,1484.36,100.0
+3726,Oasis Residences,Al Helal Al Zahaby Real Estate Development L.L.C,Active,58.45,2027-07-01,2027.0,159,Dubai South Residential District,Z16,community,True,False,1209.6,100.0
+3787,Chapter 01 by Newbury Developments,Newbury Real Estate Development L.L.C,Active,2.36,2028-10-01,2028.0,127,International City Phase 3,Z11,community,True,False,1158.62,100.0
+4287,Fior 1,Mina Rashid Properties L.L.C,Active,0.0,2030-07-31,2030.0,184,Mina Rashid,Z08,community,True,False,2946.59,100.0
+774,Silicon Gate 1,Time Properties,Finished,100.0,2014-01-06,2014.0,888,Silicon Oasis,Z11,community,False,False,874.5,0.0
+2205,Elan,Majid Al Futtaim Tilal Al Ghaf Phase A L.L.C,Finished,100.0,2023-11-03,2023.0,916,TILAL AL GHAF,Z13,community,False,False,2081.84,0.0
+22,Tamani Arts Offices,The Developer Properties L.L.C,Finished,100.0,2017-02-26,2017.0,969,Business Bay,Z06,community,False,False,,0.0
+1679,Damac Hills (2) - Mulberry,Front Line Investment Management L.L.C,Finished,100.0,2022-12-31,2022.0,110,DAMAC HILLS 2,Z14,community,False,False,,0.0
+4052,Alder at Park Five,Deyaar Development (P.J.S.C),Active,6.07,2027-12-31,2027.0,75,International Media Production Zone,Z02,community,True,False,1377.81,100.0
+2073,Lawnz Residence by Danube,Danube Properties Development L.L.C,Finished,100.0,2022-02-01,2022.0,1063,International City Phase 1,Z11,community,False,False,1186.0,0.0
+2178,Sobha Creek Vistas Reserve,Sobha L.L.C,Finished,100.0,2023-08-30,2023.0,784,SOBHA HARTLAND,Z12,community,False,False,2048.58,0.0
+2789,Red Square,Tiger Properties,Active,26.71,,,835,Jumeirah Village Triangle,Z01,community,True,False,1716.38,100.0
+2401,Damac Lagoons - Malta (2),Island Oasis Properties,Finished,100.0,2025-09-29,2025.0,367,,Z14,area from address,False,False,,0.0
+3350,Condor Golf Links 18,Condor Golf Links 18 Real Estate Development L.L.C,Finished,100.0,2026-06-30,2026.0,256,Dubai Sports City,Z02,community,False,False,1851.2,29.0
+4037,The Highgrove,Ellington Properties Development L.L.C,Active,7.0,2028-12-31,2028.0,296,,Z12,area from address,True,False,2452.1,100.0
+3780,MBL Signature,Mag 10 Property Development Dmcc,Active,80.0,2027-03-31,2027.0,463,DMCC Master Community,Z03,community,True,False,2459.04,100.0
+3828,Avenew888 - Modo,Avenew Real Estate Development L.L.C,Active,21.21,2028-03-15,2028.0,224,Dubai South Residential District,Z16,community,True,False,1374.07,100.0
+3795,Azizi Riviera 68,Azizi Developments L.L.C,Active,74.56,2027-05-30,2027.0,112,Meydan One Community,Z12,community,True,False,1971.63,100.0
+4257,Verdana 10,Reportage Plus A Real Estate Development L.L.C,Active,0.0,2029-03-31,2029.0,135,Dubai Investment Park First,Z16,community,True,False,1264.95,100.0
+4145,J188,Jad Global Real Estate Development L.L.C,Active,0.0,2028-04-30,2028.0,130,Sama Al Jadaf,Z07,community,True,False,1600.2,100.0
+1178,Churchill Tower,Emirates National Investment Co (L.L.C),Finished,100.0,2009-02-14,2009.0,1168,Business Bay,Z06,community,False,False,1540.56,0.0
+1746,Aykon City 2,Damac Canal Two Property Development L.L.C,Finished,100.0,2023-10-12,2023.0,986,,Z06,area from address,False,False,1770.05,0.0
+2212,Cloud Tower,Tiger Properties,Finished,100.0,2025-02-28,2025.0,456,Jumeirah Village Triangle,Z01,community,False,False,1439.38,0.0
+3608,Altan,Dubai Creek Harbour L.L.C,Active,11.06,2029-07-31,2029.0,479,Dubai Creek Harbour,Z07,community,True,False,2300.58,100.0
+2890,Helvetia Residences,D H G Property Development L.L.C,Finished,100.0,,,432,Jumeirah Village Circle,Z01,community,False,False,1346.6,72.1
+2638,Mudon Al Ranim 5,Mudon Bts Real Estate L.L.C,Finished,100.0,,,182,Mudon,Z13,community,False,False,1784.2,25.0
+3508,Raffi by Azizi,Azizi Developments L.L.C,Active,2.8,2028-01-15,2028.0,171,Al Furjan,Z15,community,True,False,1701.69,100.0
+4424,Hayat 7,Dubai South Properties Dwc Llc,Active,0.0,2029-03-30,2029.0,78,Dubai World Central,Z16,community,True,False,1460.65,100.0
+4235,Art House Hills by Adaan and Tuscany,Art House Hills Residences Development L.L.C,Active,0.2,2028-12-01,2028.0,328,Arjan,Z01,community,True,False,1782.25,100.0
+4164,Barari Palace,Ary & Maz Development L.L.C,Active,0.04,2028-12-30,2028.0,225,Majan,Z13,community,True,False,1550.62,100.0
+4379,Piazza Roma,Island Oasis Properties,Active,0.2,2030-06-30,2030.0,336,DAMAC Lagoons,Z14,community,True,False,,100.0
+1779,Oia Residence,Union Properties (P.J.S.C),Finished,100.0,2018-07-10,2018.0,269,Motor City,Z02,community,False,False,1050.06,0.0
+2708,Ab Cavalier,Ab Developers L.L.C,Finished,100.0,,,165,Jumeirah Village Circle,Z01,community,False,False,1251.91,32.8
+3690,Damac Riverside - Olive,Damac Mry Investment L.L.C,Active,5.46,2028-06-30,2028.0,208,,Z16,area from address,True,False,1801.93,100.0
+4366,The Grove at Sobha Sanctuary,Sobha L.L.C,Active,0.0,2030-08-31,2030.0,166,,Z14,area from address,True,False,,0.0
+3776,Solanki One,Solanki Real Estate Development L.L.C,Active,35.17,2028-05-30,2028.0,133,Dubai Land Residence Complex,Z13,community,True,False,1042.86,100.0
+4446,O1NE District - Dawn,Kora Avenew Properties L.L.C,Active,0.0,2030-01-31,2030.0,71,Motor City,Z02,community,True,False,,100.0
+1458,Park Islands,Emaar Properties (P.J.S.C),Finished,100.0,2010-03-01,2010.0,752,Dubai Marina,Z03,community,False,False,2009.82,0.0
+1597,The Dubai Creek Residences,The Lagoons Phase One L.L.C,Finished,100.0,2019-01-15,2019.0,924,Dubai Creek Harbour,Z07,community,False,False,2283.08,0.0
+2221,Harmony,Majid Al Futtaim Tilal Al Ghaf Phase A L.L.C,Finished,100.0,2024-06-30,2024.0,757,TILAL AL GHAF,Z13,community,False,False,,0.0
+1886,Sls Dubai,W O W Real Estate Development,Finished,100.0,2021-01-17,2021.0,1159,Business Bay,Z06,community,False,False,1777.41,0.0
+2486,Damac Lagoons - Ibiza,Island Oasis Properties,Active,78.88,2025-12-31,2025.0,823,,Z14,area from address,True,True,,0.0
+1570,Rukan,Continental Investments Lmd L.L.C,Finished,100.0,2023-01-18,2023.0,621,Rukan,Z13,community,False,False,1107.39,0.0
+2317,Damac Lagoons - Santorini (2),Island Oasis Properties,Finished,100.0,2025-07-29,2025.0,388,DAMAC Lagoons,Z14,community,False,False,,0.0
+2528,Seslia Tower,Tiger Properties,Finished,100.0,2025-12-31,2025.0,378,Jumeirah Village Triangle,Z01,community,False,False,1345.96,42.4
+2555,Creek Beach - Canopy - Moor,Dubai Creek Harbour L.L.C,Finished,100.0,2026-11-30,2026.0,444,Dubai Creek Harbour,Z07,community,False,False,2287.86,0.0
+3635,Elevia Residences,Valores Property Development L.L.C,Active,9.19,2027-06-30,2027.0,106,International City Phase 3,Z11,community,True,False,1332.73,100.0
+3459,Rome 3 by SD,Samana Star Real Estate Development L.L.C,Active,10.2,2028-06-30,2028.0,85,Mohammed Bin Rashid AL Maktoum District 11,Z13,community,True,False,1936.94,100.0
+2610,Binghatti Onyx,Binghatti Developers Fze,Finished,100.0,2024-10-01,2024.0,507,Jumeirah Village Circle,Z01,community,False,False,1344.0,0.0
+181,Siraj Tower,Al Madar Investment (L.L.C),Finished,100.0,2016-03-17,2016.0,374,Arjan,Z01,community,False,False,1170.99,0.0
+3399,MAS Barsha Residency,M A S Real Estate Development L.L.C,Active,26.34,2026-11-21,2026.0,242,,Z04,area from address,True,True,1800.0,100.0
+4021,Ryze by AUM,Aum Real Estate Development L.L.C,Active,0.09,2028-06-30,2028.0,93,WARSAN FIRST DEVELOPMENT,Z11,community,True,False,1247.47,100.0
+3798,Jad 288,Jad Global Real Estate Development L.L.C,Active,1.88,2027-12-31,2027.0,222,Jumeirah Garden City,Z06,community,True,False,2249.56,100.0
+1297,Marina Residence,The Palm - Jumeirah Co. (L.L.C),Finished,100.0,2009-06-25,2009.0,980,Palm Jumeirah,Z03,community,False,False,2219.11,0.0
+2673,Binghatti Amber,Binghatti Developers Fze,Finished,100.0,2024-10-30,2024.0,658,Jumeirah Village Circle,Z01,community,False,False,1358.7,0.0
+1811,Imperial  Avenue,Sp International Property Developers L.L.C,Finished,100.0,2023-10-30,2023.0,431,DownTown Dubai,Z06,community,False,False,2262.01,0.0
+3587,Rabdan Gates,Rabdan Real Estate Development L.L.C,Active,5.18,2028-06-30,2028.0,445,Majan,Z13,community,True,False,1191.93,100.0
+3675,Cove Boulevard by Imtiaz,Imtiaz Real Estate Investment & Development L.L.C,Active,10.45,2028-10-30,2028.0,436,Dubai Land Residence Complex,Z13,community,True,False,1693.63,100.0
+2852,Celia Heights,Abou Eid Real Estate Development L.L.C,Finished,100.0,,,203,Majan,Z13,community,False,False,1331.06,56.2
+4058,Saray Prime Residence,Unique Saray Properties L.L.C,Active,2.22,2027-10-31,2027.0,121,Dubai Land Residence Complex,Z13,community,True,False,1351.95,100.0
+1276,29 Boulevard,Emaar Properties (P.J.S.C),Finished,100.0,2013-04-10,2013.0,756,DownTown Dubai,Z06,community,False,False,2345.15,0.0
+1643,Skyhills I by HRE,Hre Real Estate Development L.L.C,Finished,100.0,2026-10-01,2026.0,1145,Dubai Science Park,Z01,community,False,False,1533.62,57.1
+2318,Peninsula Two,Select Global Development L.L.C,Finished,100.0,2024-09-01,2024.0,462,Business Bay,Z06,community,False,False,2573.15,25.4
+3834,Rosehill,Dubai Hills Estate L.L.C,Active,7.83,2029-06-30,2029.0,555,Dubai Hills Estate,Z04,community,True,False,2247.4,100.0
+2564,Sobha Hartland Waves Opulence,Sobha L.L.C,Finished,100.0,2026-09-30,2026.0,363,SOBHA HARTLAND,Z12,community,False,False,1989.62,54.0
+4053,Hayat 5,Dubai South Properties Dwc Llc,Active,3.22,2028-07-30,2028.0,112,Dubai World Central,Z16,community,True,False,1281.24,100.0
+4503,113 Residences,Iman Developers L.L.C,Active,0.0,2029-02-28,2029.0,113,Sufouh Gardens,Z04,community,True,False,2496.0,100.0
+2845,Sportz by Danube,Danube Properties Development L.L.C,Active,80.22,2026-03-30,2026.0,1110,Dubai Sports City,Z02,community,True,True,1598.32,100.0
+1767,Damac Hills (2) - Vardon,Front Line Investment Management L.L.C,Finished,100.0,2022-02-17,2022.0,692,DAMAC HILLS 2,Z14,community,False,False,,0.0
+1836,Rawda Apartments,Nshama Properties Owned By Nshmi Development One Person Company L.L.C,Finished,100.0,2020-02-20,2020.0,748,TOWN SQUARE,Z14,community,False,False,1294.71,0.0
+2788,330 Riverside Crescent,Sobha L.L.C,Active,67.81,,,767,,Z12,area from address,True,False,2352.27,100.0
+1909,Sky Bay Hotel,T F G Real Estate L.L.C,Finished,100.0,2021-03-01,2021.0,711,Business Bay,Z06,community,False,False,,0.0
+2503,"Mohammed Bin Rashid Al Maktoum City, District 11- Opal Gardens",Crystal Three L.L.C-Fz,Finished,100.0,2026-09-30,2026.0,438,Mohammed Bin Rashid AL Maktoum District 11,Z13,community,False,False,1567.96,8.1
+3455,La Tilia at Villanova Phase 1,North Dubailand Projects L.L.C,Active,13.75,2028-08-21,2028.0,410,,Z13,area from address,True,False,1445.5,100.0
+3150,One Residence,Ginco Properties L.L.C,Active,8.02,2027-03-31,2027.0,458,DownTown Dubai,Z06,community,True,False,2943.55,100.0
+2579,Tiger Sky Tower,Tiger Properties,Active,10.24,,,849,Business Bay,Z06,community,True,False,2614.98,100.0
+3209,Lazord by Lapis,Lapis Properties L.L.C,Active,27.64,2026-12-31,2026.0,313,Majan,Z13,community,True,False,1457.79,100.0
+4261,Artistry Two Residences,Select Global Development L.L.C,Active,0.0,2029-02-09,2029.0,235,Business Park,Z06,community,True,False,3185.9,100.0
+4388,Villa Del Garda Residences,Riviera Vista Real Estate Development L.L.C,Active,0.02,2028-03-04,2028.0,134,Palm Deira,Z08,community,True,False,4012.42,100.0
+1695,The Address Dubai Opera,Emaar Development P.J.S.C.,Finished,100.0,2023-03-30,2023.0,873,DownTown Dubai,Z06,community,False,False,3331.0,0.0
+2240,Palace Beach Residence,Emaar Development P.J.S.C.,Finished,100.0,2025-10-31,2025.0,552,Dubai Harbour,Z03,community,False,False,3375.12,0.0
+2322,Alaya,Majid Al Futtaim Tilal Al Ghaf Phase A L.L.C,Active,95.0,2026-07-20,2026.0,52,TILAL AL GHAF,Z13,community,True,True,,0.0
+102,Dubai Star,Preatoni Real Estate Development L.L.C,Finished,100.0,2018-11-01,2018.0,569,DMCC Master Community,Z03,community,False,False,1391.53,0.0
+2725,Jannat,Deyaar Development (P.J.S.C),Finished,100.0,,,362,International Media Production Zone,Z02,community,False,False,1413.01,36.1
+3488,Parkwood,Dubai Hills Estate L.L.C,Active,15.0,2029-01-31,2029.0,488,Dubai Hills Estate,Z04,community,True,False,2413.1,100.0
+3602,Elwood Estates,Sobha L.L.C,Active,14.35,2028-06-30,2028.0,305,,Z14,area from address,True,False,,0.0
+2799,Azizi Venice 3,Azizi Developments L.L.C,Active,76.04,2025-12-30,2025.0,352,Dubai World Central,Z16,community,True,True,1531.64,100.0
+2831,48 Parkside,Tabeer Real Estate Development L.L.C,Finished,100.0,2025-09-30,2025.0,187,Arjan,Z01,community,False,False,1349.57,29.5
+3362,The Community - Sports Arena,Aqua Properties Fz -Llc,Active,22.42,2027-10-31,2027.0,396,Dubai Sports City,Z02,community,True,False,1329.95,100.0
+1270,The One Tower,Rashed Mohammed Abdulla Almazroui Real Estate Development,Finished,100.0,2014-08-14,2014.0,191,Barsha Heights,Z04,community,False,False,,0.0
+4063,Stellar Axis by Ajmal Estate Developers,Ajmal Estate Developers L.L.C,Active,38.76,2026-10-01,2026.0,122,International City Phase 3,Z11,community,True,True,1111.9,100.0
+1660,Forte,Emaar Development P.J.S.C.,Finished,100.0,2022-11-29,2022.0,927,DownTown Dubai,Z06,community,False,False,2829.55,0.0
+1677,Town Square Jenna and Warda,Nshmi Development L.L.C,Finished,100.0,2019-09-05,2019.0,729,TOWN SQUARE,Z14,community,False,False,1355.23,0.0
+3820,Jumeirah Residences Emirates Towers,Dhre 2 Bts L.L.C,Active,4.22,2030-09-01,2030.0,754,,Z06,area from address,True,False,4654.9,100.0
+1854,Mag 330,Mag Property Development L.L.C,Finished,100.0,2026-02-01,2026.0,654,City Of Arabia,Z13,community,False,False,1187.8,48.3
+2492,Liva,Nshama Properties Owned By Nshmi Development One Person Company L.L.C,Finished,100.0,2025-09-30,2025.0,484,TOWN SQUARE,Z14,community,False,False,1680.97,0.0
+3145,Athlon by Al Dar 2,Aurora Spv 3 L.L.C,Active,20.39,2028-09-30,2028.0,599,,Z13,area from address,True,False,1575.0,31.7
+2483,Park Horizon,Dubai Hills Estate L.L.C,Finished,100.0,2026-09-30,2026.0,306,Dubai Hills Estate,Z04,community,False,False,2522.83,0.0
+3330,Forest City Tower,Al Helal Al Zahaby Real Estate Development L.L.C,Active,70.08,2027-04-09,2027.0,253,Majan,Z13,community,True,False,1210.49,100.0
+3137,Discovery Dunes,Dlc Ds Developer,Active,70.0,2023-12-01,2023.0,147,Dubai World Central,Z16,community,True,True,,0.0
+3193,Mag 777,Dng Property Development L.L.C,Active,73.08,2026-01-15,2026.0,266,Dubai Sports City,Z02,community,True,True,1589.02,100.0
+3729,Gate Eleven Residences,Amwaj Alkhaleej Real Estate Development L.L.C,Active,30.58,2028-03-31,2028.0,189,Mohammed Bin Rashid AL Maktoum District 11,Z13,community,True,False,1823.06,100.0
+3844,Azizi Amir,Azizi Developments L.L.C,Active,2.35,2027-06-17,2027.0,104,Al Furjan,Z15,community,True,False,1492.42,100.0
+450,Victory Heights,Victory Heights Real Estate Development L.L.C,Finished,100.0,2013-11-05,2013.0,0,Dubai Sports City,Z02,community,False,False,,0.0
+1914,Farhad Azizi Residence,Azizi Developments L.L.C,Finished,100.0,2022-07-14,2022.0,662,Dubai Health Care City Phase 2,Z07,community,False,False,1897.71,0.0
+1722,Terhab Hotel & Towers at Jumeirah Village Triangle,Manazil Global Property Development L.L.C,Finished,100.0,2021-11-25,2021.0,943,Jumeirah Village Triangle,Z01,community,False,False,1863.58,0.0
+2428,Hills Park,Dubai Hills Estate L.L.C,Finished,100.0,2026-04-30,2026.0,450,Dubai Hills Estate,Z04,community,False,False,2228.96,0.0
+3847,Berkeley Square by Prestige One,Prestige Luxe Real Estate Development L.L.C,Active,3.0,2028-03-30,2028.0,241,Jumeirah Village Circle,Z01,community,True,False,1762.5,100.0
+4212,Elaris Axis,Object One Real Estate Development L.L.C,Active,4.16,2028-11-30,2028.0,171,Jumeirah Village Triangle,Z01,community,True,False,,100.0
+1937,Park Ridge,Dubai Hills Estate L.L.C,Finished,100.0,2022-05-08,2022.0,1056,Dubai Hills Estate,Z04,community,False,False,2411.04,0.0
+1962,Seven Hotel and Apartments the Palm,Seven Tides Real Estate Development L.L.C,Finished,100.0,2022-10-31,2022.0,1124,Palm Jumeirah,Z03,community,False,False,3105.39,0.0
+1773,Act One | Act Two,Emaar Development P.J.S.C.,Finished,100.0,2022-12-26,2022.0,788,DownTown Dubai,Z06,community,False,False,3030.65,0.0
+2152,Grand Bleu Tower Interiors by Elie Saab,Emaar Development P.J.S.C.,Finished,100.0,2023-05-30,2023.0,639,Dubai Harbour,Z03,community,False,False,3396.49,0.0
+2478,Binghatti Corner,Binghatti Developers Fze,Finished,100.0,2024-03-31,2024.0,727,Jumeirah Village Circle,Z01,community,False,False,1376.65,0.0
+1662,Arabian Gate,Time Properties,Finished,100.0,2020-10-01,2020.0,716,Silicon Oasis,Z11,community,False,False,1109.7,0.0
+2756,Oceanz 2 by Danube,Danube Properties Development L.L.C,Active,42.03,,,781,Dubai Maritime City,Z08,community,True,False,2673.25,100.0
+2344,Peninsula Five,Select Global Development L.L.C,Finished,100.0,2024-12-15,2024.0,383,Business Bay,Z06,community,False,False,2623.41,0.0
+2685,Uh East by Ellington,Ellington Properties Development L.L.C,Active,62.75,2026-03-30,2026.0,381,DMCC Master Community,Z03,community,True,True,1905.21,100.0
+3058,Skyhills III by HRE,Hre Real Estate Development L.L.C,Active,75.66,2026-06-01,2026.0,516,Jumeirah Village Circle,Z01,community,True,True,1594.07,100.0
+3264,Binghatti Ivory,Binghatti Developers Fze,Finished,100.0,2025-12-31,2025.0,332,Dubai Health Care City Phase 2,Z07,community,False,False,2141.22,77.6
+3555,Leven Residences,Metrical Real Estate Development L.L.C,Active,23.29,2027-11-15,2027.0,228,Jumeirah Village Triangle,Z01,community,True,False,1584.84,100.0
+2904,The Corner,Arabian Gulf Properties,Active,38.86,2027-06-30,2027.0,126,Dubai Land Residence Complex,Z13,community,True,False,1099.77,100.0
+4100,Wadi Hills by HRE,Wadi Hills City Real Estate Development L.L.C,Active,7.72,2028-01-31,2028.0,131,Dubai Land Residence Complex,Z13,community,True,False,1548.83,100.0
+4147,Sky Harmony by Peace Homes,Peace Homes International Development L.L.C,Active,12.6,2029-01-20,2029.0,197,Jumeirah Village Circle,Z01,community,True,False,1528.22,100.0
+288,Plaza Residences,Sky Overseas Real Estate Development L.L.C,Finished,100.0,2017-09-28,2017.0,545,Jumeirah Village Circle,Z01,community,False,False,1009.58,0.0
+3057,Skyhills II by HRE,Hre Real Estate Development L.L.C,Finished,100.0,2026-06-01,2026.0,529,Jumeirah Village Circle,Z01,community,False,False,1548.89,100.0
+2420,Serenia Living,Palma Homes Real Estate Development L.L.C,Finished,100.0,2025-12-31,2025.0,227,Palm Jumeirah,Z03,community,False,False,3754.1,29.8
+3094,The Vyne Residences,Metrical Real Estate Development L.L.C,Finished,100.0,2026-11-25,2026.0,264,Jumeirah Village Triangle,Z01,community,False,False,1420.23,98.2
+2706,Golf Residences by Fortimo,Fortimo Real Estate Development L.L.C,Finished,100.0,2026-12-15,2026.0,200,Dubai Hills Estate,Z04,community,False,False,2006.42,26.3
+4114,Evergrin House 2,Obj1 Real Estate Development L.L.C,Active,20.15,2026-12-30,2026.0,193,Jumeirah Garden City,Z06,community,True,False,2422.6,100.0
+3647,Mi Casa by London Gate Real Estate Development,London Gate Real Estate Development L.L.C,Active,27.94,2028-10-26,2028.0,76,Jumeirah Village Circle,Z01,community,True,False,1380.79,100.0
+4195,Lia,Avenew Real Estate Development L.L.C,Active,4.06,2028-05-20,2028.0,82,Palm Deira,Z08,community,True,False,2812.04,100.0
+1870,Address Harbour Point,The Lagoons Phase One L.L.C,Finished,100.0,2023-01-12,2023.0,814,Dubai Creek Harbour,Z07,community,False,False,3459.48,0.0
+1505,Ghalia,Damac Development(L L C),Finished,100.0,2019-03-28,2019.0,743,Jumeirah Village Circle,Z01,community,False,False,1162.13,0.0
+2286,Beach Mansion,Emaar Development P.J.S.C.,Finished,100.0,2025-12-30,2025.0,495,Dubai Harbour,Z03,community,False,False,3237.01,0.0
+2407,Al Jazi - Madinat Jumeriah Living,Jumeirah Hills Development L.L.C,Finished,100.0,2024-12-15,2024.0,378,,Z05,area from address,False,False,2717.02,0.0
+2471,Lamaa,Jumeirah Hills Development L.L.C,Finished,100.0,2026-01-27,2026.0,372,,Z05,area from address,False,False,2693.71,53.6
+2194,The Haven,Meraki Real Estate Development L.L.C,Finished,100.0,2025-07-12,2025.0,326,Majan,Z13,community,False,False,1480.2,0.0
+635,Hanover Square,Acw Holding Ltd,Finished,100.0,2015-12-27,2015.0,419,Jumeirah Village Circle,Z01,community,False,False,902.21,0.0
+591,Amal Tower,Consolidated Urban Real Estate Development Co. L.L.C,Finished,100.0,2025-01-07,2025.0,346,Dubai Sports City,Z02,community,False,False,1003.95,0.0
+4568,The Yards Plaza by Beyond,Peninsula Dorel Real Estate Development L.L.C,Active,0.0,2029-09-30,2029.0,273,City Of Arabia,Z13,community,True,False,,100.0
+3876,The Haven III,Meraki Real Estate Development L.L.C,Active,15.13,2027-12-31,2027.0,83,Majan,Z13,community,True,False,1261.0,100.0
+4009,Beverly Park,H M B Homes Real Estate Development,Active,6.79,2027-10-31,2027.0,159,Dubai Land Residence Complex,Z13,community,True,False,1362.03,100.0
+4459,Elanora by Zoya,Zoya One Real Estate Developments L.L.C,Active,0.0,2028-03-31,2028.0,117,,Z15,area from address,True,False,1457.65,100.0
+1672,Midtown - Afnan,Deyaar Development (P.J.S.C),Finished,100.0,2019-10-24,2019.0,677,International Media Production Zone,Z02,community,False,False,1242.32,0.0
+1755,Hayat Boulevard,Nshmi Development L.L.C,Finished,100.0,2020-02-29,2020.0,678,TOWN SQUARE,Z14,community,False,False,1176.8,0.0
+1646,Town Square Safi,Nshmi Development L.L.C,Finished,100.0,2019-02-09,2019.0,587,TOWN SQUARE,Z14,community,False,False,1247.78,0.0
+2201,Burj Crown,Emaar Development P.J.S.C.,Finished,100.0,2023-08-17,2023.0,433,DownTown Dubai,Z06,community,False,False,2654.16,0.0
+2728,Parkside Views,Dubai Hills Estate L.L.C,Finished,100.0,,,389,Dubai Hills Estate,Z04,community,False,False,2292.5,27.3
+3314,Binghatti Grove,Binghatti Developers Fze,Finished,100.0,2026-03-31,2026.0,404,Jumeirah Village Circle,Z01,community,False,False,1726.96,90.9
+3052,Onda by Kasco,Kasco Real Estate Development L.L.C,Active,70.02,2027-08-31,2027.0,352,Business Bay,Z06,community,True,False,1800.72,100.0
+3324,11 Hills Park,Townx Real Estate Development L.L.C,Finished,100.0,2027-03-31,2027.0,568,Dubai Science Park,Z01,community,False,False,1631.77,98.2
+3681,Provenza Residences,I K R Real Estate Development L.L.C,Active,20.31,2027-09-30,2027.0,188,Jumeirah Village Circle,Z01,community,True,False,1360.42,100.0
+3706,Damac Hills - Ivory,Damac Crescent Properties,Active,3.54,2028-06-30,2028.0,103,DAMAC HILLS,Z02,community,True,False,,0.0
+4491,Lawncrest by Zimaya,Zimaya Properties L.L.C,Active,0.0,2029-06-14,2029.0,183,International Media Production Zone,Z02,community,True,False,1451.45,100.0
+4142,Divine Elements,Takmeel Real Estate Development L.L.C,Active,1.27,2027-12-31,2027.0,90,Dubai South Residential District,Z16,community,True,False,1438.65,100.0
+1260,Armada Towers,Mohammad Rahif Hakmi,Finished,100.0,2010-01-10,2010.0,1166,DMCC Master Community,Z03,community,False,False,1280.43,0.0
+2239,Sobha Hartland Waves,Sobha L.L.C,Finished,100.0,2024-03-31,2024.0,604,SOBHA HARTLAND,Z12,community,False,False,2133.0,0.0
+1850,Creek Rise,The Lagoons Phase One L.L.C,Finished,100.0,2022-06-30,2022.0,547,Dubai Creek Harbour,Z07,community,False,False,2176.14,0.0
+2086,The Nook,Jag Development L.L.C,Finished,100.0,2022-01-22,2022.0,605,Wasl Gate,Z15,community,False,False,1479.29,0.0
+3083,350 Riverside Crescent,Sobha L.L.C,Active,62.99,,,750,,Z12,area from address,True,False,2400.0,100.0
+2899,Bay Villas - Dubai Islands,Dubai Islands L.L.C,Active,31.49,2027-05-02,2027.0,636,Palm Deira,Z08,community,True,False,,0.0
+3019,The Acres,Dhre 2 Bts L.L.C,Active,38.08,,,642,,Z13,area from address,True,False,,0.0
+2465,Opalz by Danube,Danube Properties Development L.L.C,Finished,100.0,2025-04-24,2025.0,575,Dubai Science Park,Z01,community,False,False,1364.64,0.0
+2990,Mercer House,Eln Properties Development L.L.C,Active,18.11,2027-07-31,2027.0,610,DMCC Master Community,Z03,community,True,False,2658.69,100.0
+1592,The Community,Aqua Real Estate Development L.L.C,Finished,100.0,2024-09-18,2024.0,379,Jumeirah Village Triangle,Z01,community,False,False,,0.0
+2599,Golf Grand,Dubai Hills Estate L.L.C,Finished,100.0,2027-03-31,2027.0,329,Dubai Hills Estate,Z04,community,False,False,2209.6,5.6
+3212,Montage,Key Mavens Montage Real Estate Development L.L.C,Active,40.0,2027-08-31,2027.0,257,Jaddaf Waterfront,Z07,community,True,False,1868.41,100.0
+2896,Samana Park Meadows,Samana International Real Estate Development L.L.C,Active,38.03,2027-08-31,2027.0,221,Dubai Land Residence Complex,Z13,community,True,False,1309.59,100.0
+4214,R Home MH,Bukadra Development L.L.C,Active,1.78,2029-08-31,2029.0,190,,Z12,area from address,True,False,2552.63,100.0
+1523,Damac Hills - Artesia,Damac Crescent Properties,Finished,100.0,2021-01-10,2021.0,1246,DAMAC HILLS,Z02,community,False,False,1240.33,0.0
+1887,Park Heights II,Dubai Hills Estate L.L.C,Finished,100.0,2020-03-31,2020.0,557,Dubai Hills Estate,Z04,community,False,False,2094.3,0.0
+3079,360 Riverside Crescent,Sobha L.L.C,Active,50.67,,,910,,Z12,area from address,True,False,2470.0,100.0
+2368,1 Residences,Park 1 L.L.C,Finished,100.0,2022-09-28,2022.0,758,Wasl 1,Z06,community,False,False,2004.62,0.0
+2349,Laya Heights,Laya Developers L.L.C,Finished,100.0,2023-11-30,2023.0,396,Dubai Studio City,Z02,community,False,False,1533.66,1.9
+2958,Binghatti Phantom,Binghatti Developers Fze,Finished,100.0,,,369,Jumeirah Village Circle,Z01,community,False,False,1491.36,0.0
+3408,Serenia District - West,Palma Homes Real Estate Development L.L.C,Active,2.82,2028-12-31,2028.0,423,Jumeirah Islands,Z03,community,True,False,2477.49,100.0
+3513,Sola Residences,Sola Residences Real Estate Development L.L.C,Active,35.41,2027-09-15,2027.0,260,Wasl Gate,Z15,community,True,False,1379.83,100.0
+2731,Rise Residences,S And S Real Estate Development L.L.C,Finished,100.0,2025-08-31,2025.0,174,Jumeirah Village Circle,Z01,community,False,False,1267.43,9.4
+2549,Mudon Al Ranim 4,Mudon Bts Real Estate L.L.C,Finished,100.0,2026-05-31,2026.0,134,Mudon,Z13,community,False,False,1740.62,9.4
+3543,Verdania 1,Obj1 Real Estate Development L.L.C,Active,30.86,2027-03-30,2027.0,208,Dubai Land Residence Complex,Z13,community,True,False,1254.39,100.0
+4115,Aurea,Mina Rashid Properties L.L.C,Active,0.42,2030-06-30,2030.0,172,Mina Rashid,Z08,community,True,False,2910.12,100.0
+3338,Olivo Park Residences by Evera,Evera Real Estate Development Co. L.L.C,Finished,100.0,2025-12-15,2025.0,122,Jumeirah Village Circle,Z01,community,False,False,1295.91,66.0
+3727,Forest City Tower 2,Al Helal Al Zahaby Real Estate Development L.L.C,Active,1.18,2027-06-01,2027.0,194,Dubai Land Residence Complex,Z13,community,True,False,1075.62,100.0
+3870,Nova Tower,Alansari Real Estate Development  L.L.C,Active,50.47,2026-09-26,2026.0,134,Dubai Science Park,Z01,community,True,True,1369.34,100.0
+4233,Azizi Leily,Azizi Developments L.L.C,Active,2.0,2028-09-30,2028.0,272,Sama Al Jadaf,Z07,community,True,False,2162.48,100.0
+3557,The Elysian,New M F O U R Real Estate Development L.L.C,Active,4.51,2027-08-31,2027.0,84,Jumeirah Garden City,Z06,community,True,False,2243.43,100.0
+4353,Stories by Mirfa,Mirfa Harmony Real Estate Development L.L.C,Active,0.52,2028-03-31,2028.0,100,Dubai South Residential District,Z16,community,True,False,1118.66,100.0
+1451,Burj Views,Emaar Properties (P.J.S.C),Finished,100.0,2009-09-01,2009.0,748,DownTown Dubai,Z06,community,False,False,1762.17,0.0
+9,Jumeirah Business Centre1,Al Fajer Properties (L. L. C),Finished,100.0,2011-01-27,2011.0,341,DMCC Master Community,Z03,community,False,False,,0.0
+2210,Midtown - Noor,Deyaar Development (P.J.S.C),Finished,100.0,2023-02-28,2023.0,606,International Media Production Zone,Z02,community,False,False,1338.29,0.0
+1907,Sobha Hartland Greens - Phase III,Sobha L.L.C,Finished,100.0,2021-01-11,2021.0,507,SOBHA HARTLAND,Z12,community,False,False,1860.57,0.0
+1621,Damac Hills (2) - Janusia,Front Line Investment Management L.L.C,Finished,100.0,2021-05-30,2021.0,478,DAMAC HILLS 2,Z14,community,False,False,,0.0
+2705,Greenside Residence,Dubai Hills Estate L.L.C,Active,97.01,,,490,Dubai Hills Estate,Z04,community,True,False,2270.95,100.0
+2418,Lime Gardens,Dubai Hills Estate L.L.C,Finished,100.0,2026-03-31,2026.0,293,Dubai Hills Estate,Z04,community,False,False,2664.47,0.0
+3784,Wynwood Residences by Imtiaz,Imtiaz Gi Real Estate Development L.L.C,Active,26.26,2027-09-30,2027.0,146,Palm Deira,Z08,community,True,False,2430.27,100.0
+3768,Aurelia Residence,Object One Real Estate Development L.L.C,Active,4.46,2028-03-30,2028.0,280,Dubai Sports City,Z02,community,True,False,1241.8,100.0
+3482,Azha Millennium Residences,Azha J V T Residences L.L.C,Active,30.07,2027-09-01,2027.0,200,Jumeirah Village Triangle,Z01,community,True,False,1581.14,100.0
+4403,Azizi Rose,Azizi Developments L.L.C,Active,0.0,2028-07-04,2028.0,226,Down Town Jabal Ali,Z15,community,True,False,1648.18,100.0
+1790,Jumeirah Gate,Al Aseel Investments L.L.C,Finished,100.0,2021-03-28,2021.0,920,Jumeriah Beach Residence - JBR,Z03,community,False,False,3829.53,0.0
+1796,Bloom Heights,Bloom Heights Properties L.L.C,Finished,100.0,2021-02-28,2021.0,692,Jumeirah Village Circle,Z01,community,False,False,1424.82,0.0
+1647,Damac Hills (2) - Pacifica,Front Line Investment Management L.L.C,Finished,100.0,2022-02-10,2022.0,640,DAMAC HILLS 2,Z14,community,False,False,,0.0
+2640,Fashionz 1 by Danube,Danube Properties Development L.L.C,Active,40.0,,,788,Jumeirah Village Triangle,Z01,community,True,False,1741.03,100.0
+1822,Azizi Star Hotel Apartments,Azizi Developments L.L.C,Finished,100.0,2022-01-10,2022.0,500,Al Furjan,Z15,community,False,False,1267.21,0.0
+2553,Bianca,Reportage Prime Properties L.L.C,Active,56.13,2026-12-31,2026.0,653,,Z13,area from address,True,False,1311.96,100.0
+2874,Haven by Aldar 2,Aurora Spv 1 L.L.C,Active,53.41,,,474,,Z13,area from address,True,False,1523.83,78.4
+2850,Grove,Nshama Properties Owned By Nshmi Development One Person Company L.L.C,Active,40.69,,,378,TOWN SQUARE,Z14,community,True,False,1320.81,100.0
+2566,Elevate by Prescott,Prescott Real Estate Development L.L.C,Finished,100.0,2025-03-31,2025.0,223,Arjan,Z01,community,False,False,1548.38,17.6
+2510,399 Hills Park B,National Properties Owned By National Bonds Corporation Sole Proprietorship Psc Sole Proprietorship L.L.C,Finished,100.0,2025-10-31,2025.0,199,Dubai Hills Estate,Z04,community,False,False,2074.93,45.1
+2200,Aykon City 3,Damac Canal One Property Development L.L.C,Active,38.27,2027-12-30,2027.0,1300,,Z06,area from address,True,False,2517.26,100.0
+2284,Peninsula One,Select Global Development L.L.C,Finished,100.0,2024-04-01,2024.0,525,Business Bay,Z06,community,False,False,2685.41,0.0
+142,Seasons Community- Autumn,Seasons Development Limited,Finished,100.0,2013-12-03,2013.0,187,Jumeirah Village Circle,Z01,community,False,False,873.46,0.0
+1932,Damac Hills - Golf Vita,Damac Crescent Properties,Finished,100.0,2021-03-15,2021.0,510,DAMAC HILLS,Z02,community,False,False,1510.07,0.0
+2367,The Pulse Beachfront 3,Dubai South Properties Dwc Llc,Finished,100.0,2025-04-30,2025.0,291,Dubai South Residential District,Z16,community,False,False,1275.72,0.0
+1853,Casa Flores and Eden Apartments,National Properties Owned By National Bonds Corporation Sole Proprietorship Psc Sole Proprietorship L.L.C,Finished,100.0,2019-06-30,2019.0,275,Motor City,Z02,community,False,False,900.0,0.0
+2354,La Violeta 2,North Dubailand Projects L.L.C,Finished,100.0,2024-07-01,2024.0,226,,Z13,area from address,False,False,1680.16,0.0
+2772,The Haven Garden,Metrical Real Estate Development L.L.C,Finished,100.0,,,199,Jumeirah Village Circle,Z01,community,False,False,1180.0,92.0
+3538,Tulip Oasis 11,A M E Real Estate Development L.L.C,Active,93.01,2026-06-30,2026.0,108,Majan,Z13,community,True,True,1319.67,100.0
+3850,Trevino,Avelon Real Estate Development L.L.C,Active,3.98,2027-06-30,2027.0,109,Jumeirah Village Circle,Z01,community,True,False,1868.19,100.0

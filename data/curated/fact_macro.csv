@@ -1,0 +1,92 @@
+source,indicator,code,geo,year,value,is_projection
+World Bank,UAE population,SP.POP.TOTL,UAE,2025,11513149.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2024,10986400.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2023,10483751.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2022,10074977.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2021,9575152.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2020,9401038.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2019,9445785.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2018,9346701.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2017,9223225.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2016,8935095.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2015,8505237.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2014,8059440.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2013,7693031.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2012,7391448.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2011,7104538.0,False
+World Bank,UAE population,SP.POP.TOTL,UAE,2010,6869838.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2025,1839502.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2024,1770017.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2023,1712934.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2022,1659913.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2021,1580701.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2020,1558652.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2019,1572667.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2018,1561755.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2017,1546159.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2016,1502080.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2015,1431530.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2014,1357398.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2013,1294608.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2012,1241795.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2011,1194941.0,False
+World Bank,UAE population aged 0-14,SP.POP.0014.TO,UAE,2010,1159216.0,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2024,50273.5126243239,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2023,49850.6945082084,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2022,50759.7590190204,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2021,44118.4936214315,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2020,37991.738387966,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2019,45938.6084572227,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2018,47135.3478795605,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2017,43733.6242018215,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2016,42721.1136110991,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2015,44910.3458860776,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2014,52725.2307981936,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2013,53247.2278745159,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2012,53141.6251661086,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2011,51921.8890746408,False
+World Bank,UAE GDP per capita (US$),NY.GDP.PCAP.CD,UAE,2010,44795.2846234991,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2010,7.9,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2011,6.7,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2012,4.7,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2013,4.9,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2014,4.6,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2015,7.1,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2016,5.7,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2017,-1.1,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2018,1.5,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2019,1.3,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2020,-8.7,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2021,4.6,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2022,7.5,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2023,4.3,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2024,6.6,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2025,6.2,False
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2026,-3.9,True
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2027,7.7,True
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2028,7.0,True
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2029,5.9,True
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2030,3.7,True
+IMF WEO,UAE real GDP growth (%),NGDP_RPCH,UAE,2031,3.5,True
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2010,6.965,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2011,7.244,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2012,7.539,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2013,7.847,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2014,8.272,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2015,8.738,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2016,9.132,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2017,9.315,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2018,9.379,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2019,9.513,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2020,9.289,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2021,9.861,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2022,10.289,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2023,10.679,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2024,11.294,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2025,11.346,False
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2026,11.575,True
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2027,11.756,True
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2028,11.912,True
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2029,12.055,True
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2030,12.191,True
+IMF WEO,"UAE population (m, IMF)",LP,UAE,2031,12.327,True

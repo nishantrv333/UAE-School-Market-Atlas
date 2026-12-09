@@ -1,0 +1,111 @@
+// UAE School Market Atlas - DAX measures
+// Paste into a measure table ("_Measures") after loading data/curated/*.csv (see powerbi/README.md).
+// Tables: fact_enrolment, fact_fee, fact_project, fact_deal, dim_school, dim_zone, dim_year,
+//         dim_dld_community, mart_zone_screen, dq_results
+
+// ---------- Enrolment ----------
+Students = SUM ( fact_enrolment[students] )
+
+Schools = DISTINCTCOUNT ( fact_enrolment[school_id] )
+
+Students PY =
+VAR y = SELECTEDVALUE ( dim_year[year_start] )
+RETURN CALCULATE ( [Students], REMOVEFILTERS ( dim_year ), dim_year[year_start] = y - 1 )
+
+Students YoY % = DIVIDE ( [Students] - [Students PY], [Students PY] )
+
+Students 3Y CAGR =
+VAR y = SELECTEDVALUE ( dim_year[year_start] )
+VAR s0 = CALCULATE ( [Students], REMOVEFILTERS ( dim_year ), dim_year[year_start] = y - 3 )
+RETURN IF ( s0 > 0, ( [Students] / s0 ) ^ ( 1 / 3 ) - 1 )
+
+Premium Students = CALCULATE ( [Students], dim_school[premium] = TRUE () )
+
+Premium Share % = DIVIDE ( [Premium Students], [Students] )
+
+Premium 3Y CAGR =
+VAR y = SELECTEDVALUE ( dim_year[year_start] )
+VAR s0 = CALCULATE ( [Premium Students], REMOVEFILTERS ( dim_year ), dim_year[year_start] = y - 3 )
+RETURN IF ( s0 > 0, ( [Premium Students] / s0 ) ^ ( 1 / 3 ) - 1 )
+
+Nord Anglia Students = CALCULATE ( [Students], dim_school[nord_anglia] = TRUE () )
+
+Nord Anglia YoY % =
+VAR y = SELECTEDVALUE ( dim_year[year_start] )
+VAR py = CALCULATE ( [Nord Anglia Students], REMOVEFILTERS ( dim_year ), dim_year[year_start] = y - 1 )
+RETURN DIVIDE ( [Nord Anglia Students] - py, py )
+
+Outstanding Share % =
+DIVIDE ( CALCULATE ( [Students], dim_school[latest_rating] = "Outstanding" ), [Students] )
+
+// ---------- Fees ----------
+Median Fee = MEDIAN ( fact_fee[fee_avg] )
+
+Median Fee PY =
+VAR y = SELECTEDVALUE ( dim_year[year_start] )
+RETURN CALCULATE ( [Median Fee], REMOVEFILTERS ( dim_year ), dim_year[year_start] = y - 1 )
+
+Median Fee YoY % = DIVIDE ( [Median Fee] - [Median Fee PY], [Median Fee PY] )
+
+Premium Median Fee = CALCULATE ( [Median Fee], dim_school[premium] = TRUE () )
+
+// ---------- Real estate ----------
+Pipeline Units = CALCULATE ( SUM ( fact_project[total_units] ), fact_project[in_pipeline] = TRUE () )
+
+Units Due by 2029 =
+CALCULATE (
+    SUM ( fact_project[total_units] ),
+    FILTER ( fact_project, fact_project[in_pipeline] && ( fact_project[completion_year] <= 2029 || fact_project[overdue] ) )
+)
+
+Premium Seats 2024-25 =
+CALCULATE ( [Premium Students], dim_year[academic_year] = "2024/25" )
+
+Homes per Premium Seat = DIVIDE ( [Units Due by 2029], MAX ( [Premium Seats 2024-25], 500 ) )
+
+Sales 12m = SUM ( dim_dld_community[sales_12m] )
+
+Median Rent (weighted) =
+DIVIDE (
+    SUMX ( dim_dld_community, dim_dld_community[rent_median] * dim_dld_community[rent_contracts_12m] ),
+    SUM ( dim_dld_community[rent_contracts_12m] )
+)
+
+Family Home Share % =
+DIVIDE ( SUM ( dim_dld_community[family_txn_12m] ), SUM ( dim_dld_community[bedroom_txn_12m] ) )
+
+// ---------- Opportunity screen (What-if parameters: Weight Pipeline, Weight Family, ... 0-40 step 5) ----------
+Opportunity Score =
+VAR wp = [Weight Pipeline Value]
+VAR wf = [Weight Family Value]
+VAR wa = [Weight Affluence Value]
+VAR wm = [Weight Momentum Value]
+VAR wh = [Weight Headroom Value]
+VAR wc = [Weight Competition Value]
+VAR total = wp + wf + wa + wm + wh + wc
+RETURN
+    100 * DIVIDE (
+        wp * AVERAGE ( mart_zone_screen[r_pipeline] ) + wf * AVERAGE ( mart_zone_screen[r_family] )
+            + wa * AVERAGE ( mart_zone_screen[r_affluence] ) + wm * AVERAGE ( mart_zone_screen[r_momentum] )
+            + wh * AVERAGE ( mart_zone_screen[r_headroom] ) + wc * AVERAGE ( mart_zone_screen[r_competition] ),
+        total
+    )
+
+Opportunity Rank =
+RANKX ( ALL ( mart_zone_screen[short_name] ), [Opportunity Score], , DESC, DENSE )
+
+// ---------- Deal pipeline ----------
+Deals = COUNTROWS ( fact_deal )
+
+Deals Completed = CALCULATE ( [Deals], fact_deal[stage] = "Completed" )
+
+Deals Announced = CALCULATE ( [Deals], fact_deal[stage] = "Announced" )
+
+Disclosed Value AED = SUM ( fact_deal[value_aed] )
+
+Undisclosed Deals = CALCULATE ( [Deals], ISBLANK ( fact_deal[value_aed] ) )
+
+// ---------- Data quality ----------
+DQ Pass Rate = DIVIDE ( CALCULATE ( COUNTROWS ( dq_results ), dq_results[result] = "PASS" ), COUNTROWS ( dq_results ) )
+
+DQ Failures = CALCULATE ( COUNTROWS ( dq_results ), dq_results[result] = "FAIL" )

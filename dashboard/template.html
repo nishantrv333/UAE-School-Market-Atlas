@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAE School Market Atlas</title>
+<meta name="claude:search" content="An interactive market-planning dashboard for premium K-12 schools in Dubai, built on public KHDA school data, Dubai Land Department property data and World Bank and IMF APIs. Readers answer four questions in plain language, test enrolment growth with a slider, find any school, re-weight a map of 16 Dubai areas to choose where to build, and scan property, deals, risks and data checks. Navy and turquoise, like an education group's corporate site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a one-minute planning pack for a group head; plain words, one number per idea
+   IDEA an education group's corporate site turned into a planning room: navy masthead, turquoise, pill buttons
+   PICTURE overview: enrolment line with a growth what-if slider; where-to-build: Dubai map of schools and areas
+   COLOUR white ground, navy #111A29 masthead and ink, turquoise #30CCD6 lead, sky #B4EBF5 support, coral for risk
+   TYPE Montserrat 700-800 headings, DM Sans text
+   LAYOUT masthead with headline, clickable KPI tiles and tab pills; each tab opens with a one-line bottom line, then cards */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1220);--ink:light-dark(#111a29,#e9f1f6);--muted:light-dark(#5a6576,#9fb0c2);--line:light-dark(#e2e8ee,#22314a);--panel:light-dark(#f4f9fa,#111b2d);--navy:#111a29;--teal:#30ccd6;--tealink:light-dark(#0a7f88,#5ddbe3);--sky:light-dark(#b4ebf5,#1f4b5c);--coral:light-dark(#d9443f,#ff7a73);--watch:light-dark(#5866d8,#8f9bff);--grey:light-dark(#c3ccd6,#3b4a60)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(22px,2.4vw,28px)}h3{font-size:17px}
+a{color:var(--tealink)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.fig{position:relative;min-height:300px}.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg text{font:13px "DM Sans",sans-serif;fill:var(--muted)}
+svg text.lbl{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{background:#111a29;color:#fff;padding:20px 0 0}
+.brand{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;font-size:14px;color:#b9c6d4}
+.brand b{font-family:Montserrat;font-size:17px;color:#fff}
+.brand b i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--teal);margin-right:8px}
+.mast h1{font-size:clamp(28px,3.4vw,42px);color:#fff;max-width:34ch;margin:26px 0 22px}
+.mast h1 em{font-style:normal;color:var(--teal)}
+body.compact .mast h1{display:none}
+body.compact .kpis{margin-top:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:#24324a;border-radius:16px;overflow:hidden}
+.kpi{background:#16223a;padding:16px 18px;color:#fff;text-decoration:none;display:block}
+.kpi:hover{background:#1b2944}.kpi:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.kpi span{display:block;font-size:13.5px;color:#a9b8c8}
+.kpi strong{display:block;font:800 clamp(24px,2.4vw,30px)/1.1 Montserrat;margin:6px 0 4px;white-space:nowrap}
+.kpi small{font-size:13px;color:var(--teal)}
+.kpi small.neg{color:#ff9a94}
+nav.tabs{display:flex;gap:8px;overflow-x:auto;padding:20px 0;scrollbar-width:none}
+nav.tabs a{flex:none;text-decoration:none;color:#fff;border:1px solid #3a4a64;border-radius:60px;padding:10px 18px;font-weight:500;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav.tabs a:hover{border-color:var(--teal)}
+nav.tabs a[aria-current=page]{background:var(--teal);border-color:var(--teal);color:#111a29;font-weight:700}
+nav.tabs a:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+</style>
+<header class="mast">
+  <div class="wrap">
+    <div class="brand"><b><i></i>UAE School Market Atlas</b><span>Prepared by Nishant Vatnal</span></div>
+    <h1 id="headline">Premium school demand in Dubai is rising <em>11.6% a year</em>. Best area to build next: Arabian Ranches &amp; Mudon.</h1>
+    <div class="kpis" id="kpis"></div>
+    <nav class="tabs" id="tabs" aria-label="Dashboard pages">
+      <a href="#overview">Summary</a><a href="#demand">Demand</a><a href="#supply">Competition</a><a href="#screen">Where to build</a><a href="#property">Property</a><a href="#pipeline">Deals</a><a href="#signals">Risks &amp; signals</a><a href="#data">Data</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+main section{display:none;padding:30px 0 52px}
+main section.on{display:block}
+.bl{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border-left:4px solid var(--teal);border-radius:12px;padding:16px 18px;margin-bottom:22px}
+.bl b{font-family:Montserrat;font-size:clamp(17px,1.8vw,21px);line-height:1.25;letter-spacing:-.01em}
+.bl span{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+.g2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:22px}
+.g2e{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--bg)}
+.card.tint{background:var(--panel)}
+.card h3{margin-bottom:4px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 12px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.mt{margin-top:22px}
+.src{font-size:13px;color:var(--muted);margin-top:10px}
+.ans{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--bg);transition:border-color .15s,transform .15s}
+.ans:hover{border-color:var(--teal);transform:translateY(-2px)}.ans:focus-visible{outline:2px solid var(--teal)}
+.ans q{quotes:none;font-size:14px;color:var(--muted);font-weight:500}
+.ans strong{font:800 clamp(24px,2.6vw,32px)/1.1 Montserrat;letter-spacing:-.02em}
+.ans p{margin:0;font-size:14.5px;color:var(--muted);flex:1}
+.ans em{font-style:normal;font-weight:700;font-size:14px;color:var(--tealink)}
+.ans.r strong{color:var(--coral)}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(120px,14em) minmax(0,1fr) 4.5em;gap:12px;align-items:center;font-size:14.5px}
+.row .bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.row .bar i{display:block;height:100%;border-radius:6px;background:var(--teal)}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.row small{display:block;color:var(--muted);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-weight:700;color:var(--muted);font-size:13px;border-bottom:1px solid var(--line);padding:8px}
+td{border-bottom:1px solid var(--line);padding:9px 8px;vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.pick td{background:color-mix(in srgb,var(--teal) 12%,transparent)}
+th button,td button.lnk{all:unset;cursor:pointer}td button.lnk{font-weight:700;text-decoration:underline;text-decoration-color:var(--teal);text-underline-offset:3px}
+th button:focus-visible,td button.lnk:focus-visible{outline:2px solid var(--teal)}
+.chip{display:inline-block;border-radius:60px;padding:2px 10px;font-size:12.5px;font-weight:700;white-space:nowrap}
+.c-PASS,.c-Opportunity,.c-Completed,.c-Opened,.c-live{background:color-mix(in srgb,var(--teal) 22%,transparent);color:var(--tealink)}
+.c-WARN,.c-Watch,.c-Announced,.c-Approved,.c-cached{background:color-mix(in srgb,var(--watch) 18%,transparent);color:var(--watch)}
+.c-FAIL,.c-Risk{background:color-mix(in srgb,var(--coral) 18%,transparent);color:var(--coral)}
+.c-file,.c-model{background:var(--panel);color:var(--muted)}
+.na{color:var(--tealink);font-weight:700}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.pills button{font:500 14px "DM Sans";border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:60px;padding:8px 14px;min-height:40px;cursor:pointer}
+.pills button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+:root[data-theme=dark] .pills button[aria-pressed=true]{background:var(--teal);color:#111a29}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pills button[aria-pressed=true]{background:var(--teal);color:#111a29}}
+.pills button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+input[type=range]{width:100%;accent-color:#30ccd6;min-height:32px}
+input[type=search]{font:16px "DM Sans";width:100%;padding:10px 14px;border:1px solid var(--line);border-radius:60px;background:var(--bg);color:var(--ink);min-height:44px}
+input[type=search]:focus-visible{outline:2px solid var(--teal)}
+.big{font:800 clamp(28px,3vw,38px)/1.05 Montserrat;letter-spacing:-.02em}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:14px;margin-top:12px}
+.stat div{border-top:1px solid var(--line);padding-top:8px}.stat b{display:block;font:700 20px Montserrat}.stat span{font-size:13px;color:var(--muted)}
+details{margin-top:14px}summary{cursor:pointer;font-weight:700;color:var(--tealink);min-height:32px}
+#tip{position:fixed;pointer-events:none;background:#111a29;color:#fff;font-size:13px;line-height:1.4;padding:8px 10px;border-radius:10px;max-width:260px;z-index:9;display:none;box-shadow:0 6px 18px #0004}
+footer{border-top:1px solid var(--line);padding:18px 0 28px;font-size:13px;color:var(--muted)}
+@media (max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.g2,.g2e{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,9em) minmax(0,1fr) 4em}}
+@media (max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:last-child{grid-column:1/-1}body.compact .kpis{display:none}.g4{grid-template-columns:minmax(0,1fr)}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--muted);text-align:left}}
+</style>
+<main class="wrap">
+
+<section id="overview">
+  <div class="g4" id="answers"></div>
+  <div class="g2 mt">
+    <div class="card">
+      <h3>Dubai private school students: what if growth is faster or slower?</h3>
+      <p class="sub">Drag the slider or pick a case. The shaded band is the realistic range.</p>
+      <div class="pills" id="caseBtns"></div>
+      <div class="fig" style="min-height:360px"><svg id="chEnrol" role="img" aria-label="Line chart of Dubai private school students from 2010/11 with a forecast to 2031/32"></svg></div>
+    </div>
+    <div class="card tint">
+      <h3><label for="gSlider">Growth a year: <span id="gVal">5.4%</span></label></h3>
+      <input id="gSlider" type="range" min="1" max="10" step="0.1" value="5.4">
+      <p class="sub" style="display:flex;justify-content:space-between"><span>1%</span><span>Past 15 years averaged <b id="gAvg">5.4%</b></span><span>10%</span></p>
+      <div class="big" id="gOut">528,385</div>
+      <p class="sub" id="gYear">students in 2031/32</p>
+      <div class="stat" id="gStats" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div>
+      <p class="src" id="gNote"></p>
+    </div>
+  </div>
+  <div class="card mt">
+    <h3>Skills this project shows</h3>
+    <p class="sub">Matched to "The Successful Candidate will possess". Select one to see it.</p>
+    <div class="g4" id="skills" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px"></div>
+  </div>
+</section>
+
+<section id="demand">
+  <div class="bl"><div><span>Bottom line</span><b id="blDemand">Families, not headline population, drive school demand: premium enrolment grew faster than any other measure.</b></div></div>
+  <div class="g2e">
+    <div class="card"><h3>Growth since 2021</h3><p class="sub">Hover a bar for the numbers.</p><div class="rows" id="growthRows"></div><p class="src" id="u20note"></p></div>
+    <div class="card"><h3>Premium schools' share of all students</h3><p class="sub">Premium = fees of AED 55k+ a year. Dotted = forecast.</p><div class="fig" style="min-height:260px"><svg id="chShare"></svg></div></div>
+  </div>
+  <div class="g2e mt">
+    <div class="card"><h3>Students in 2031/32: three cases</h3><p class="sub">From <span id="fromNow"></span> today.</p><div class="g4" id="cases" style="grid-template-columns:repeat(3,minmax(0,1fr))"></div><p class="src" id="btNote"></p></div>
+    <div class="card"><h3>UAE economy: dip in 2026, rebound in 2027</h3><p class="sub">IMF real GDP growth. Lighter bars are forecasts.</p><div class="fig" style="min-height:240px"><svg id="chGdp"></svg></div></div>
+  </div>
+</section>
+
+<section id="supply">
+  <div class="bl"><div><span>Bottom line</span><b id="blSupply">Nord Anglia's Dubai schools are growing 3x faster than premium rivals, but 7 new UK and IB schools opened this year.</b></div></div>
+  <div class="g2">
+    <div class="card">
+      <h3>Every Dubai school: price against growth</h3>
+      <p class="sub">Further right = higher fees. Higher up = growing faster. Bigger = more students.</p>
+      <div class="pills" id="currPills"></div>
+      <div class="fig" style="min-height:400px"><svg id="chScatter" role="img" aria-label="Scatter of schools by fee and growth"></svg></div>
+      <div class="legend" id="ratingLegend"></div>
+    </div>
+    <div class="card tint">
+      <h3>Find a school</h3>
+      <input type="search" id="findSchool" list="schoolList" placeholder="Type a name, e.g. Repton, GEMS, Harrow" aria-label="Find a school">
+      <datalist id="schoolList"></datalist>
+      <div id="schoolCard" class="mt"></div>
+    </div>
+  </div>
+  <div class="g2e mt">
+    <div class="card"><h3>Student growth in 2024/25</h3><p class="sub">Nord Anglia against the median premium UK / IB school.</p><div class="rows" id="benchRows"></div></div>
+    <div class="card"><h3>Typical annual fee</h3><p class="sub">Same 157 schools every year. Fees frozen 2020-23 and again for 2026/27.</p><div class="fig" style="min-height:240px"><svg id="chFee"></svg></div><div class="legend"><span><i style="background:var(--teal)"></i>Premium schools</span><span><i style="background:var(--ink)"></i>All schools</span></div></div>
+  </div>
+  <div class="card mt"><h3>New rivals opening in 2026-27</h3><p class="sub">7 schools, 16,846 places. All UK or IB.</p><div class="g4" id="newCards" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px"></div></div>
+</section>
+
+<section id="screen">
+  <div class="bl"><div><span>Bottom line</span><b id="blScreen">Arabian Ranches &amp; Mudon ranks first: the most new homes, wealthy families and few premium schools.</b></div></div>
+  <div class="g2">
+    <div class="card"><h3>Dubai: schools and the 16 planning areas</h3><p class="sub">Select a circle. Bigger circle = more new homes; darker = higher score. Ringed dots = Nord Anglia.</p><div class="fig" style="min-height:clamp(380px,46vw,560px)"><svg id="chMap" style="overflow:hidden" role="img" aria-label="Map of Dubai schools and area scores"></svg></div></div>
+    <div class="card tint"><h3>What matters most to you?</h3><p class="sub">Pick a view or move the sliders. The ranking updates.</p><div class="pills" id="presets"></div><div id="sliders"></div><p class="src" id="robust"></p></div>
+  </div>
+  <div class="g2 mt">
+    <div class="card"><h3>Ranking</h3><p class="sub">Select an area for its details. Arrows show moves against the balanced view.</p><div class="scroll"><table id="zoneTable"></table></div></div>
+    <div class="card tint" id="zoneDetail" style="align-self:start;position:sticky;top:16px"></div>
+  </div>
+</section>
+
+<section id="property">
+  <div class="bl"><div><span>Bottom line</span><b id="blProperty">Dubai home sales have cooled, but 265k new homes are still coming, mostly in 2027-28.</b></div></div>
+  <div class="g2e">
+    <div class="card"><h3>Dubai home sales per month</h3><p class="sub" id="salesSub"></p><div class="fig" style="min-height:260px"><svg id="chSales"></svg></div></div>
+    <div class="card"><h3>New homes by expected handover year</h3><p class="sub">Overdue = late but still under way.</p><div class="fig" style="min-height:260px"><svg id="chPipe"></svg></div></div>
+  </div>
+  <div class="g2e mt">
+    <div class="card"><h3>New homes against premium school places</h3><p class="sub">Light bar = homes due by 2029. Turquoise = premium places today.</p><div class="rows" id="unitRows"></div></div>
+    <div class="card tint"><h3>Abu Dhabi rises while Dubai cools</h3><p class="sub">Change on a year earlier.</p><div class="rows" id="adRows"></div></div>
+  </div>
+</section>
+
+<section id="pipeline">
+  <div class="bl"><div><span>Bottom line</span><b id="blDeals">26 school deals in the UAE and region since 2021; school buildings now trade as investments too.</b></div></div>
+  <div class="card"><h3>Deals over time</h3><p class="sub">Select a dot. Bigger = higher price; hollow = price not disclosed; turquoise = Nord Anglia.</p><div class="fig" style="min-height:220px"><svg id="chDeals"></svg></div><div id="dealPick" class="src"></div></div>
+  <div class="g2e mt">
+    <div class="card"><h3>Deals by type</h3><div class="rows" id="dealRows"></div><p class="src" id="dealNote"></p></div>
+    <div class="card tint"><h3>How a pipeline would be tracked</h3><p class="sub">Stages from first look to done.</p><div class="rows" id="stageRows"></div></div>
+  </div>
+  <div class="card mt"><div class="pills" id="dealPills"></div><div class="scroll"><table id="dealTable"></table></div><div class="pills mt"><button type="button" id="dealMore" aria-pressed="false"></button></div></div>
+</section>
+
+<section id="signals">
+  <div class="bl"><div><span>Bottom line</span><b id="blSignals">Watch three things: new UK and IB rivals, the fee freeze and the property slowdown.</b></div></div>
+  <div class="pills" id="sigPills"></div>
+  <div class="g2e" id="sigCards"></div>
+  <details class="card mt"><summary>Event log with sources</summary><div class="scroll mt"><table class="stack" id="evTable"></table></div></details>
+</section>
+
+<section id="data">
+  <div class="bl"><div><span>Bottom line</span><b id="blData">8 public sources in one database, refreshed with one command and checked by 32 automatic tests.</b></div></div>
+  <div class="g4" id="flow" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px"></div>
+  <div class="card mt"><h3>Sources</h3><div class="scroll"><table class="stack" id="srcTable"></table></div></div>
+  <details class="card mt"><summary id="dqSum">Data-quality tests</summary><div class="scroll mt"><table id="dqTable"></table></div></details>
+  <details class="card mt"><summary>Last refresh log</summary><div class="scroll mt"><table id="logTable"></table></div></details>
+</section>
+</main>
+<footer><div class="wrap">Independent project using public data only. Not produced by or affiliated with Nord Anglia Education. Data to <span id="asof"></span>.</div></footer>
+<div id="tip"></div>
+
+<script>window.ATLAS=/*__ATLAS_DATA__*/null;</script>
+<script>
+{
+const D = window.ATLAS, $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const n0 = x => x == null || isNaN(x) ? '–' : Math.round(x).toLocaleString('en-GB');
+const k = x => x == null || isNaN(x) ? '–' : (x >= 1e9 ? (x/1e9).toFixed(1)+'bn' : x >= 1e6 ? (x/1e6).toFixed(x >= 1e8 ? 0 : 2)+'m' : x >= 1e4 ? Math.round(x/1e3)+'k' : n0(x));
+const sg = (x, d=1) => x == null || isNaN(x) ? '–' : (x > 0 ? '+' : '') + x.toFixed(d) + '%';
+const nm = s => String(s).replace('/', ' & ');
+const tip = $('#tip');
+const showTip = (e, html) => { tip.innerHTML = html; tip.style.display = 'block'; tip.style.left = Math.min(e.clientX + 14, innerWidth - 270) + 'px'; tip.style.top = (e.clientY + 14) + 'px'; };
+const hideTip = () => tip.style.display = 'none';
+const hover = (root, sel, f) => root.querySelectorAll(sel).forEach(el => { el.onmousemove = e => showTip(e, f(el)); el.onmouseleave = hideTip; });
+const ok = el => el.clientWidth > 80 && el.clientHeight > 80;
+const observe = (el, fn) => { const ro = new ResizeObserver(() => { if (el.clientWidth > 80 && el.clientHeight > 80) fn(); }); ro.observe(el); };
+const sum = (a, f) => a.reduce((t, x) => t + (f(x) || 0), 0);
+const zoneName = Object.fromEntries(D.zones.map(z => [z.zone_id, nm(z.short_name)]));
+
+/* ---------- numbers ---------- */
+const enr = D.enrolment, last = enr[enr.length - 1], prev = enr[enr.length - 2];
+const sch = D.schools, prem = sch.filter(s => s.premium);
+const seg = y => D.segments.filter(r => r.academic_year === y);
+const premOf = y => sum(seg(y).filter(r => /Premium|Top/.test(r.fee_band)), r => r.students);
+const premCagr = 100 * (Math.pow(premOf('2024/25') / premOf('2021/22'), 1/3) - 1);
+const na = sch.filter(s => s.nord_anglia), naNow = sum(na, s => s.students_2425), naPrev = sum(na, s => s.students_2425 / (1 + s.yoy_pct / 100));
+const naG = 100 * (naNow / naPrev - 1);
+const pipeUnits = sum(D.pipeline, r => r.units), pipe2728 = sum(D.pipeline.filter(r => r.handover === '2027' || r.handover === '2028'), r => r.units);
+const fc = D.forecast, fcLast = fc[fc.length - 1], H = fc.length;
+const gOf = v => 100 * (Math.pow(v / last.students, 1 / H) - 1);
+const G = {Low: gOf(fcLast.low), Base: gOf(fcLast.base), High: gOf(fcLast.high)};
+const bench = D.benchmark, peer = bench.find(b => !b.nord_anglia);
+const dqPass = D.dq.filter(t => t.result === 'PASS').length;
+$('#asof').textContent = new Date(D.meta.as_of + 'T12:00').toLocaleDateString('en-GB', {day:'numeric', month:'long', year:'numeric'});
+
+/* ---------- area scoring (shared) ---------- */
+const FACT = [['pipeline','New homes coming','r_pipeline'],['family','Family-size homes','r_family'],['affluence','Wealth (rents)','r_affluence'],['momentum','Premium demand growth','r_momentum'],['headroom','Room for a new school','r_headroom'],['competition','Few new rivals','r_competition']];
+const PRESETS = {Balanced: {...D.weights}, 'Most new homes': {pipeline:35,family:20,affluence:15,momentum:10,headroom:15,competition:5}, 'Wealthiest families': {pipeline:10,family:15,affluence:30,momentum:30,headroom:5,competition:10}, 'Least competition': {pipeline:20,family:10,affluence:15,momentum:15,headroom:15,competition:25}};
+let W = {...D.weights};
+const score = (z, w) => { const t = FACT.reduce((a, f) => a + w[f[0]], 0) || 1; return 100 * FACT.reduce((a, f) => a + w[f[0]] * z[f[2]], 0) / t; };
+const ranked = w => D.zones.map(z => ({...z, s: score(z, w)})).sort((a, b) => b.s - a.s);
+const baseRank = Object.fromEntries(ranked(D.weights).map((z, i) => [z.zone_id, i + 1]));
+const top = ranked(D.weights), t1 = top[0];
+
+/* ---------- masthead ---------- */
+$('#headline').innerHTML = `Premium school demand in Dubai is rising <em>${premCagr.toFixed(1)}% a year</em>. Best area to build next: ${esc(nm(t1.short_name))}.`;
+const kp = [
+  ['#demand', 'Students in Dubai private schools', n0(last.students), sg(100 * (last.students / prev.students - 1)) + ' this year'],
+  ['#demand', 'In premium schools (AED 55k+)', n0(sum(prem, s => s.students_2425)), sg(premCagr) + ' a year since 2021'],
+  ['#supply', 'At Nord Anglia Dubai', n0(naNow), sg(naG) + ' last year'],
+  ['#property', 'New homes coming', k(pipeUnits), k(pipe2728) + ' in 2027-28'],
+  ['#supply', 'New rival school places', '16,846', '7 UK / IB schools this year', 1],
+];
+$('#kpis').innerHTML = kp.map(x => `<a class="kpi" href="${x[0]}"><span>${x[1]}</span><strong>${x[2]}</strong><small class="${x[4] ? 'neg' : ''}">${esc(x[3])}</small></a>`).join('');
+
+/* ---------- routing ---------- */
+const tabs = [...document.querySelectorAll('nav.tabs a')];
+const route = () => {
+  const id = (location.hash || '#overview').slice(1), ok = tabs.some(a => a.hash === '#' + id) ? id : 'overview';
+  document.querySelectorAll('main section').forEach(s => s.classList.toggle('on', s.id === ok));
+  tabs.forEach(a => { if (a.hash === '#' + ok) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  document.body.classList.toggle('compact', ok !== 'overview');
+  const cur = tabs.find(a => a.hash === '#' + ok), nav = $('#tabs'); if (cur) nav.scrollLeft = Math.max(0, cur.offsetLeft - nav.offsetLeft - 16);
+  hideTip();
+};
+addEventListener('hashchange', route); route();
+
+/* ---------- chart helpers ---------- */
+function frame(svg, pad) { const W = svg.clientWidth, H = svg.clientHeight; return {W, H, x0: pad[3], x1: W - pad[1], y0: H - pad[2], y1: pad[0]}; }
+function niceStep(v) { const p = Math.pow(10, Math.floor(Math.log10(v)) - 1); for (const m of [1, 2, 2.5, 5, 10, 20, 25, 50, 100]) if (Math.ceil(v / (m * p) - 1e-9) <= 7) return m * p; return 100 * p; }
+function niceMax(v) { const st = niceStep(v); return Math.ceil(v / st - 1e-9) * st; }
+function yAxis(f, max, fmt, min = 0, ticks = 4) {
+  if (min === 0 && max > 10) ticks = Math.round(max / niceStep(max));
+  let s = '';
+  for (let i = 0; i <= ticks; i++) { const v = min + (max - min) * i / ticks, y = f.y0 - (f.y0 - f.y1) * i / ticks;
+    s += `<line x1="${f.x0}" x2="${f.x1}" y1="${y}" y2="${y}" stroke="var(--line)"/><text x="${f.x0 - 8}" y="${y + 4}" text-anchor="end">${fmt(v)}</text>`; }
+  return s;
+}
+const kf = v => v ? Math.round(v / 1000) + 'k' : '0';
+
+/* ---------- summary: four answers ---------- */
+const harrow = D.new_schools.find(s => /Harrow/.test(s.school));
+const ANS = [
+  ['#demand', 'How fast is demand growing?', premCagr.toFixed(1) + '% a year', `Premium enrolment since 2021, against ${(100 * (Math.pow(enr.find(r => r.academic_year === '2024/25').students / enr.find(r => r.academic_year === '2021/22').students, 1/3) - 1)).toFixed(1)}% for all schools.`],
+  ['#screen', 'Where should we build next?', nm(t1.short_name), `${k(t1.units_due_2029)} new homes by 2029 and only ${n0(t1.premium_students)} premium places today.`],
+  ['#supply', 'How is Nord Anglia doing?', sg(naG, 0) + ' students', `Last year, against ${sg(peer.yoy_pct)} for the typical premium rival.`],
+  ['#signals', 'What could hurt us?', 'New rivals', `${harrow ? 'Harrow opened next to NAS Dubai' : '7 new UK / IB schools'}; fees are frozen for 2026/27.`, 'r'],
+];
+$('#answers').innerHTML = ANS.map(a => `<a class="ans ${a[4] || ''}" href="${a[0]}"><q>${a[1]}</q><strong>${esc(a[2])}</strong><p>${esc(a[3])}</p><em>See why →</em></a>`).join('');
+
+/* ---------- summary: growth what-if ---------- */
+const enrolYears = enr.filter(r => r.academic_year >= '2010/11');
+let g = G.Base;
+const proj = gr => fc.map((r, i) => last.students * Math.pow(1 + gr / 100, i + 1));
+function drawEnrol() {
+  if (!ok($('#chEnrol'))) return;
+  const svg = $('#chEnrol'), f = frame(svg, [24, 18, 30, 48]);
+  const yrs = enrolYears.map(r => r.academic_year).concat(fc.map(r => r.academic_year)), p = proj(g);
+  const max = niceMax(Math.max(fcLast.high, p[H - 1])), X = i => f.x0 + (f.x1 - f.x0) * i / (yrs.length - 1), Y = v => f.y0 - (f.y0 - f.y1) * v / max;
+  const n = enrolYears.length, lastI = n - 1;
+  const band = [[lastI, last.students, last.students]].concat(fc.map((r, i) => [n + i, r.low, r.high]));
+  const area = 'M' + band.map(b => X(b[0]) + ',' + Y(b[2])).join('L') + 'L' + band.slice().reverse().map(b => X(b[0]) + ',' + Y(b[1])).join('L') + 'Z';
+  const step = svg.clientWidth < 520 ? 4 : 2;
+  let s = yAxis(f, max, kf);
+  yrs.forEach((y, i) => { if (i % step === 0) s += `<text x="${X(i)}" y="${f.H - 8}" text-anchor="middle">${y.slice(0, 4)}</text>`; });
+  s += `<path d="${area}" fill="var(--sky)" opacity=".7"/>`;
+  s += `<polyline points="${enrolYears.map((r, i) => X(i) + ',' + Y(r.students)).join(' ')}" fill="none" stroke="var(--ink)" stroke-width="2.5"/>`;
+  s += `<polyline points="${[[lastI, last.students]].concat(p.map((v, i) => [n + i, v])).map(q => X(q[0]) + ',' + Y(q[1])).join(' ')}" fill="none" stroke="var(--teal)" stroke-width="3.5"/>`;
+  s += `<circle cx="${X(yrs.length - 1)}" cy="${Y(p[H - 1])}" r="6" fill="var(--teal)"/><text class="lbl" x="${X(yrs.length - 1)}" y="${Math.max(14, Y(p[H - 1]) - 14)}" text-anchor="end" style="fill:var(--tealink);font-weight:700;font-size:14px">${k(p[H - 1])}</text>`;
+  s += `<text class="lbl" x="${X(lastI) - 8}" y="${Y(last.students) - 12}" text-anchor="end" style="fill:var(--ink);font-weight:700">Today ${k(last.students)}</text>`;
+  enrolYears.forEach((r, i) => s += `<circle cx="${X(i)}" cy="${Y(r.students)}" r="10" fill="transparent" data-i="${i}"/>`);
+  svg.innerHTML = s;
+  hover(svg, 'circle[data-i]', c => { const r = enrolYears[+c.dataset.i]; return `<b>${r.academic_year}</b><br>${n0(r.students)} students`; });
+}
+function setG(v, from) {
+  g = +v; $('#gSlider').value = g.toFixed(1); $('#gVal').textContent = g.toFixed(1) + '%';
+  const p = proj(g), add = p[H - 1] - last.students;
+  $('#gOut').textContent = n0(p[H - 1]); $('#gYear').textContent = `students in ${fcLast.academic_year}`;
+  $('#gStats').innerHTML = `<div><b>+${k(add)}</b><span>more students than today</span></div><div><b>${Math.round(add / 1800)}</b><span>new schools needed</span></div><div><b>${(add / 1800 / H).toFixed(0)} a year</b><span>schools to open</span></div><div><b>${fcLast.premium_share_pct.toFixed(0)}%</b><span>in premium schools</span></div>`;
+  $('#caseBtns').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', from === b.dataset.c));
+  drawEnrol();
+}
+$('#caseBtns').innerHTML = Object.entries(G).map(([c, v]) => `<button type="button" data-c="${c}" aria-pressed="${c === 'Base'}">${c === 'Base' ? 'Most likely' : c === 'Low' ? 'Slow' : 'Fast'} (${v.toFixed(1)}%)</button>`).join('');
+$('#caseBtns').onclick = e => { const b = e.target.closest('button'); if (b) setG(G[b.dataset.c], b.dataset.c); };
+$('#gSlider').oninput = e => setG(e.target.value, null);
+$('#gAvg').textContent = G.Base.toFixed(1) + '%';
+$('#gNote').innerHTML = `<b style="color:var(--ink)">Even the slow case needs ${Math.round((fcLast.low - last.students) / 1800)} new schools by ${fcLast.academic_year}.</b> One school = 1,800 places.`;
+observe($('#chEnrol'), drawEnrol);
+setG(G.Base, 'Base');
+
+const SK = [
+  ['SQL & Python', '10 Python modules, 9 SQL views; cleans messy school files automatically', '#data'],
+  ['Dashboards (Power BI or similar)', 'This dashboard, plus a Power BI kit with DAX measures', '#screen'],
+  ['Large multi-source data', `8 sources, ${n0(D.meta.rows_loaded)} rows joined in one database`, '#data'],
+  ['APIs & automated loading', 'World Bank, IMF, property data; weekly auto-refresh', '#data'],
+  ['Commercial insight', 'Where to build, how much demand, how rivals move', '#screen'],
+  ['Data quality', `${dqPass} of ${D.dq.length} automatic checks pass; totals match KHDA within 0.2%`, '#data'],
+  ['Clear for senior readers', 'Plain answers first, detail one click away', '#overview'],
+  ['Several workstreams', 'Research, data, model, checks and design delivered end to end', '#data'],
+  ['Pipeline & deal tracking', '26-deal UAE tracker with stages, values and sources', '#pipeline'],
+];
+$('#skills').innerHTML = SK.map(s => `<a class="ans" href="${s[2]}" style="padding:14px;gap:2px"><b style="font-family:Montserrat;font-size:15px">✓ ${esc(s[0])}</b><p style="font-size:13.5px">${esc(s[1])}</p></a>`).join('');
+
+/* ---------- demand ---------- */
+const age = y => D.age.filter(a => a.year === y), u = y => age(y).find(a => a.age_group === 'Under 20').population, all = y => sum(age(y), a => a.population);
+const e21 = enr.find(r => r.academic_year === '2021/22').students, e25 = enr.find(r => r.academic_year === '2025/26').students;
+const gr = [['Dubai population', all(2021), all(2025), '2021-2025', 'var(--grey)'], ['Children and teens (under 20)', u(2021), u(2025), '2021-2025', 'var(--watch)'], ['Private school students', e21, e25, '2021/22-2025/26', 'var(--grey)'], ['Premium school students', premOf('2021/22'), premOf('2024/25'), '2021/22-2024/25', 'var(--teal)']];
+const gmax = Math.max(...gr.map(x => x[2] / x[1] - 1));
+$('#growthRows').innerHTML = gr.map((x, i) => `<div class="row" data-i="${i}"><div><b>${x[0]}</b><small>${x[3]}</small></div><div class="bar"><i style="width:${100 * (x[2] / x[1] - 1) / gmax}%;background:${x[4]}"></i></div><div class="v">${sg(100 * (x[2] / x[1] - 1), 0)}</div></div>`).join('');
+hover($('#growthRows'), '.row', el => { const x = gr[+el.dataset.i]; return `<b>${x[0]}</b><br>${n0(x[1])} to ${n0(x[2])}`; });
+$('#u20note').textContent = `Only ${Math.round(100 * (u(2025) - u(2021)) / (all(2025) - all(2021)))}% of Dubai's ${((all(2025) - all(2021)) / 1e6).toFixed(1)}m new residents since 2021 are under 20.`;
+const shareYrs = [...new Set(D.segments.map(r => r.academic_year))].map(y => [y, 100 * premOf(y) / sum(seg(y), r => r.students)]);
+$('#blDemand').textContent = `Premium schools now teach ${shareYrs[shareYrs.length - 1][1].toFixed(0)}% of Dubai's students, up from ${shareYrs[0][1].toFixed(0)}% in ${shareYrs[0][0].slice(0, 4)}, and their share keeps rising.`;
+function drawShare() {
+  if (!ok($('#chShare'))) return;
+  const svg = $('#chShare'), f = frame(svg, [24, 30, 26, 40]); const pts = shareYrs.concat(fc.map(r => [r.academic_year, r.premium_share_pct]));
+  const yr = i => +pts[i][0].slice(0, 4), y0 = yr(0), y1 = yr(pts.length - 1);
+  const X = i => f.x0 + (f.x1 - f.x0) * (yr(i) - y0) / (y1 - y0), Y = v => f.y0 - (f.y0 - f.y1) * v / 40, nA = shareYrs.length;
+  let s = yAxis(f, 40, v => v + '%', 0, 4);
+  s += `<path d="M${X(0)},${Y(0)}L${shareYrs.map((p, i) => X(i) + ',' + Y(p[1])).join('L')}L${X(nA - 1)},${Y(0)}Z" fill="var(--teal)" opacity=".18"/>`;
+  s += `<polyline points="${shareYrs.map((p, i) => X(i) + ',' + Y(p[1])).join(' ')}" fill="none" stroke="var(--tealink)" stroke-width="3"/>`;
+  s += `<polyline points="${pts.slice(nA - 1).map((p, i) => X(nA - 1 + i) + ',' + Y(p[1])).join(' ')}" fill="none" stroke="var(--tealink)" stroke-width="2.5" stroke-dasharray="4 5"/>`;
+  [[0, shareYrs[0][1]], [nA - 1, shareYrs[nA - 1][1]], [pts.length - 1, pts[pts.length - 1][1]]].forEach(([i, v]) => s += `<circle cx="${X(i)}" cy="${Y(v)}" r="4.5" fill="var(--tealink)"/><text class="lbl" x="${X(i)}" y="${Y(v) - 12}" text-anchor="middle" style="fill:var(--ink);font-weight:700">${v.toFixed(0)}%</text>`);
+  for (let y = y0; y <= y1; y += 4) s += `<text x="${f.x0 + (f.x1 - f.x0) * (y - y0) / (y1 - y0)}" y="${f.H - 6}" text-anchor="middle">${y}</text>`;
+  pts.forEach((p, i) => s += `<circle cx="${X(i)}" cy="${Y(p[1])}" r="10" fill="transparent" data-i="${i}"/>`);
+  svg.innerHTML = s; hover(svg, 'circle[data-i]', c => { const p = pts[+c.dataset.i]; return `<b>${p[0]}</b><br>${p[1].toFixed(1)}% of students${+c.dataset.i >= nA ? ' (forecast)' : ''}`; });
+}
+observe($('#chShare'), drawShare);
+$('#fromNow').textContent = n0(last.students);
+$('#cases').innerHTML = [['Slow', fcLast.low, G.Low], ['Most likely', fcLast.base, G.Base], ['Fast', fcLast.high, G.High]].map(c => `<div style="border-top:3px solid ${c[0] === 'Most likely' ? 'var(--teal)' : 'var(--line)'};padding-top:10px"><span style="font-size:13px;color:var(--muted)">${c[0]} (${c[2].toFixed(1)}% a year)</span><div style="font:800 24px Montserrat">${k(c[1])}</div><span style="font-size:13px;color:var(--muted)">${Math.round((c[1] - last.students) / 1800)} new schools</span></div>`).join('');
+const bt = D.backtest.slice().sort((a, b) => a.mape_pct - b.mape_pct);
+$('#btNote').textContent = `Tested on 2022-2026: the chosen method missed by ${bt[0].mape_pct}% on average, against ${bt[bt.length - 1].mape_pct}% for a flat guess.`;
+function drawGdp() {
+  if (!ok($('#chGdp'))) return;
+  const svg = $('#chGdp'), f = frame(svg, [12, 8, 26, 36]); const gg = D.macro.filter(m => m.code === 'NGDP_RPCH' && m.year >= 2015);
+  const mn = -10, mx = 10, Y = v => f.y0 - (f.y0 - f.y1) * (v - mn) / (mx - mn), bw = (f.x1 - f.x0) / gg.length;
+  let s = yAxis(f, mx, v => v + '%', mn);
+  gg.forEach((r, i) => { const h = Math.abs(Y(r.value) - Y(0));
+    s += `<rect x="${f.x0 + i * bw + 3}" y="${r.value >= 0 ? Y(r.value) : Y(0)}" width="${bw - 6}" height="${h}" fill="${r.value < 0 ? 'var(--coral)' : 'var(--teal)'}" opacity="${r.is_projection ? .45 : 1}" data-i="${i}"/>`;
+    if (svg.clientWidth > 520 ? i % 2 === 0 : i % 4 === 0) s += `<text x="${f.x0 + i * bw + bw / 2}" y="${f.H - 6}" text-anchor="middle">${r.year}</text>`; });
+  svg.innerHTML = s; hover(svg, 'rect', el => { const r = gg[+el.dataset.i]; return `${r.year}: ${sg(r.value)}${r.is_projection ? ' (IMF forecast)' : ''}`; });
+}
+observe($('#chGdp'), drawGdp);
+
+/* ---------- competition ---------- */
+const RC = {'Outstanding': 'var(--tealink)', 'Very good': 'var(--teal)', 'Good': 'var(--sky)', 'Acceptable': 'var(--grey)', 'Weak': 'var(--coral)', 'Very weak': 'var(--coral)', 'Not yet rated': 'var(--line)'};
+$('#ratingLegend').innerHTML = '<span>KHDA rating:</span>' + ['Outstanding', 'Very good', 'Good', 'Acceptable', 'Weak'].map(r => `<span><i style="background:${RC[r]};height:10px;width:10px;border-radius:50%"></i>${r}</span>`).join('') + '<span>Ringed = Nord Anglia</span>';
+$('#blSupply').textContent = `Nord Anglia's Dubai schools grew ${Math.round(naG / peer.yoy_pct)}x faster than the typical premium rival last year, but 7 new UK and IB schools opened this year.`;
+const CURR = ['All', 'UK', 'UK + IB', 'IB', 'US', 'Indian', 'Other'];
+let curr = 'All', found = null;
+$('#currPills').innerHTML = CURR.map(c => `<button type="button" aria-pressed="${c === curr}" data-c="${c}">${c}</button>`).join('');
+$('#currPills').onclick = e => { const b = e.target.closest('button'); if (!b) return; curr = b.dataset.c; $('#currPills').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); drawScatter(); };
+const fee = (a, b) => a && b ? `AED ${k(a)}-${k(b)}` : a ? `from AED ${k(a)}` : 'fees not published';
+const short = s => s.replace(/ (L\.?L\.?C|FZ-?LLC|FZE|FZ)\.?$/i, '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
+function drawScatter() {
+  if (!ok($('#chScatter'))) return;
+  const svg = $('#chScatter'), f = frame(svg, [24, 16, 40, 48]);
+  const pts = sch.filter(s => s.fee_avg_2425 && s.cagr_3y_pct != null && (curr === 'All' || (curr === 'Other' ? !['UK','UK + IB','IB','US','Indian'].includes(s.curriculum_group) : s.curriculum_group === curr)));
+  const X = v => f.x0 + (f.x1 - f.x0) * v / 130000, Y = v => f.y0 - (f.y0 - f.y1) * (Math.max(-20, Math.min(60, v)) + 20) / 80;
+  let s = yAxis(f, 60, v => v + '%', -20);
+  s += `<rect x="${X(55000)}" y="${f.y1}" width="${f.x1 - X(55000)}" height="${f.y0 - f.y1}" fill="var(--teal)" opacity=".07"/><text x="${X(55000) + 6}" y="${f.y1 - 8}" style="fill:var(--tealink);font-weight:700">Premium (AED 55k+)</text>`;
+  [0, 30000, 55000, 80000, 110000].forEach(v => s += `<text x="${X(v)}" y="${f.y0 + 18}" text-anchor="middle">${v ? v / 1000 + 'k' : '0'}</text>`);
+  s += `<text x="${f.x1}" y="${f.H - 2}" text-anchor="end">Average fee a year (AED)</text>${svg.clientWidth > 520 ? `<text x="${f.x0 + 4}" y="${f.y1 - 8}">Student growth a year</text>` : ''}`;
+  pts.sort((a, b) => b.students_2425 - a.students_2425).forEach(p => { const r = 3 + Math.sqrt(p.students_2425 || 0) / 8, hi = found && found.school_id === p.school_id;
+    s += `<circle cx="${X(p.fee_avg_2425)}" cy="${Y(p.cagr_3y_pct)}" r="${r}" fill="${RC[p.latest_rating]}" fill-opacity="${found && !hi ? .35 : .85}" stroke="${p.nord_anglia || hi ? 'var(--ink)' : 'var(--bg)'}" stroke-width="${p.nord_anglia || hi ? 3 : 1}" data-id="${p.school_id}" style="cursor:pointer"/>`; });
+  pts.filter(p => p.nord_anglia || (found && found.school_id === p.school_id)).forEach(p => s += `<text class="lbl" x="${X(p.fee_avg_2425) + 14}" y="${Y(p.cagr_3y_pct) + 4}" style="fill:var(--ink);font-weight:700">${esc(p.nord_anglia ? (p.school_name.startsWith('Nord') ? 'NAS Dubai' : 'SISD') : short(p.school_name).slice(0, 28))}</text>`);
+  svg.innerHTML = s;
+  hover(svg, 'circle', c => { const p = sch.find(x => x.school_id === c.dataset.id); return `<b>${esc(short(p.school_name))}</b><br>AED ${n0(p.fee_avg_2425)} a year &middot; ${n0(p.students_2425)} students<br>${sg(p.cagr_3y_pct)} a year &middot; ${esc(p.latest_rating)}`; });
+  svg.querySelectorAll('circle').forEach(c => c.onclick = () => pickSchool(sch.find(x => x.school_id === c.dataset.id)));
+}
+observe($('#chScatter'), drawScatter);
+$('#schoolList').innerHTML = sch.map(s => `<option value="${esc(short(s.school_name))}">`).join('');
+function schoolHtml(p, label) {
+  return `<div style="border-top:3px solid ${p.nord_anglia ? 'var(--teal)' : 'var(--ink)'};padding-top:10px;margin-bottom:16px"><span style="font-size:13px;color:var(--muted)">${label}</span><h3 style="margin:2px 0 4px">${esc(short(p.school_name))}</h3><span style="font-size:13.5px;color:var(--muted)">${esc(zoneName[p.zone_id] || p.zone)} &middot; ${esc(p.curriculum_group)} &middot; ${esc(p.latest_rating)}</span>
+  <div class="stat"><div><b>${n0(p.students_2425)}</b><span>students</span></div><div><b>${sg(p.yoy_pct, 0)}</b><span>last year</span></div><div><b>${p.fee_avg_2425 ? k(p.fee_avg_2425) : '–'}</b><span>avg fee (AED)</span></div></div></div>`;
+}
+function pickSchool(p) {
+  found = p || null; drawScatter();
+  const nas = sch.find(s => s.nord_anglia && s.school_name.startsWith('Nord'));
+  $('#schoolCard').innerHTML = (p ? schoolHtml(p, 'Selected') : '<p class="sub">Select a bubble or type a name to compare a school with NAS Dubai.</p>') + (p && p.school_id === nas.school_id ? '' : schoolHtml(nas, 'Compared with'));
+}
+$('#findSchool').oninput = e => {
+  const q = e.target.value.trim().toLowerCase(); if (q.length < 3) return;
+  const p = sch.find(s => short(s.school_name).toLowerCase() === q) || sch.filter(s => s.school_name.toLowerCase().includes(q)).sort((a, b) => b.students_2425 - a.students_2425)[0];
+  if (p) return pickSchool(p);
+  const ns = D.new_schools.find(n => n.school.toLowerCase().includes(q));
+  found = null; drawScatter();
+  $('#schoolCard').innerHTML = ns ? `<div style="border-top:3px solid var(--coral);padding-top:10px"><span class="chip c-Risk">New in 2026-27</span><h3 style="margin:8px 0 4px">${esc(ns.school)}</h3><span style="font-size:13.5px;color:var(--muted)">${esc(ns.operator)} &middot; ${esc(ns.area)} &middot; ${esc(ns.curriculum)}</span><div class="stat"><div><b>${fee(ns.fee_min_aed, ns.fee_max_aed)}</b><span>fees a year</span></div><div><b>${ns.planned_capacity ? n0(ns.planned_capacity) : '–'}</b><span>planned places</span></div></div><p class="src">Too new for KHDA's school-level data, so it has no bubble yet.</p></div>` : '<p class="sub">No school found. Try part of the name.</p>';
+};
+pickSchool(null);
+const bmax = Math.max(...bench.map(b => b.yoy_pct));
+$('#benchRows').innerHTML = bench.slice().sort((a, b) => b.yoy_pct - a.yoy_pct).map(b => `<div class="row"><div><b>${esc(b.nord_anglia ? (b.name.startsWith('Nord') ? 'NAS Dubai' : 'Swiss International Scientific') : 'Typical premium rival')}</b><small>${n0(b.students_2425)} students</small></div><div class="bar"><i style="width:${100 * b.yoy_pct / bmax}%;background:${b.nord_anglia ? 'var(--teal)' : 'var(--grey)'}"></i></div><div class="v">${sg(b.yoy_pct)}</div></div>`).join('');
+function drawFee() {
+  if (!ok($('#chFee'))) return;
+  const svg = $('#chFee'), f = frame(svg, [12, 54, 26, 44]); const F = D.fees, max = niceMax(Math.max(...F.map(r => r.median_fee_premium)) * 1.1);
+  const X = i => f.x0 + (f.x1 - f.x0) * i / (F.length - 1), Y = v => f.y0 - (f.y0 - f.y1) * v / max;
+  let s = yAxis(f, max, kf);
+  const fz = F.findIndex(r => r.academic_year === '2020/21'), fz2 = F.findIndex(r => r.academic_year === '2022/23');
+  s += `<rect x="${X(fz)}" y="${f.y1}" width="${X(fz2) - X(fz)}" height="${f.y0 - f.y1}" fill="var(--watch)" opacity=".08"/><text x="${(X(fz) + X(fz2)) / 2}" y="${f.y1 + 14}" text-anchor="middle" style="fill:var(--watch)">freeze</text>`;
+  [['median_fee_premium', 'var(--teal)'], ['median_fee', 'var(--ink)']].forEach(([key, c]) => { s += `<polyline points="${F.map((r, i) => X(i) + ',' + Y(r[key])).join(' ')}" fill="none" stroke="${c}" stroke-width="2.5"/>`; s += `<text x="${X(F.length - 1) + 6}" y="${Y(F[F.length - 1][key]) + 4}" style="fill:${c};font-weight:700">${k(F[F.length - 1][key])}</text>`;
+    F.forEach((r, i) => s += `<circle cx="${X(i)}" cy="${Y(r[key])}" r="9" fill="transparent" data-t="${r.academic_year}: AED ${n0(r[key])}"/>`); });
+  F.forEach((r, i) => { if (svg.clientWidth > 520 || i % 2 === 0) s += `<text x="${X(i)}" y="${f.H - 6}" text-anchor="middle">${r.academic_year.slice(2)}</text>`; });
+  svg.innerHTML = s; hover(svg, 'circle', c => esc(c.dataset.t));
+}
+observe($('#chFee'), drawFee);
+$('#newCards').innerHTML = D.new_schools.map(r => `<div class="card" style="padding:14px;${r.zone_id === 'Z01' ? 'border-color:var(--coral)' : ''}"><b style="font-family:Montserrat;font-size:15px">${esc(r.school)}</b><p class="sub" style="margin:4px 0 0">${esc(r.curriculum)} &middot; ${esc(zoneName[r.zone_id] || '')}<br>${esc(r.operator)} &middot; ${fee(r.fee_min_aed, r.fee_max_aed)}</p>${r.zone_id === 'Z01' ? '<span class="chip c-Risk" style="margin-top:8px">Same area as NAS Dubai</span>' : ''}</div>`).join('');
+
+/* ---------- where to build ---------- */
+$('#presets').innerHTML = Object.keys(PRESETS).map((p, i) => `<button type="button" aria-pressed="${i === 0}" data-p="${p}">${p}</button>`).join('');
+$('#sliders').innerHTML = FACT.map(f => `<label style="display:grid;grid-template-columns:minmax(0,1fr) 3em;gap:2px 10px;margin:8px 0;font-size:14.5px" for="w-${f[0]}"><span>${f[1]}</span><b style="text-align:right" id="v-${f[0]}">${W[f[0]]}</b><input id="w-${f[0]}" type="range" min="0" max="40" step="5" value="${W[f[0]]}" style="grid-column:1/3"></label>`).join('');
+$('#sliders').oninput = e => { const id = e.target.id.slice(2); W[id] = +e.target.value; $('#v-' + id).textContent = W[id]; $('#presets').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', 'false')); updateScreen(); };
+$('#presets').onclick = e => { const b = e.target.closest('button'); if (!b) return; W = {...PRESETS[b.dataset.p]}; FACT.forEach(f => { $('#w-' + f[0]).value = W[f[0]]; $('#v-' + f[0]).textContent = W[f[0]]; }); $('#presets').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); updateScreen(); };
+const counts = {}; Object.values(PRESETS).forEach(w => ranked(w).slice(0, 3).forEach(z => counts[z.zone_id] = (counts[z.zone_id] || 0) + 1));
+const steady = Object.entries(counts).filter(c => c[1] === 4).map(c => zoneName[c[0]]);
+$('#robust').textContent = steady.length ? `${steady.join(' and ')} stay${steady.length > 1 ? '' : 's'} in the top 3 in all four views.` : '';
+$('#blScreen').textContent = `${nm(t1.short_name)} ranks first: ${k(t1.units_due_2029)} new homes on the way, wealthy families, and only ${n0(t1.premium_students)} premium school places today.`;
+let picked = t1.zone_id;
+function updateScreen() {
+  const R = ranked(W);
+  $('#zoneTable').innerHTML = `<thead><tr><th class="n">#</th><th>Area</th><th>Score</th><th class="n">New homes</th><th class="n">Premium places</th></tr></thead><tbody>` +
+    R.map((z, i) => { const d = baseRank[z.zone_id] - (i + 1); return `<tr class="${z.zone_id === picked ? 'pick' : ''}"><td class="n">${i + 1}${d ? `<small style="color:${d > 0 ? 'var(--tealink)' : 'var(--coral)'}"> ${d > 0 ? '▲' : '▼'}${Math.abs(d)}</small>` : ''}</td><td><button type="button" class="lnk" data-z="${z.zone_id}">${esc(nm(z.short_name))}</button>${z.nord_anglia_present ? ' <span class="na">NA</span>' : ''}</td><td style="min-width:110px"><div class="row" style="grid-template-columns:minmax(0,1fr) 2.2em;gap:8px"><div class="bar"><i style="width:${z.s}%"></i></div><div class="v">${z.s.toFixed(0)}</div></div></td><td class="n">${k(z.units_due_2029)}</td><td class="n">${n0(z.premium_students)}</td></tr>`; }).join('') + '</tbody>';
+  drawMap(R); detail(picked);
+}
+function detail(id) {
+  picked = id; const R = ranked(W), z = R.find(x => x.zone_id === id), rank = R.indexOf(z) + 1;
+  const zs = sch.filter(s => s.zone_id === id && s.premium).sort((a, b) => b.students_2425 - a.students_2425);
+  document.querySelectorAll('#zoneTable tr').forEach(tr => tr.classList.toggle('pick', !!tr.querySelector(`[data-z="${id}"]`)));
+  $('#zoneDetail').innerHTML = `<span style="font-size:13px;color:var(--muted)">Rank ${rank} of ${R.length} &middot; score ${z.s.toFixed(0)}</span><h3 style="font-size:22px;margin:4px 0 2px">${esc(nm(z.short_name))}</h3>${z.nord_anglia_present ? '<span class="chip c-Opportunity">Nord Anglia school here</span>' : ''}
+  <div class="stat"><div><b>${k(z.units_due_2029)}</b><span>new homes by 2029</span></div><div><b>${n0(z.premium_students)}</b><span>premium places</span></div><div><b>${z.family_share_pct ?? '–'}%</b><span>family-size homes</span></div><div><b>AED ${k(z.rent_median_w)}</b><span>typical rent</span></div><div><b>${sg(z.premium_cagr_3y_pct, 0)}</b><span>premium growth a year</span></div><div><b>${z.new_premium_2627}</b><span>new premium rivals</span></div></div>
+  <p class="src" style="font-size:14px">${z.new_school_names ? '<b>Opening 2026-27:</b> ' + esc(z.new_school_names) + '<br>' : ''}<b>Largest premium schools:</b> ${zs.slice(0, 3).map(s => esc(short(s.school_name))).join(', ') || 'none'}</p>`;
+}
+$('#zoneTable').onclick = e => { const b = e.target.closest('button[data-z]'); if (b) detail(b.dataset.z), drawMap(); };
+const COAST = [[24.70,54.70],[24.85,54.86],[24.96,55.00],[25.00,55.04],[25.035,55.085],[25.075,55.125],[25.105,55.145],[25.14,55.18],[25.17,55.208],[25.205,55.238],[25.235,55.255],[25.262,55.272],[25.275,55.292],[25.29,55.312],[25.305,55.338],[25.325,55.365],[25.36,55.40]];
+let mapR = null;
+function drawMap(R) {
+  mapR = R || mapR || ranked(W); if (!ok($('#chMap'))) return; const svg = $('#chMap'), Wd = svg.clientWidth, Hd = svg.clientHeight;
+  const b = {la0: 24.88, la1: 25.33, lo0: 55.03, lo1: 55.50}, kx = Math.cos(25.15 * Math.PI / 180);
+  const sc = Math.min(Wd / ((b.lo1 - b.lo0) * kx), Hd / (b.la1 - b.la0)), ox = (Wd - (b.lo1 - b.lo0) * kx * sc) / 2, oy = (Hd - (b.la1 - b.la0) * sc) / 2;
+  const P = (la, lo) => [ox + (lo - b.lo0) * kx * sc, oy + (b.la1 - la) * sc];
+  let s = `<path d="M${P(25.45, 54.6).join(',')}L${COAST.map(c => P(c[0], c[1]).join(',')).join('L')}L${P(25.45, 55.45).join(',')}Z" fill="var(--sky)" opacity=".45"/><text x="${P(25.2, 55.08)[0]}" y="${P(25.2, 55.08)[1]}" style="fill:var(--tealink);font-style:italic">Arabian Gulf</text>`;
+  const umax = Math.max(...mapR.map(z => z.units_due_2029));
+  mapR.forEach(z => { const [x, y] = P(z.lat, z.lng), r = 8 + 26 * Math.sqrt(z.units_due_2029 / umax);
+    s += `<circle cx="${x}" cy="${y}" r="${r}" fill="var(--teal)" fill-opacity="${(.08 + .5 * z.s / 100).toFixed(2)}" stroke="${z.zone_id === picked ? 'var(--ink)' : 'var(--tealink)'}" stroke-width="${z.zone_id === picked ? 3 : 1}" data-z="${z.zone_id}" style="cursor:pointer"/>`; });
+  sch.filter(p => p.zone_id !== 'Z99').forEach(p => { const [x, y] = P(p.lat, p.lng);
+    s += `<circle cx="${x}" cy="${y}" r="${p.nord_anglia ? 6 : 2.6}" fill="${p.premium ? 'var(--tealink)' : 'var(--grey)'}" stroke="${p.nord_anglia ? 'var(--ink)' : 'none'}" stroke-width="2.5" pointer-events="${p.nord_anglia ? 'auto' : 'none'}" data-s="${p.school_id}"/>`; });
+  mapR.slice(0, 3).forEach((z, i) => { const [x, y] = P(z.lat, z.lng), r = 8 + 26 * Math.sqrt(z.units_due_2029 / umax);
+    s += `<text x="${x}" y="${y + 5}" text-anchor="middle" pointer-events="none" style="fill:var(--ink);font-weight:800;font-size:15px">${i + 1}</text>`;
+    if (Wd > 420) s += `<text class="lbl" x="${x + r + 6}" y="${y + 5}" pointer-events="none" style="fill:var(--ink);font-weight:700">${esc(nm(z.short_name))}</text>`; });
+  svg.innerHTML = s;
+  hover(svg, 'circle[data-z]', c => { const z = mapR.find(x => x.zone_id === c.dataset.z); return `<b>${esc(nm(z.short_name))}</b><br>Rank ${mapR.indexOf(z) + 1} &middot; score ${z.s.toFixed(0)}<br>${k(z.units_due_2029)} new homes &middot; ${n0(z.premium_students)} premium places`; });
+  hover(svg, 'circle[data-s]', c => { const p = sch.find(x => x.school_id === c.dataset.s); return `<b>${esc(short(p.school_name))}</b><br>${n0(p.students_2425)} students`; });
+  svg.querySelectorAll('circle[data-z]').forEach(c => c.onclick = () => { detail(c.dataset.z); drawMap(); });
+}
+observe($('#chMap'), () => drawMap());
+updateScreen();
+
+/* ---------- property ---------- */
+const mm = D.market_month, mL = mm[mm.length - 1], mP = mm.find(r => r.month === (+mL.month.slice(0, 4) - 1) + mL.month.slice(4));
+const salesChg = 100 * (mL.n_sales / mP.n_sales - 1), monthName = new Date(mL.month + '-15').toLocaleDateString('en-GB', {month: 'long', year: 'numeric'});
+$('#salesSub').textContent = `${monthName}: ${n0(mL.n_sales)} sales, ${sg(salesChg, 0)} on a year earlier.`;
+$('#blProperty').textContent = `Dubai home sales are ${Math.abs(salesChg).toFixed(0)}% lower than a year ago, but ${k(pipeUnits)} new homes are still coming, mostly in 2027-28.`;
+function drawSales() {
+  if (!ok($('#chSales'))) return;
+  const svg = $('#chSales'), f = frame(svg, [12, 10, 26, 40]); const max = niceMax(Math.max(...mm.map(r => r.n_sales))), bw = (f.x1 - f.x0) / mm.length;
+  let s = yAxis(f, max, kf);
+  mm.forEach((r, i) => { const h = (f.y0 - f.y1) * r.n_sales / max; s += `<rect x="${f.x0 + i * bw + 1}" y="${f.y0 - h}" width="${Math.max(1, bw - 2)}" height="${h}" fill="${r.month >= '2026-01' ? 'var(--teal)' : 'var(--grey)'}" data-i="${i}"/>`;
+    if (r.month.endsWith('-01')) s += `<text x="${f.x0 + i * bw}" y="${f.H - 6}">${r.month.slice(0, 4)}</text>`; });
+  svg.innerHTML = s; hover(svg, 'rect', el => { const r = mm[+el.dataset.i]; return `${r.month}: ${n0(r.n_sales)} sales`; });
+}
+observe($('#chSales'), drawSales);
+const hv = {}; D.pipeline.forEach(r => hv[r.handover] = (hv[r.handover] || 0) + r.units);
+const HO = ['Overdue', ...Object.keys(hv).filter(x => /^\d/.test(x)).sort()];
+function drawPipe() {
+  if (!ok($('#chPipe'))) return;
+  const svg = $('#chPipe'), f = frame(svg, [22, 10, 26, 40]); const max = niceMax(Math.max(...HO.map(h => hv[h]))), bw = (f.x1 - f.x0) / HO.length;
+  let s = yAxis(f, max, kf);
+  HO.forEach((h, i) => { const v = hv[h], hh = (f.y0 - f.y1) * v / max, x = f.x0 + i * bw;
+    s += `<rect x="${x + 4}" y="${f.y0 - hh}" width="${bw - 8}" height="${hh}" fill="${h === 'Overdue' ? 'var(--watch)' : (h === '2027' || h === '2028') ? 'var(--teal)' : 'var(--sky)'}" data-h="${h}"/>`;
+    if (svg.clientWidth > 440 || i % 2 === 0) s += `<text x="${x + bw / 2}" y="${f.y0 - hh - 6}" text-anchor="middle" style="fill:var(--ink)">${k(v)}</text>`;
+    s += `<text x="${x + bw / 2}" y="${f.H - 6}" text-anchor="middle">${h === 'Overdue' ? 'Late' : h}</text>`; });
+  svg.innerHTML = s; hover(svg, 'rect', el => `${el.dataset.h === 'Overdue' ? 'Late projects' : el.dataset.h}: ${n0(hv[el.dataset.h])} homes`);
+}
+observe($('#chPipe'), drawPipe);
+const zu = D.zones.slice().sort((a, b) => b.units_due_2029 - a.units_due_2029).slice(0, 8), um = Math.max(...zu.map(z => Math.max(z.units_due_2029, z.premium_students)));
+$('#unitRows').innerHTML = zu.map(z => `<div class="row"><div><b>${esc(nm(z.short_name))}</b><small>${k(z.units_due_2029)} homes &middot; ${k(z.premium_students)} places</small></div><div><div class="bar" style="height:9px;margin-bottom:3px"><i style="width:${100 * z.units_due_2029 / um}%;background:var(--sky)"></i></div><div class="bar" style="height:9px"><i style="width:${100 * z.premium_students / um}%;background:var(--teal)"></i></div></div><div class="v">${(+z.units_per_premium_seat).toFixed(0)}x</div></div>`).join('') + '<p class="src">Right column: new homes per premium place.</p>';
+const dRows = [['Dubai: home sales', salesChg], ['Dubai: price per sq ft', 100 * (mL.median / mP.median - 1)]];
+const adPick = {'Sale price index - villas': 'Abu Dhabi: villa prices', 'Sale price index - apartments': 'Abu Dhabi: flat prices', 'Transactions (count, 12m)': 'Abu Dhabi: sales', 'Rent price index - villas': 'Abu Dhabi: villa rents'};
+const adRows = D.abudhabi.filter(r => adPick[r.metric]).map(r => [adPick[r.metric], r.yoy_pct]);
+$('#adRows').innerHTML = dRows.concat(adRows).map(d => `<div class="row"><div><b>${d[0]}</b></div><div class="bar"><i style="width:${Math.min(100, Math.abs(d[1]) * 1.6)}%;background:${d[1] < 0 ? 'var(--coral)' : 'var(--teal)'}"></i></div><div class="v">${sg(d[1], 0)}</div></div>`).join('');
+
+/* ---------- deals ---------- */
+const deals = D.deals, isNA = d => d.nord_anglia === true || d.nord_anglia === 'Yes';
+const laneOf = t => /PropCo/.test(t) ? 1 : /Platform|Minority|partnership/.test(t) ? 2 : 0, LANES = ['Schools bought', 'School buildings bought', 'Whole groups and stakes'];
+function dealLine(d) { return `<b>${esc(d.announced)}</b> &middot; ${esc(d.buyer)} &rarr; ${esc(d.target)} &middot; ${d.value_aed ? 'AED ' + k(d.value_aed) : 'price not disclosed'} &middot; <span class="chip c-${esc(d.stage)}">${esc(d.stage)}</span> <a href="${esc(d.source_url)}" rel="noopener">source</a>`; }
+function drawDeals() {
+  if (!ok($('#chDeals'))) return;
+  const svg = $('#chDeals'), f = frame(svg, [16, 16, 28, 16]); const t0 = Date.UTC(2021, 0, 1), t1x = Date.UTC(2027, 0, 1);
+  const X = d => f.x0 + (f.x1 - f.x0) * (Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, 15) - t0) / (t1x - t0);
+  const LY = i => f.y1 + 30 + i * (f.y0 - f.y1 - 30) / 3;
+  let s = '';
+  LANES.forEach((l, i) => s += `<line x1="${f.x0}" x2="${f.x1}" y1="${LY(i)}" y2="${LY(i)}" stroke="var(--line)"/><text x="${f.x0}" y="${LY(i) - 18}" style="font-weight:700;fill:var(--ink)">${l}</text>`);
+  for (let y = 2021; y <= 2026; y++) s += `<text x="${X(y + '-07')}" y="${f.H - 6}" text-anchor="middle">${y}</text>`;
+  deals.forEach(d => { const r = d.value_aed ? 5 + 3 * Math.log10(d.value_aed / 1e7) : 6;
+    s += `<circle cx="${X(d.announced)}" cy="${LY(laneOf(d.deal_type))}" r="${Math.max(6, Math.min(r, 18))}" fill="${d.value_aed ? (isNA(d) ? 'var(--teal)' : 'var(--grey)') : (isNA(d) ? 'color-mix(in srgb,var(--teal) 30%,var(--bg))' : 'var(--bg)')}" fill-opacity=".9" stroke="${isNA(d) ? 'var(--tealink)' : 'var(--muted)'}" stroke-width="2" data-d="${d.deal_id}" style="cursor:pointer"/>`; });
+  svg.innerHTML = s;
+  hover(svg, 'circle', c => { const d = deals.find(x => x.deal_id === c.dataset.d); return `<b>${esc(d.buyer)}</b><br>${esc(d.target)}<br>${d.value_aed ? 'AED ' + k(d.value_aed) : 'Price not disclosed'}`; });
+  svg.querySelectorAll('circle').forEach(c => c.onclick = () => { $('#dealPick').innerHTML = dealLine(deals.find(x => x.deal_id === c.dataset.d)); });
+}
+observe($('#chDeals'), drawDeals);
+$('#dealPick').innerHTML = dealLine(deals.find(d => d.deal_id === 'D08') || deals[0]);
+const byType = [0, 1, 2].map(i => [LANES[i], deals.filter(d => laneOf(d.deal_type) === i).length]);
+const dmax = Math.max(...byType.map(x => x[1]));
+$('#dealRows').innerHTML = byType.map(([l, v]) => `<div class="row"><div><b>${l}</b></div><div class="bar"><i style="width:${100 * v / dmax}%"></i></div><div class="v">${v}</div></div>`).join('');
+const disc = deals.filter(d => d.value_aed && !['D07', 'D08'].includes(d.deal_id));
+$('#dealNote').textContent = `${deals.filter(d => d.stage === 'Completed').length} completed, ${deals.filter(d => d.stage === 'Announced').length} announced. Disclosed UAE deal value: AED ${(sum(disc, d => d.value_aed) / 1e9).toFixed(1)}bn.`;
+const STAGES = [['Buying a school', ['Screen', 'Approach', 'Offer', 'Due diligence', 'Signed', 'Done']], ['Building a school', ['Find site', 'Feasibility', 'Land secured', 'Approval', 'Build', 'Open']]];
+$('#stageRows').innerHTML = STAGES.map(([gname, st]) => `<div><b style="font-family:Montserrat">${gname}</b><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px">${st.map((x, i) => `<span class="chip" style="background:color-mix(in srgb,var(--teal) ${10 + i * 12}%,transparent);color:var(--ink)">${i + 1}. ${x}</span>`).join('')}</div></div>`).join('');
+let dealFilter = 'All';
+$('#dealPills').innerHTML = ['All', 'Nord Anglia', 'Dubai', 'Abu Dhabi', 'Buildings'].map(p => `<button type="button" aria-pressed="${p === 'All'}" data-p="${p}">${p}</button>`).join('');
+$('#dealPills').onclick = e => { const b = e.target.closest('button'); if (!b) return; dealFilter = b.dataset.p; $('#dealPills').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); drawDealTable(); };
+let dealAll = false;
+$('#dealMore').onclick = () => { dealAll = !dealAll; drawDealTable(); };
+function drawDealTable() {
+  const all = deals.filter(d => dealFilter === 'All' || (dealFilter === 'Nord Anglia' ? isNA(d) : dealFilter === 'Buildings' ? /PropCo/.test(d.deal_type) : String(d.emirate || '').includes(dealFilter)));
+  const rows = dealAll ? all : all.slice(0, 8);
+  $('#dealMore').textContent = dealAll ? 'Show fewer' : `Show all ${all.length}`; $('#dealMore').style.display = all.length > 8 ? '' : 'none';
+  $('#dealTable').innerHTML = `<thead><tr><th>Date</th><th>Buyer</th><th>Bought</th><th class="n">Price (AED)</th><th>Stage</th></tr></thead><tbody>` + rows.map(d => `<tr><td style="white-space:nowrap">${esc(d.announced)}</td><td${isNA(d) ? ' class="na"' : ''}>${esc(d.buyer)}</td><td>${esc(d.target)} <a href="${esc(d.source_url)}" rel="noopener" style="font-size:13px">source</a></td><td class="n">${d.value_aed ? k(d.value_aed) : '–'}</td><td><span class="chip c-${esc(d.stage)}">${esc(d.stage)}</span></td></tr>`).join('') + '</tbody>';
+}
+drawDealTable();
+
+/* ---------- risks & signals ---------- */
+const KIND = {Risk: 'Risks', Opportunity: 'Opportunities', Watch: 'To watch'};
+let sigF = 'All';
+$('#sigPills').innerHTML = ['All', 'Risk', 'Opportunity', 'Watch'].map(p => `<button type="button" aria-pressed="${p === 'All'}" data-p="${p}">${p === 'All' ? 'All ' + D.signals.length : KIND[p] + ' ' + D.signals.filter(s => s.kind === p).length}</button>`).join('');
+$('#sigPills').onclick = e => { const b = e.target.closest('button'); if (!b) return; sigF = b.dataset.p; $('#sigPills').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); drawSig(); };
+function drawSig() {
+  $('#sigCards').innerHTML = D.signals.filter(s => sigF === 'All' || s.kind === sigF).map(s => `<details class="card" style="margin:0"><summary style="list-style:none;color:var(--ink);font-weight:500"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center"><span class="chip c-${esc(s.kind)}">${esc(s.area)}</span><b style="font:800 20px Montserrat;white-space:nowrap">${esc(s.metric)}</b></div><h3 style="margin:10px 0 4px">${esc(s.headline)}</h3><span style="font-size:13px;color:var(--tealink)">Why it matters ▾</span></summary><p style="margin:8px 0 0;color:var(--muted);font-size:15px">${esc(s.detail)}</p></details>`).join('');
+}
+drawSig();
+$('#evTable').innerHTML = `<thead><tr><th>Date</th><th>Event</th><th>Read</th></tr></thead><tbody>` + D.events.map(e => `<tr><td data-l="Date" style="white-space:nowrap">${esc(e.date)}</td><td data-l="Event"><b>${esc(e.headline)}</b> <a href="${esc(e.source_url)}" rel="noopener" style="font-size:13px">${esc(e.source_name)}</a></td><td data-l="Read"><span class="chip c-${e.direction === 'Negative' ? 'Risk' : e.direction === 'Positive' ? 'Opportunity' : 'Watch'}">${esc(e.direction)}</span></td></tr>`).join('') + '</tbody>';
+
+/* ---------- data ---------- */
+const FLOW = [['1. Collect', 'School, property, population and economy data from 8 public sources and APIs'], ['2. Clean', 'Fix messy names, coordinates and labels; map everything to 16 Dubai areas'], ['3. Store', `One database: ${D.meta.tables} tables, ${D.meta.views} reporting views, Power BI ready`], ['4. Check', `${dqPass} of ${D.dq.length} automatic checks pass; a failure stops the update`]];
+$('#flow').innerHTML = FLOW.map(f => `<div class="card tint" style="padding:16px"><b style="font-family:Montserrat">${f[0]}</b><p class="sub" style="margin:4px 0 0">${esc(f[1])}</p></div>`).join('');
+$('#srcTable').innerHTML = `<thead><tr><th>Source</th><th>How</th><th>Up to</th></tr></thead><tbody>` + D.sources.map(s => `<tr><td data-l="Source"><a href="${esc(s.url)}" rel="noopener"><b>${esc(s.source)}</b></a><br><small style="color:var(--muted)">${esc(s.owner)}</small></td><td data-l="How">${esc(s.method)}</td><td data-l="Up to" style="white-space:nowrap">${esc(s.as_of)}</td></tr>`).join('') + '</tbody>';
+$('#dqSum').textContent = `Data-quality tests: ${dqPass} pass, ${D.dq.filter(t => t.result === 'WARN').length} reviewed warnings`;
+$('#dqTable').innerHTML = `<thead><tr><th>Test</th><th>Result</th><th></th></tr></thead><tbody>` + D.dq.map(t => `<tr><td>${esc(t.test)}${t.note ? '<br><small style="color:var(--muted)">' + esc(t.note) + '</small>' : ''}</td><td>${esc(t.observed)}</td><td><span class="chip c-${esc(t.result)}">${esc(t.result)}</span></td></tr>`).join('') + '</tbody>';
+$('#logTable').innerHTML = `<thead><tr><th>Source</th><th>Step</th><th class="n">Rows</th><th>Mode</th></tr></thead><tbody>` + D.run_log.map(r => `<tr><td>${esc(r.source)}</td><td>${esc(r.step)}</td><td class="n">${n0(r.rows)}</td><td><span class="chip c-${esc(r.mode)}">${esc(r.mode)}</span></td></tr>`).join('') + '</tbody>';
+}
+</script>
+</body>
+</html>

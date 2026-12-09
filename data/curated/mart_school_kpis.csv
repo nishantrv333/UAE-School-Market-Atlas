@@ -1,0 +1,227 @@
+school_id,school_name,zone_id,zone,location,curriculum_group,fee_avg_2425,fee_entry_2425,fee_top_2425,fee_band,premium,latest_rating,nord_anglia,lat,lng,year_established,students_2425,students_2324,students_2122,yoy_pct,cagr_3y_pct
+S001,Al Adab Iranian Private School for Boys,Z09,Al Qusais/Muhaisnah,Al Qusais First,Other,14297.0,9469.0,20287.0,Value (<30k),False,Good,False,25.276381,55.368653,1989.0,272.0,160.0,209.0,70.0,9.2
+S002,Al Adab Iranian Private School for Girls,Z09,Al Qusais/Muhaisnah,Al Qusais First,Other,14008.0,9276.0,19876.0,Value (<30k),False,Good,False,25.276431,55.369036,1989.0,259.0,167.0,162.0,55.1,16.9
+S003,Al Arqm Private School,Z04,Al Barsha/Dubai Hills,Al Barsha First,UAE MoE,11956.0,8404.0,17925.0,Value (<30k),False,Acceptable,False,25.108514,55.189206,1990.0,1050.0,958.0,704.0,9.6,14.3
+S004,Al Basateen Private Nursery,Z10,Mirdif/Al Warqa,Al Khawaneej First,UAE MoE,8009.0,8009.0,8009.0,Value (<30k),False,Good,False,25.231106,55.522533,2003.0,126.0,115.0,65.0,9.6,24.7
+S005,Al Basateen Private Nursery - Hatta Branch,Z99,Hatta,Hatta,UAE MoE,5540.0,5540.0,5540.0,Value (<30k),False,Good,False,24.798719,56.124897,2004.0,104.0,125.0,73.0,-16.8,12.5
+S006,Al Diyafah High School L.L.C,Z09,Al Qusais/Muhaisnah,Al Nahda Second,UK,12008.0,9288.0,20005.0,Value (<30k),False,Good,False,25.290128,55.374764,1982.0,1964.0,1716.0,1593.0,14.5,7.2
+S007,Al Eman Educational EST,Z10,Mirdif/Al Warqa,Al Rashidiya,UAE MoE,7386.0,6156.0,9171.0,Value (<30k),False,Acceptable,False,25.230481,55.389272,1973.0,371.0,308.0,301.0,20.5,7.2
+S008,Al Ghaf Private School L.L.C,Z15,Al Furjan/Jebel Ali,Jebel Ali First,UK,45150.0,35000.0,51000.0,Mid (30-55k),False,Acceptable,False,25.0299205780029,55.1135711669922,2020.0,55.0,59.0,120.0,-6.8,-22.9
+S009,Al Ittihad Private School,Z09,Al Qusais/Muhaisnah,Al Mamzar,US,25283.0,19655.0,41460.0,Value (<30k),False,Good,False,25.2998886108398,55.344352722168,1975.0,1434.0,1542.0,1647.0,-7.0,-4.5
+S010,Al Ittihad Private School (Br),Z05,Jumeirah/Umm Suqeim,Al Safa First,US,31895.0,22652.0,42278.0,Mid (30-55k),False,Good,False,25.1807136535645,55.2410316467285,1998.0,2535.0,2581.0,2724.0,-1.8,-2.4
+S011,Al Maaref American School L.L.C,Z09,Al Qusais/Muhaisnah,Al Qusais First,US,,,,Not published,False,Acceptable,False,25.2861919403076,55.3678588867188,1987.0,1422.0,1195.0,852.0,19.0,18.6
+S012,Al Mawakeb School Al Barsha L.L.C,Z04,Al Barsha/Dubai Hills,Al Barsha Second,US,18329.0,15365.0,24908.0,Value (<30k),False,Good,False,25.104503,55.201706,1998.0,3340.0,3357.0,3110.0,-0.5,2.4
+S013,Al Mawakeb School Al Garhoud L.L.C,Z07,Oud Metha/Al Jaddaf,Al Garhoud,US,18329.0,15365.0,24908.0,Value (<30k),False,Good,False,25.234675,55.358314,1995.0,2345.0,2308.0,2328.0,1.6,0.2
+S014,Al Mawakeb School Al Khawaneej L.L.C,Z10,Mirdif/Al Warqa,Al Mizhar First,US,50913.0,35350.0,68004.0,Mid (30-55k),False,Good,False,25.2357597351074,55.4393081665039,2018.0,1277.0,1205.0,1008.0,6.0,8.2
+S015,Al Nibras International Private School,Z15,Al Furjan/Jebel Ali,Dubai Investment Park First,US,36274.0,24735.0,49166.0,Mid (30-55k),False,Good,False,25.000017,55.171757,2005.0,1665.0,1525.0,1222.0,9.2,10.9
+S016,Al Rashid Al Saleh Private School,Z07,Oud Metha/Al Jaddaf,Oud Metha,UAE MoE,12509.0,8783.0,18847.0,Value (<30k),False,Good,False,25.2369525,55.3180053,1983.0,2746.0,2708.0,2442.0,1.4,4.0
+S017,Al Sadiq Islamic English School,Z09,Al Qusais/Muhaisnah,Al Qusais First,UK,5925.0,4579.0,9281.0,Value (<30k),False,Acceptable,False,25.265897,55.385764,1989.0,2213.0,2188.0,1581.0,1.1,11.9
+S018,Al Salam Community School L.L.C,Z09,Al Qusais/Muhaisnah,Al Twar Second,UK,31915.0,23249.0,40158.0,Mid (30-55k),False,Good,False,25.2595195770264,55.3815994262695,2019.0,1993.0,1945.0,1259.0,2.5,16.5
+S019,Al Salam Private School,Z09,Al Qusais/Muhaisnah,Al Nahda Second,UK,17537.0,13948.0,27881.0,Value (<30k),False,Good,False,25.2886753082275,55.3694801330566,1989.0,1267.0,1253.0,1112.0,1.1,4.4
+S020,Al Shurooq Private School,Z06,Downtown/Business Bay,Jumeirah First,UAE MoE,9604.0,7648.0,12718.0,Value (<30k),False,Good,False,25.213097,55.2553,1986.0,1856.0,1934.0,1822.0,-4.0,0.6
+S021,Ambassador International Academy L.L.C,Z05,Jumeirah/Umm Suqeim,Al Quoz Second,IB,67632.0,48454.0,91155.0,Premium (55-80k),True,Good,False,25.1445903778076,55.2481803894043,2019.0,1518.0,1474.0,847.0,3.0,21.5
+S022,Ambassador School,Z08,Deira/Bur Dubai,Mankhool,Indian,29834.0,22323.0,44700.0,Value (<30k),False,Very good,False,25.245899,55.288406,2010.0,1382.0,1408.0,1272.0,-1.8,2.8
+S023,American Academy for Girls,Z10,Mirdif/Al Warqa,Al Mizhar First,US,57856.0,44571.0,69480.0,Premium (55-80k),True,Good,False,25.238386,55.428675,2005.0,569.0,548.0,493.0,3.8,4.9
+S024,American International School,Z09,Al Qusais/Muhaisnah,Al Qusais First,US,16169.0,13097.0,21233.0,Value (<30k),False,Good,False,25.283458,55.368764,2003.0,2809.0,2744.0,2466.0,2.4,4.4
+S025,American School Dubai,Z04,Al Barsha/Dubai Hills,Al Barsha Second,US,82491.0,59180.0,87268.0,Top-tier (80k+),True,Good,False,25.10029,55.182186,1973.0,2058.0,2061.0,1990.0,-0.1,1.1
+S026,American School of Creative Science L.L.C,Z11,Silicon Oasis/Academic City,Nad Al Sheba Third,US,49321.0,35000.0,65000.0,Mid (30-55k),False,Good,False,25.1490518550239,55.3776984441616,2016.0,1050.0,720.0,417.0,45.8,36.0
+S027,Amity English School,Z09,Al Qusais/Muhaisnah,Al Qusais First,UK,,,,Not published,False,Not yet rated,False,25.2797908782959,55.3665313720703,2024.0,44.0,,,,
+S028,Amity School L.L.C,Z09,Al Qusais/Muhaisnah,Al Qusais First,Indian,25811.0,16313.0,32627.0,Value (<30k),False,Good,False,25.2797908782959,55.3665313720703,2017.0,1483.0,1311.0,800.0,13.1,22.8
+S029,Apple International School,Z09,Al Qusais/Muhaisnah,Al Qusais First,UK,12455.0,6832.0,27318.0,Value (<30k),False,Good,False,25.2791503584097,55.3750207775604,1994.0,5363.0,4937.0,2615.0,8.6,27.1
+S030,Arab Unity School L.L.C,Z10,Mirdif/Al Warqa,Al Mizhar First,UK,7608.0,6314.0,10560.0,Value (<30k),False,Acceptable,False,25.236325,55.429928,1975.0,3615.0,3504.0,2963.0,3.2,6.9
+S031,Arcadia British School,Z03,Marina/Emirates Hills,Jebel Ali First,UK,79994.0,66133.0,94000.0,Premium (55-80k),True,Very good,False,25.0459641238709,55.1826276394862,2016.0,1173.0,1067.0,585.0,9.9,26.1
+S032,Arcadia Global School,Z15,Al Furjan/Jebel Ali,Al Furjan,UK,47200.0,40000.0,61000.0,Mid (30-55k),False,Not yet rated,False,25.0294087616371,55.1510032588762,2023.0,1495.0,625.0,,139.2,
+S033,Australian International School - Dubai L.L.C,Z01,Al Barsha South/JVC,Al Barsha Second,Other,64333.0,52000.0,85000.0,Premium (55-80k),True,Good,False,25.061149597168,55.231258392334,2021.0,418.0,421.0,43.0,-0.7,113.4
+S034,BC Academy International School L.L.C,Z05,Jumeirah/Umm Suqeim,Umm Suqeim Second,UK,,,,Not published,False,Not yet rated,False,25.1523419198539,55.2064045175741,2024.0,15.0,,,,
+S035,Bilingual French International School L.L.C-FZ,Z12,Meydan/Nad Al Sheba,Meydan City,French,75824.0,48459.0,94095.0,Premium (55-80k),True,Very good,False,25.1525211334229,55.2982406616211,2012.0,558.0,551.0,612.0,1.3,-3.0
+S036,Bloom World Academy L.L.C,Z01,Al Barsha South/JVC,Al Barsha Second,IB,65643.0,50000.0,85000.0,Premium (55-80k),True,Good,False,25.0789343358748,55.234252097257,2022.0,1091.0,684.0,,59.5,
+S037,Bright Learners Private School L.L.C,Z10,Mirdif/Al Warqa,Al Rashidiya,US,28327.0,24041.0,31968.0,Value (<30k),False,Acceptable,False,25.2220592498779,55.3958396911621,2020.0,317.0,221.0,113.0,43.4,41.0
+S038,Bright Riders School,Z15,Al Furjan/Jebel Ali,Dubai Investment Park First,Indian,24433.0,19000.0,30000.0,Value (<30k),False,Good,False,24.9997501373291,55.1738891601563,2018.0,1536.0,1142.0,519.0,34.5,43.6
+S039,Brighton College Dubai L.L.C,Z01,Al Barsha South/JVC,Al Barsha Second,UK,99215.0,68919.0,115225.0,Top-tier (80k+),True,Very good,False,25.0791702270508,55.232780456543,2018.0,1194.0,976.0,586.0,22.3,26.8
+S040,Buds Public School,Z10,Mirdif/Al Warqa,Muhaisnah First,Indian,12193.0,8356.0,14920.0,Value (<30k),False,Acceptable,False,25.240664,55.407408,1986.0,1124.0,1053.0,354.0,6.7,47.0
+S041,Cambridge International School,Z09,Al Qusais/Muhaisnah,Al Twar First,UK,29731.0,23249.0,35931.0,Value (<30k),False,Good,False,25.2645677,55.3751226,2004.0,2891.0,2779.0,2730.0,4.0,1.9
+S042,Capital School L.L.C,Z09,Al Qusais/Muhaisnah,Al Qusais First,UK,54029.0,40000.0,66600.0,Mid (30-55k),False,Good,False,25.284464,55.371974,2014.0,910.0,800.0,481.0,13.7,23.7
+S043,Cedar School L.L.C,Z10,Mirdif/Al Warqa,Al Warqa First,UK,32504.0,25244.0,39669.0,Mid (30-55k),False,Acceptable,False,25.1901798248291,55.3977584838867,2021.0,376.0,328.0,152.0,14.6,35.2
+S044,Chinese School Dubai,Z10,Mirdif/Al Warqa,Mirdif,Other,29922.0,27038.0,32445.0,Value (<30k),False,Good,False,25.2272300720215,55.4310913085938,2020.0,523.0,503.0,269.0,4.0,24.8
+S045,Citizens School,Z06,Downtown/Business Bay,Al Satwa,UK,64000.0,45000.0,75000.0,Premium (55-80k),True,Good,False,25.2094862517405,55.2666872107537,2022.0,586.0,536.0,,9.3,
+S046,Clarion School L.L.C,Z05,Jumeirah/Umm Suqeim,Al Quoz First,US,74788.0,42080.0,94680.0,Premium (55-80k),True,Good,False,25.1660900115967,55.2570610046387,2016.0,267.0,293.0,303.0,-8.9,-4.1
+S047,Collegiate International School,Z05,Jumeirah/Umm Suqeim,Umm Suqeim Third,US,54051.0,38572.0,69008.0,Mid (30-55k),False,Good,False,25.150553,55.207817,2011.0,683.0,745.0,358.0,-8.3,24.0
+S048,Credence High School L.L.C,Z05,Jumeirah/Umm Suqeim,Al Quoz First,Indian,22481.0,16534.0,28076.0,Value (<30k),False,Very good,False,25.1527156829834,55.2494049072266,2014.0,2304.0,2074.0,1041.0,11.1,30.3
+S049,Crescent English School,Z09,Al Qusais/Muhaisnah,Al Qusais First,Indian,4004.0,2793.0,10136.0,Value (<30k),False,Acceptable,False,25.281628,55.367415,1984.0,1601.0,1550.0,1341.0,3.3,6.1
+S050,Dar Al Marefa Private School,Z10,Mirdif/Al Warqa,Al Khawaneej First,IB,19262.0,12610.0,36281.0,Value (<30k),False,Good,False,25.2492872,55.4811599,2008.0,1270.0,1215.0,908.0,4.5,11.8
+S051,Deira International School,Z07,Oud Metha/Al Jaddaf,Dubai Festival City,UK + IB,63471.0,43592.0,87825.0,Premium (55-80k),True,Outstanding,False,25.2127475738525,55.3737487792969,2005.0,2034.0,1879.0,1682.0,8.2,6.5
+S052,Deira Private School,Z09,Al Qusais/Muhaisnah,Al Twar First,UK,31249.0,22342.0,40202.0,Mid (30-55k),False,Acceptable,False,25.2425212860107,55.3983993530273,2009.0,875.0,818.0,560.0,7.0,16.0
+S053,Delhi Private School L.L.C,Z15,Al Furjan/Jebel Ali,Jebel Ali First,Indian,12888.0,10883.0,15234.0,Value (<30k),False,Very good,False,25.039236,55.121742,2003.0,3808.0,3848.0,3869.0,-1.0,-0.5
+S054,DEWA Academy,Z08,Deira/Bur Dubai,Al Hudaiba,UAE MoE,,,,Not published,False,Good,False,25.2437191009521,55.2808494567871,2017.0,106.0,142.0,199.0,-25.4,-18.9
+S055,Dewvale School L.L.C,Z05,Jumeirah/Umm Suqeim,Al Quoz 3,Indian,15682.0,12000.0,19787.0,Value (<30k),False,Not yet rated,False,25.1498198535957,55.2477326595324,2023.0,914.0,704.0,,29.8,
+S056,Dhruv Global school,Z01,Al Barsha South/JVC,Al Barsha South,Indian,20400.0,18000.0,24000.0,Value (<30k),False,Not yet rated,False,25.0609718948476,55.2396950164928,2023.0,207.0,115.0,,80.0,
+S057,Dove Green Private School L.L.C,Z15,Al Furjan/Jebel Ali,Dubai Investment Park First,UK,49615.0,42000.0,60000.0,Mid (30-55k),False,Good,False,24.997031,55.155937,2014.0,650.0,661.0,542.0,-1.7,6.2
+S058,Dubai British School,Z03,Marina/Emirates Hills,Emirates Hills,UK,63410.0,51809.0,77715.0,Premium (55-80k),True,Outstanding,False,25.0552062988281,55.1701507568359,2005.0,1205.0,1189.0,1167.0,1.3,1.1
+S059,Dubai British School Jumeira,Z06,Downtown/Business Bay,Jumeirah Second,UK,56792.0,51477.0,69872.0,Premium (55-80k),True,Not yet rated,False,25.1893476674067,55.2495541542538,2024.0,531.0,,,,
+S060,Dubai British School Jumeirah Park,Z03,Marina/Emirates Hills,Jumeirah Park,UK,89029.0,64210.0,109232.0,Top-tier (80k+),True,Outstanding,False,25.0436149,55.1582229,2015.0,2142.0,2103.0,1815.0,1.9,5.7
+S061,Dubai Carmel School,Z09,Al Qusais/Muhaisnah,Al Qusais First,UK,10798.0,8912.0,15124.0,Value (<30k),False,Acceptable,False,25.296431,55.379344,1982.0,740.0,684.0,399.0,8.2,22.9
+S062,Dubai College,Z04,Al Barsha/Dubai Hills,Al Safouh First,UK,96744.0,93220.0,105555.0,Top-tier (80k+),True,Outstanding,False,25.110194,55.169042,1978.0,1112.0,1093.0,1035.0,1.7,2.4
+S063,Dubai English Speaking College,Z11,Silicon Oasis/Academic City,Academic City,UK,82815.0,81082.0,87147.0,Top-tier (80k+),True,Outstanding,False,25.1054306939344,55.399070161006,2005.0,1863.0,1852.0,1775.0,0.6,1.6
+S064,Dubai English Speaking School,Z07,Oud Metha/Al Jaddaf,Oud Metha,UK,50039.0,41427.0,51269.0,Mid (30-55k),False,Outstanding,False,25.238244,55.317725,1973.0,1011.0,1017.0,1018.0,-0.6,-0.2
+S065,Dubai Gem Private School,Z07,Oud Metha/Al Jaddaf,Oud Metha,UK,17411.0,13209.0,27119.0,Value (<30k),False,Good,False,25.235942,55.316167,1983.0,1101.0,1058.0,1028.0,4.1,2.3
+S066,Dubai Heights Academy,Z01,Al Barsha South/JVC,Al Barsha Second,UK + IB,64733.0,47583.5,88658.0,Premium (55-80k),True,Very good,False,25.078800201416,55.2250785827637,2017.0,645.0,321.0,226.0,100.9,41.8
+S067,Dubai International Academy Albarsha,Z04,Al Barsha/Dubai Hills,Al Barsha First,IB,73061.0,51892.0,94098.0,Premium (55-80k),True,Very good,False,25.1142196655273,55.2073783874512,2018.0,1836.0,1631.0,1183.0,12.6,15.8
+S068,Dubai International Academy L.L.C,Z03,Marina/Emirates Hills,Emirates Hills,IB,61023.0,43946.0,77866.0,Premium (55-80k),True,Outstanding,False,25.077917,55.179,2005.0,2744.0,2760.0,2560.0,-0.6,2.3
+S069,Dubai International Private School,Z07,Oud Metha/Al Jaddaf,Al Garhoud,US,17012.0,14705.0,23086.0,Value (<30k),False,Acceptable,False,25.248367,55.341864,1985.0,953.0,1024.0,1167.0,-6.9,-6.5
+S070,Dubai International Private School - Br,Z05,Jumeirah/Umm Suqeim,Al Quoz First,US,18057.0,15607.0,24504.0,Value (<30k),False,Good,False,25.1686916,55.264079,1999.0,1725.0,1816.0,1882.0,-5.0,-2.9
+S071,Dubai Modern Education School,Z10,Mirdif/Al Warqa,Al Mizhar First,UAE MoE,13740.0,11681.0,16167.0,Value (<30k),False,Acceptable,False,25.238822,55.427392,1996.0,2012.0,1983.0,1923.0,1.5,1.5
+S073,Dubai National School AlTwar L.L.C,Z09,Al Qusais/Muhaisnah,Al Twar First,US,,,,Not published,False,Good,False,25.278803,55.368489,2000.0,1080.0,1159.0,1245.0,-6.8,-4.6
+S072,Dubai National School L.L.C,Z04,Al Barsha/Dubai Hills,Al Barsha First,US,29204.0,23617.0,38754.0,Value (<30k),False,Good,False,25.1069107055664,55.192436,1988.0,2438.0,2427.0,2494.0,0.5,-0.8
+S074,Dubai Scholars Private School,Z09,Al Qusais/Muhaisnah,Al Qusais First,UK,20065.0,15469.0,31820.0,Value (<30k),False,Good,False,25.280228,55.364739,1994.0,2748.0,2327.0,2016.0,18.1,10.9
+S075,DUBAI SCHOOLS CORPORATION AL KHAWANEEJ L.L.C,Z10,Mirdif/Al Warqa,Mirdif,US,36429.0,29900.0,43800.0,Mid (30-55k),False,Acceptable,False,25.2217928214139,55.4257634263489,2021.0,1300.0,879.0,612.0,47.9,28.5
+S076,Dubai Schools Corporation L.L.C Albarsha,Z01,Al Barsha South/JVC,Al Barsha South First,US,36429.0,29900.0,43800.0,Mid (30-55k),False,Acceptable,False,25.0822143905772,55.217592,2021.0,1492.0,1232.0,590.0,21.1,36.2
+S077,Dubai Schools Corporation Nad AlShiba L.L.C.,Z11,Silicon Oasis/Academic City,Nad Al Sheba Fourth,US,36368.0,29900.0,43800.0,Mid (30-55k),False,Not yet rated,False,25.1382999420166,55.3685989379883,2022.0,541.0,464.0,,16.6,
+S078,Dunecrest American School L.L.C,Z13,Arabian Ranches/Mudon,Al Barari,US,81583.0,48612.0,94053.0,Top-tier (80k+),True,Good,False,25.09076,55.306367,2018.0,773.0,674.0,471.0,14.7,18.0
+S079,Durham School L.L.C,Z15,Al Furjan/Jebel Ali,Dubai Investment Park First,UK,76000.0,54000.0,99000.0,Premium (55-80k),True,Not yet rated,False,24.997859954834,55.1550483703613,2022.0,424.0,275.0,,54.2,
+S080,Dwight School L.L.C,Z02,Sports City/Motor City,Dubai Sports City,IB,89579.0,63622.0,108212.0,Top-tier (80k+),True,Good,False,25.0348098866891,55.2282295157956,2018.0,658.0,563.0,407.0,16.9,17.4
+S081,Elite English School,Z09,Al Qusais/Muhaisnah,Deira,Indian,6147.0,4734.0,10451.0,Value (<30k),False,Acceptable,False,25.288842,55.340475,1993.0,2172.0,2144.0,1526.0,1.3,12.5
+S083,Emirates International School L.L.C.,Z04,Al Barsha/Dubai Hills,Umm Suqeim First,UK + IB,52549.0,28324.0,84002.0,Mid (30-55k),False,Very good,False,25.1357457,55.2100999,1991.0,2326.0,2274.0,1989.0,2.3,5.4
+S082,EMIRATES INTERNATIONAL SCHOOL MEADOWS,Z03,Marina/Emirates Hills,Meadows,IB,,,,Not published,False,Very good,False,25.064758,55.156161,2006.0,1905.0,1878.0,1714.0,1.4,3.6
+S084,Emirates National Schools - Dubai Branch,Z10,Mirdif/Al Warqa,Al Khawaneej First,IB,37000.0,25000.0,45000.0,Mid (30-55k),False,Acceptable,False,25.227575409811,55.5328923530834,2021.0,582.0,474.0,116.0,22.8,71.2
+S085,English Language Private School,Z07,Oud Metha/Al Jaddaf,Umm Hurair First,UK,7379.0,4424.0,11615.0,Value (<30k),False,Acceptable,False,25.2413525574838,55.3181592476905,1982.0,2005.0,1964.0,1802.0,2.1,3.6
+S086,Fairgreen International School L.L.C,Z14,Town Square/Damac Lagoons,Dubailand,IB,76899.0,52800.0,90200.0,Premium (55-80k),True,Good,False,25.0268001556396,55.2771186828613,2018.0,1042.0,1014.0,597.0,2.8,20.4
+S087,GEMS Al Khaleej International School - Dubai Branch,Z10,Mirdif/Al Warqa,Al Warqa Fourth,US,42540.0,33153.0,56466.0,Mid (30-55k),False,Good,False,25.1901988983154,55.4293098449707,1992.0,3064.0,2665.0,2018.0,15.0,14.9
+S088,GEMS Albarsha National School - Dubai Branch,Z01,Al Barsha South/JVC,Al Barsha Second,UK,58123.0,44385.0,65520.0,Premium (55-80k),True,Acceptable,False,25.0794811248779,55.2303924560547,2017.0,933.0,992.0,1175.0,-5.9,-7.4
+S089,GEMS Dubai American Academy - Dubai Branch,Z04,Al Barsha/Dubai Hills,Al Barsha South First,US,87373.0,64665.0,91158.0,Top-tier (80k+),True,Outstanding,False,25.1045787522081,55.1810666967035,1997.0,3320.0,3066.0,2896.0,8.3,4.7
+S090,GEMS First Point School L.L.C,Z11,Silicon Oasis/Academic City,Dubailand,UK,58910.0,43271.0,74017.0,Premium (55-80k),True,Very good,False,25.0885581970215,55.3765487670898,2014.0,1954.0,1884.0,1505.0,3.7,9.1
+S091,GEMS Founders School - Dubai Branch,Z01,Al Barsha South/JVC,Al Barsha Second,UK,31070.0,24181.0,36272.0,Mid (30-55k),False,Very good,False,25.0799005,55.227909,2016.0,6231.0,6129.0,5777.0,1.7,2.6
+S092,GEMS Founders School DS DWC-LLC,Z16,Dubai South/Expo City,Dubai South Hq,UK,43610.0,36400.0,47600.0,Mid (30-55k),False,Not yet rated,False,24.9458415868457,55.208323488819,2024.0,554.0,,,,
+S093,GEMS Founders School Mizhar,Z10,Mirdif/Al Warqa,Al Mizhar First,UK,31210.0,24306.0,36987.0,Mid (30-55k),False,Good,False,25.2433700561523,55.451229095459,2018.0,4739.0,4001.0,3005.0,18.4,16.4
+S094,GEMS International School Al Khail L.L.C,Z04,Al Barsha/Dubai Hills,Al Khail,IB,64517.0,51212.0,77663.0,Premium (55-80k),True,Good,False,25.122517,55.255383,2013.0,2246.0,2150.0,1401.0,4.5,17.0
+S095,GEMS Jumeira Primary School - Dubai Branch,Z05,Jumeirah/Umm Suqeim,Jumeirah Third,UK,53029.0,43185.0,54435.0,Mid (30-55k),False,Outstanding,False,25.175947,55.238661,1994.0,1443.0,1466.0,1466.0,-1.6,-0.5
+S096,GEMS Legacy School - Dubai Branch,Z07,Oud Metha/Al Jaddaf,Al Garhoud,Indian,12287.0,8336.0,18468.0,Value (<30k),False,Good,False,25.2479648590088,55.3393516540527,1982.0,6746.0,6325.0,4850.0,6.7,11.6
+S097,GEMS Metropole School - Dubai Branch,Z02,Sports City/Motor City,Motor City,UK,46302.0,37511.0,50015.0,Mid (30-55k),False,Good,False,25.042225,55.244515,2014.0,4066.0,3928.0,2808.0,3.5,13.1
+S098,GEMS Metropole School - Al Waha,Z13,Arabian Ranches/Mudon,Emirates Road,UK,45455.0,40000.0,50000.0,Mid (30-55k),False,Not yet rated,False,25.0340820961892,55.2819679170989,2023.0,1505.0,725.0,,107.6,
+S099,GEMS Modern Academy,Z11,Silicon Oasis/Academic City,Nad Al Sheba First,Indian,46338.0,30272.0,63792.0,Mid (30-55k),False,Outstanding,False,25.1536026000977,55.3761520385742,1986.0,3941.0,3840.0,3521.0,2.6,3.8
+S100,GEMS New Millennium School L.L.C,Z04,Al Barsha/Dubai Hills,Al Khail,Indian,28512.0,22612.0,32787.0,Value (<30k),False,Very good,False,25.122056,55.253912,2013.0,2654.0,2476.0,2083.0,7.2,8.4
+S101,GEMS Our Own English High School,Z10,Mirdif/Al Warqa,Al Warqa First,Indian,10921.0,7648.0,16187.0,Value (<30k),False,Very good,False,25.193408,55.42551,1972.0,10446.0,10399.0,10495.0,0.5,-0.2
+S102,GEMS Our Own Indian School,Z05,Jumeirah/Umm Suqeim,Al Quoz First,Indian,9532.0,7043.0,14359.0,Value (<30k),False,Very good,False,25.171781,55.260647,1991.0,3687.0,3666.0,3717.0,0.6,-0.3
+S103,GEMS Royal Dubai School - Dubai Branch,Z10,Mirdif/Al Warqa,Mirdif,UK,51272.0,39328.0,75000.0,Mid (30-55k),False,Very good,False,25.2373027801514,55.4385871887207,2005.0,801.0,829.0,872.0,-3.4,-2.8
+S104,GEMS Wellington Academy Al Khail L.L.C,Z04,Al Barsha/Dubai Hills,Al Khail,UK,88109.0,60907.0,107279.0,Top-tier (80k+),True,Very good,False,25.124333,55.254867,2013.0,2472.0,2532.0,1628.0,-2.4,14.9
+S105,GEMS Wellington Academy -Fze,Z11,Silicon Oasis/Academic City,Dubai Silicon Oasis,UK + IB,63953.0,39414.0,89001.0,Premium (55-80k),True,Very good,False,25.118243,55.388303,2011.0,4265.0,4202.0,3222.0,1.5,9.8
+S106,GEMS Wellington International School - Dubai Branch,Z04,Al Barsha/Dubai Hills,Al Safouh First,UK + IB,72089.0,46436.0,101025.0,Premium (55-80k),True,Outstanding,False,25.112042,55.183447,2005.0,2907.0,2903.0,2852.0,0.1,0.6
+S107,GEMS Winchester School,Z13,Arabian Ranches/Mudon,Dubailand,UK,27994.0,19902.0,37521.0,Value (<30k),False,Good,False,25.0804634094238,55.3315391540527,2011.0,4182.0,4123.0,4070.0,1.4,0.9
+S108,GEMS World Academy,Z01,Al Barsha South/JVC,Al Barsha First,IB,95674.0,69480.0,120608.0,Top-tier (80k+),True,Very good,False,25.082225,55.219567,2008.0,2066.0,2026.0,1401.0,2.0,13.8
+S109,German International School Dubai,Z11,Silicon Oasis/Academic City,Academic City,Other,54725.0,38760.0,73227.0,Mid (30-55k),False,Very good,False,25.1079,55.4014,2004.0,950.0,923.0,820.0,2.9,5.0
+S110,Glendale International School LLC,Z07,Oud Metha/Al Jaddaf,Oud Metha,UK,48933.0,42000.0,55200.0,Mid (30-55k),False,Not yet rated,False,25.234978810467,55.3159900150715,2023.0,305.0,118.0,,158.5,
+S111,Global Indian International School L.L.C,Z05,Jumeirah/Umm Suqeim,Al Quoz First,Indian,31334.0,22378.0,41029.0,Mid (30-55k),False,Good,False,25.1734841292754,55.2585414836648,2017.0,837.0,1021.0,674.0,-18.0,7.5
+S112,Grammar School,Z07,Oud Metha/Al Jaddaf,Al Garhoud,UK,5794.0,5002.0,6878.0,Value (<30k),False,Acceptable,False,25.235469,55.351983,1974.0,1379.0,1319.0,1097.0,4.5,7.9
+S113,Greenfield International School,Z16,Dubai South/Expo City,Dubai Investment Park First,IB,63352.0,34286.0,87144.0,Premium (55-80k),True,Very good,False,24.9830188751221,55.183837890625,2007.0,1774.0,1557.0,1230.0,13.9,13.0
+S114,Greenwood International School,Z10,Mirdif/Al Warqa,Muhaisnah First,US,25282.0,19662.0,30151.0,Value (<30k),False,Good,False,25.244239,55.4183,1992.0,1251.0,1262.0,1260.0,-0.9,-0.2
+S115,Gulf Indian High School,Z07,Oud Metha/Al Jaddaf,Al Garhoud,Indian,6280.0,4874.0,9217.0,Value (<30k),False,Good,False,25.2370567321777,55.3497657775879,1979.0,2554.0,2373.0,1876.0,7.6,10.8
+S116,Gulf Model School,Z09,Al Qusais/Muhaisnah,Muhaisnah First,Indian,5109.0,3875.0,7046.0,Value (<30k),False,Acceptable,False,25.27805519104,55.407039642334,1982.0,4737.0,4214.0,2277.0,12.4,27.7
+S117,H.H.Shaikh Rashid Al Maktoum Pakistani School,Z09,Al Qusais/Muhaisnah,Al Qusais First,Other,5164.0,4400.0,8250.0,Value (<30k),False,Acceptable,False,25.2851276397705,55.3699340820313,1995.0,1404.0,1357.0,1260.0,3.5,3.7
+S118,Hampton Heights International School,Z09,Al Qusais/Muhaisnah,Al Twar Third,UK,21962.0,19500.0,26000.0,Value (<30k),False,Not yet rated,False,25.2452829811107,55.394351852919,2024.0,255.0,,,,
+S119,Hartland International School - FZ,Z12,Meydan/Nad Al Sheba,Meydan City,UK + IB,66925.0,82429.0,82429.0,Premium (55-80k),True,Very good,False,25.177339553833,55.3052406311035,2015.0,1998.0,1619.0,1048.0,23.4,24.0
+S120,Himayah Kindergarten For Education- Karama,Z08,Deira/Bur Dubai,Al Karama,UAE MoE,,,,Not published,False,Good,False,25.2514255891525,55.3051509654655,2000.0,199.0,198.0,201.0,0.5,-0.3
+S121,Himayah School For Education Boys - Diera (Abu Hail),Z09,Al Qusais/Muhaisnah,Abu Hail,UAE MoE,,,,Not published,False,Acceptable,False,25.2834482817089,55.3435198445644,2018.0,1016.0,1031.0,1045.0,-1.5,-0.9
+S122,Himayah School For Education Girls - Al Karama,Z08,Deira/Bur Dubai,Al Karama,UAE MoE,,,,Not published,False,Acceptable,False,25.2481738535334,55.3064191307325,2018.0,1047.0,1057.0,1045.0,-0.9,0.1
+S123,Horizon International School L.L.C,Z04,Al Barsha/Dubai Hills,Umm Al Sheif,UK,54782.0,37940.0,71445.0,Mid (30-55k),False,Very good,False,25.1328258514404,55.2048797607422,2008.0,1545.0,1393.0,1216.0,10.9,8.3
+S124,Horizons English School L.L.C,Z06,Downtown/Business Bay,Al Wasl,UK,40026.0,30780.0,43108.0,Mid (30-55k),False,Outstanding,False,25.189889,55.250028,1989.0,1379.0,1313.0,976.0,5.0,12.2
+S125,Icademy Middle East Fz.Llc,Z03,Marina/Emirates Hills,Dubai Knowledge Park,US,21759.0,19373.0,27129.0,Value (<30k),False,Not yet rated,False,25.101772,55.160615,2008.0,909.0,877.0,914.0,3.6,-0.2
+S126,Ignite School L.L.C,Z10,Mirdif/Al Warqa,Al Warqa Third,US,36000.0,28000.0,43000.0,Mid (30-55k),False,Acceptable,False,25.1905708312988,55.4107284545898,2018.0,1152.0,1003.0,640.0,14.9,21.6
+S127,International Academic School,Z10,Mirdif/Al Warqa,Al Warqa First,US,19008.0,14648.0,27467.0,Value (<30k),False,Acceptable,False,25.186381,55.403486,2006.0,1506.0,1256.0,578.0,19.9,37.6
+S128,International School of Creative Science Nad Alshiba L.L.C,Z01,Al Barsha South/JVC,Nad Al Sheba Third,UK,47600.0,33500.0,64000.0,Mid (30-55k),False,Good,False,25.0799999237061,55.2246017456055,2016.0,1655.0,1686.0,1276.0,-1.8,9.1
+S129,Iranian Khadije Kobra School,Z08,Deira/Bur Dubai,Al Karama,Other,4612.0,7926.0,7926.0,Value (<30k),False,Acceptable,False,25.252825,55.307217,2000.0,328.0,325.0,265.0,0.9,7.4
+S130,Iranian Salman Farsi Boys School,Z09,Al Qusais/Muhaisnah,Al Qusais First,Other,3236.0,2612.0,3945.0,Value (<30k),False,Acceptable,False,25.280592,55.370039,2000.0,479.0,469.0,415.0,2.1,4.9
+S131,Iranian Towheed Boys School,Z05,Jumeirah/Umm Suqeim,Al Quoz First,Other,13165.0,12043.5,15185.0,Value (<30k),False,Good,False,25.1741104125977,55.2569923400879,2000.0,796.0,873.0,700.0,-8.8,4.4
+S132,Iranian Towheed Girls School,Z08,Deira/Bur Dubai,Al Karama,Other,10041.0,14877.0,14877.0,Value (<30k),False,Acceptable,False,25.2529830932617,55.3068428039551,2000.0,158.0,224.0,160.0,-29.5,-0.4
+S133,Islamic School for Training & Education,Z09,Al Qusais/Muhaisnah,Muhaisnah First,UAE MoE,12606.0,8983.0,13210.0,Value (<30k),False,Acceptable,False,25.252208,55.416992,1982.0,734.0,619.0,540.0,18.6,10.8
+S134,Japanese School,Z06,Downtown/Business Bay,Al Wasl,Other,34350.0,38400.0,38400.0,Mid (30-55k),False,Good,False,25.192697,55.254131,1980.0,173.0,171.0,146.0,1.2,5.8
+S135,Jebel Ali School (Br of Taaleem Management (L L C)),Z06,Downtown/Business Bay,Jebel Ali First,UK,68347.0,48496.0,99337.0,Premium (55-80k),True,Very good,False,25.209117,55.282415,1978.0,2027.0,1977.0,1395.0,2.5,13.3
+S136,JSS International School L.L.C,Z01,Al Barsha South/JVC,Jumeirah Village Circle (South),Indian,26047.0,16362.0,42695.0,Value (<30k),False,Very good,False,25.0661563873291,55.2026901245117,2010.0,3131.0,3001.0,2373.0,4.3,9.7
+S137,JSS Private School L.L.C,Z06,Downtown/Business Bay,Al Wasl,Indian,16415.0,11866.0,25769.0,Value (<30k),False,Very good,False,25.191845,55.252894,2011.0,2091.0,2083.0,1959.0,0.4,2.2
+S138,Jumeira Baccalaureate School,Z06,Downtown/Business Bay,Jumeirah First,IB,79453.0,62727.0,94089.0,Premium (55-80k),True,Very good,False,25.218637,55.259723,2010.0,1614.0,1495.0,1086.0,8.0,14.1
+S139,Jumeirah College,Z05,Jumeirah/Umm Suqeim,Al Safa First,UK,85397.0,77133.0,96415.0,Top-tier (80k+),True,Outstanding,False,25.176394,55.235789,2000.0,1463.0,1309.0,1135.0,11.8,8.8
+S140,Jumeirah English Speaking School,Z05,Jumeirah/Umm Suqeim,Al Safa First,UK,58303.0,48331.0,59728.0,Premium (55-80k),True,Outstanding,False,25.179742,55.243147,1976.0,755.0,750.0,731.0,0.7,1.1
+S141,Jumeirah English Speaking School (Br),Z13,Arabian Ranches/Mudon,Arabian Ranches,UK + IB,73982.0,100578.0,100578.0,Premium (55-80k),True,Outstanding,False,25.056689,55.272661,2005.0,1814.0,1790.0,1665.0,1.3,2.9
+S142,Kent College L.L.C - FZ,Z01,Al Barsha South/JVC,Nad Al Sheba Second,UK,83565.0,58151.0,105533.0,Top-tier (80k+),True,Very good,False,25.0718593597412,55.2125396728516,2016.0,1399.0,1304.0,1044.0,7.3,10.2
+S143,Kings School Al Barsha L.L.C,Z04,Al Barsha/Dubai Hills,Al Barsha Second,UK,80321.0,56667.0,112446.0,Top-tier (80k+),True,Outstanding,False,25.100523,55.253677,2014.0,3053.0,3015.0,2483.0,1.3,7.1
+S144,Kings School Dubai L.L.C,Z04,Al Barsha/Dubai Hills,Umm Suqeim Third,UK,58124.0,46096.0,70152.0,Premium (55-80k),True,Outstanding,False,25.135958,55.196242,2004.0,1157.0,1144.0,1064.0,1.1,2.8
+S145,Kings School Nad Al Sheba L.L.C,Z11,Silicon Oasis/Academic City,Nad Al Sheba First,UK,73317.0,56951.0,94400.0,Premium (55-80k),True,Very good,False,25.152161,55.379977,2014.0,1160.0,1060.0,639.0,9.4,22.0
+S146,Little Flower English School,Z08,Deira/Bur Dubai,Hor Al Anz,Indian,3822.0,3749.0,4040.0,Value (<30k),False,Acceptable,False,25.282439,55.336397,1984.0,962.0,928.0,791.0,3.7,6.7
+S147,Lycee Francais International,Z07,Oud Metha/Al Jaddaf,Oud Metha,French,40543.0,28811.0,60931.0,Mid (30-55k),False,Outstanding,False,25.241403,55.312731,2005.0,3131.0,2992.0,2114.0,4.6,14.0
+S148,Lycee Francais International Georges Pompidou School (Dubai Branch),Z11,Silicon Oasis/Academic City,Al Rowaiyah First,French,42622.0,36072.0,49536.0,Mid (30-55k),False,Very good,False,25.104978,55.395858,1998.0,2045.0,1997.0,2255.0,2.4,-3.2
+S149,Lycee Francais International Georges Pompidou School Oud Metha,Z07,Oud Metha/Al Jaddaf,Oud Metha,French,30558.0,30558.0,30558.0,Mid (30-55k),False,Outstanding,False,25.233711,55.316025,1998.0,399.0,365.0,374.0,9.3,2.2
+S150,Lycee Francais Jean Mermoz L.L.C,Z05,Jumeirah/Umm Suqeim,Al Quoz First,French,51716.0,38875.0,63150.0,Mid (30-55k),False,Very good,False,25.1749992370605,55.2516708374023,2017.0,1494.0,1408.0,962.0,6.1,15.8
+S151,Lycee Francais Jean Mermoz South L.L.C,Z03,Marina/Emirates Hills,Meadows,French,58267.0,45000.0,74000.0,Premium (55-80k),True,Not yet rated,False,25.064758,55.156161,2024.0,134.0,,,,
+S152,Lycee Libanais Francophone Prive Meydan L.L.C - FZ,Z11,Silicon Oasis/Academic City,Meydan City,French,49111.0,38988.0,67716.0,Mid (30-55k),False,Very good,False,25.1278991699219,55.3521499633789,2021.0,1295.0,1309.0,379.0,-1.1,50.6
+S153,M S B Private School,Z09,Al Qusais/Muhaisnah,Al Nahda Second,UK,14193.0,11545.0,27045.0,Value (<30k),False,Good,False,25.290983,55.378581,1992.0,1463.0,1281.0,1037.0,14.2,12.2
+S154,Mirdif American School,Z10,Mirdif/Al Warqa,Al Mizhar First,US,31707.0,25348.0,44000.0,Mid (30-55k),False,Good,False,25.237383,55.437061,1995.0,774.0,670.0,745.0,15.5,1.3
+S155,SCHOOL OF MODERN SKILLS,Z10,Mirdif/Al Warqa,Muhaisnah First,US,22166.0,17089.0,28893.0,Value (<30k),False,Acceptable,False,25.244356,55.4160308837891,2006.0,1875.0,1670.0,1744.0,12.3,2.4
+S156,National Charity School Primary (Br of The National Charity School for Boys L.L.C),Z09,Al Qusais/Muhaisnah,Abu Hail,UAE MoE,4774.0,4614.0,5254.0,Value (<30k),False,Acceptable,False,25.2738800048828,55.3418197631836,2021.0,715.0,711.0,,0.6,
+S157,New Academy School,Z08,Deira/Bur Dubai,Al Raffa,US,14124.0,9026.0,24060.0,Value (<30k),False,Good,False,25.250636,55.284283,1990.0,1370.0,1353.0,1280.0,1.3,2.3
+S158,New Dawn Private School,Z09,Al Qusais/Muhaisnah,Muhaisnah Fourth,UK,23000.0,21500.0,24000.0,Value (<30k),False,Not yet rated,False,25.2757178643199,55.4106232672816,2024.0,293.0,,,,
+S159,New Indian Model School,Z07,Oud Metha/Al Jaddaf,Al Garhoud,Indian,5553.0,4363.0,7591.0,Value (<30k),False,Good,False,25.237008,55.347017,1980.0,7449.0,7259.0,6215.0,2.6,6.2
+S160,Newlands School,Z10,Mirdif/Al Warqa,Al Warqa First,UK,28880.0,20881.0,36936.0,Value (<30k),False,Good,False,25.1799793243408,55.399040222168,2017.0,1042.0,1001.0,695.0,4.1,14.5
+S161,Next Generation School L.L.C,Z04,Al Barsha/Dubai Hills,Al Barsha First,US,37933.0,24500.0,46051.0,Mid (30-55k),False,Good,False,25.0982894897461,55.1896705627441,2016.0,1480.0,1223.0,981.0,21.0,14.7
+S162,Nord Anglia International School L.L.C,Z01,Al Barsha South/JVC,Al Barsha Second,UK + IB,87184.0,68026.0,102871.0,Top-tier (80k+),True,Outstanding,True,25.061521,55.227338,2014.0,2944.0,2440.0,1991.0,20.7,13.9
+S163,North American International School L.L.C,Z10,Mirdif/Al Warqa,Al Mizhar First,US,36122.0,29960.0,47935.0,Mid (30-55k),False,Acceptable,False,25.236083,55.432139,2007.0,909.0,817.0,533.0,11.3,19.5
+S164,North London Collegiate School Middle East L.L.C - FZ,Z12,Meydan/Nad Al Sheba,Meydan City,IB,114538.0,89629.0,140382.0,Top-tier (80k+),True,Very good,False,25.178560256958,55.3066787719727,2017.0,1782.0,1549.0,1061.0,15.0,18.9
+S165,Oak Tree Primary School,Z05,Jumeirah/Umm Suqeim,Al Quoz Fourth,UK,20938.0,15852.0,26420.0,Value (<30k),False,Acceptable,False,25.1492004394531,55.2476387023926,2016.0,556.0,609.0,548.0,-8.7,0.5
+S166,Our Own High School - Dubai Branch,Z10,Mirdif/Al Warqa,Al Warqa First,Indian,10647.0,7648.0,15006.0,Value (<30k),False,Good,False,25.190892,55.400567,2005.0,4663.0,4657.0,4649.0,0.1,0.1
+S167,Oxford School,Z09,Al Qusais/Muhaisnah,Muhaisnah Fourth,UK,14862.0,12404.0,19666.0,Value (<30k),False,Good,False,25.2812271118164,55.4021911621094,1988.0,2316.0,2186.0,1385.0,5.9,18.7
+S168,Pace Modern British School L.L.C,Z09,Al Qusais/Muhaisnah,Al Rashidiya,UK,23106.0,19802.0,26800.0,Value (<30k),False,Acceptable,False,25.2297309,55.3831988,2021.0,1055.0,900.0,215.0,17.2,69.9
+S169,Pakistan Education Academy,Z07,Oud Metha/Al Jaddaf,Umm Hurair First,Other,6963.0,6509.0,8928.0,Value (<30k),False,Acceptable,False,25.241917,55.316989,1983.0,1748.0,1558.0,1518.0,12.2,4.8
+S170,Pearl Wisdom School L.L.C,Z09,Al Qusais/Muhaisnah,Hor Al Anz,Indian,17638.0,15712.0,19570.0,Value (<30k),False,Good,False,25.2781505584717,55.3445587158203,2020.0,1078.0,815.0,316.0,32.3,50.5
+S171,Philadelphia Private School,Z09,Al Qusais/Muhaisnah,Muhaisnah Fourth,US,27037.0,19069.0,38176.5,Value (<30k),False,Good,False,25.278906,55.402194,2006.0,1000.0,990.0,1136.0,1.0,-4.2
+S172,Primus Private School L.L.C,Z10,Mirdif/Al Warqa,Al Warqa First,Indian,17799.0,11983.0,24022.0,Value (<30k),False,Good,False,25.186925,55.402725,2008.0,1553.0,1451.0,1135.0,7.0,11.0
+S173,Pristine Private School,Z09,Al Qusais/Muhaisnah,Al Nahda Second,UK,18491.0,25363.0,28533.0,Value (<30k),False,Good,False,25.293458,55.375039,1992.0,2057.0,2001.0,1596.0,2.8,8.8
+S174,Queen International School,Z09,Al Qusais/Muhaisnah,Deira,UK,18997.0,15197.0,28500.0,Value (<30k),False,Acceptable,False,25.283108,55.348792,1998.0,633.0,684.0,765.0,-7.5,-6.1
+S175,Raffles International School L.L.C (Umm Suqeim South Br),Z04,Al Barsha/Dubai Hills,Umm Suqeim Third,UK,60496.0,33273.0,85861.0,Premium (55-80k),True,Very good,False,25.136467,55.194503,2008.0,1308.0,1362.0,1075.0,-4.0,6.8
+S176,Raffles World Academy,Z04,Al Barsha/Dubai Hills,Umm Suqeim Third,IB,60653.0,32774.0,91766.0,Premium (55-80k),True,Very good,False,25.1402128602974,55.1964965741376,2008.0,1926.0,1999.0,1712.0,-3.7,4.0
+S177,Ranches Primary School,Z02,Sports City/Motor City,Arabian Ranches,UK,57490.0,49278.0,60228.0,Premium (55-80k),True,Very good,False,25.0296497344971,55.2708511352539,2015.0,1089.0,935.0,611.0,16.5,21.2
+S178,Rashid and Latifa School,Z12,Meydan/Nad Al Sheba,Nad Al Sheba First,UK,,,,Not published,False,Not yet rated,False,25.1511946057019,55.3134265952429,2024.0,97.0,,,,
+S179,Regent International Private School L.L.C,Z03,Marina/Emirates Hills,The Greens,UK,68744.0,47949.0,101251.0,Premium (55-80k),True,Very good,False,25.088125,55.173753,1992.0,1591.0,1516.0,1159.0,4.9,11.1
+S180,Renaissance School L.L.C,Z02,Sports City/Motor City,Dubai Sports City,US,46106.0,36050.0,56650.0,Mid (30-55k),False,Acceptable,False,25.0402507781982,55.2246208190918,2018.0,449.0,590.0,526.0,-23.9,-5.1
+S181,Repton Al Barsha Fz-Llc,Z01,Al Barsha South/JVC,Al Barsha South,UK,74654.0,52311.0,87713.0,Premium (55-80k),True,Very good,False,25.079647064209,55.2426605224609,2013.0,1489.0,1331.0,809.0,11.9,22.6
+S182,Repton School,Z11,Silicon Oasis/Academic City,Nad Al Sheba Third,UK + IB,77073.0,55865.0,100394.0,Premium (55-80k),True,Outstanding,False,25.145306,55.378833,2007.0,2621.0,2329.0,1869.0,12.5,11.9
+S183,Royal Grammar School Guildford L.L.C,Z02,Sports City/Motor City,Dubai Sports City,UK,96530.0,76950.0,116964.0,Top-tier (80k+),True,Very good,False,25.0336399078369,55.2314682006836,2021.0,1662.0,1272.0,262.0,30.7,85.1
+S184,Russian International School,Z09,Al Qusais/Muhaisnah,Muhaisnah Fourth,Other,21511.0,15361.0,24602.0,Value (<30k),False,Good,False,25.282619,55.404694,2006.0,449.0,502.0,174.0,-10.6,37.2
+S185,Sabari Indian School L.L.C,Z09,Al Qusais/Muhaisnah,Deira,Indian,17039.0,15730.0,19141.0,Value (<30k),False,Good,False,25.29003,55.341101,2013.0,749.0,777.0,443.0,-3.6,19.1
+S186,Safa British School,Z05,Jumeirah/Umm Suqeim,Al Safa First,UK,58576.0,44385.0,71861.0,Premium (55-80k),True,Very good,False,25.17795386,55.24101601,2005.0,1669.0,1464.0,1101.0,14.0,14.9
+S187,Safa Community School,Z02,Sports City/Motor City,Al Barsha South First,UK + IB,67182.0,53187.0,87386.0,Premium (55-80k),True,Outstanding,False,25.0610885620117,55.2480812072754,2014.0,2560.0,2362.0,2050.0,8.4,7.7
+S188,Sharjah American International Private school,Z10,Mirdif/Al Warqa,Al Warqa First,US,28136.0,17563.0,43906.0,Value (<30k),False,Good,False,25.185614,55.403222,2005.0,2009.0,2073.0,1819.0,-3.1,3.4
+S189,Sheikh Rashid Bin Saeed Islamic Institute,Z11,Silicon Oasis/Academic City,Al Rowaiyah First,UAE MoE,,,,Not published,False,Good,False,25.103064,55.410163,2003.0,211.0,209.0,188.0,1.0,3.9
+S190,Smart Vision School,Z04,Al Barsha/Dubai Hills,Al Barsha Second,UK,57967.0,32518.0,76020.0,Premium (55-80k),True,Good,False,25.1082069,55.2118224,2014.0,387.0,425.0,349.0,-8.9,3.5
+S191,South View School L.L.C,Z02,Sports City/Motor City,Dubailand,UK,53966.0,45442.0,64992.0,Mid (30-55k),False,Good,False,25.0049705505371,55.2443313598633,2018.0,1315.0,1166.0,976.0,12.8,10.4
+S192,Springdales School L.L.C,Z05,Jumeirah/Umm Suqeim,Al Quoz Fourth,Indian,28618.0,19378.0,46350.0,Value (<30k),False,Good,False,25.1500091552734,55.2533988952637,2011.0,1527.0,1358.0,965.0,12.4,16.5
+S193,Pace Springfield International School,Z10,Mirdif/Al Warqa,Al Awir First,UK,28450.0,25000.0,30800.0,Value (<30k),False,Not yet rated,False,25.1741803996909,55.5373659827175,2024.0,62.0,,,,
+S195,ST MARY HIGH SCHOOL MUHAISNAH L.L.C,Z09,Al Qusais/Muhaisnah,Muhaisnah Fourth,UK,,,,Not published,False,Good,False,25.2803802490234,55.4082489013672,2015.0,1265.0,1991.0,1025.0,-36.5,7.3
+S194,ST. Mary Catholic High School - Dubai,Z07,Oud Metha/Al Jaddaf,Umm Hurair First,UK,9929.0,6944.0,14917.0,Value (<30k),False,Good,False,25.2403697967529,55.317626953125,1968.0,1967.0,1074.0,1961.0,83.1,0.1
+S196,Star International School,Z09,Al Qusais/Muhaisnah,Al Twar Second,UK,39627.0,21521.0,69769.0,Mid (30-55k),False,Good,False,25.259086,55.385236,2000.0,625.0,643.0,574.0,-2.8,2.9
+S197,Star International School (Branch),Z10,Mirdif/Al Warqa,Mirdif,UK,51695.0,33394.0,71820.0,Mid (30-55k),False,Good,False,25.223019,55.417214,2008.0,1250.0,1044.0,810.0,19.7,15.6
+S198,Sunmarke School L.L.C,Z01,Al Barsha South/JVC,Jumeirah Village Triangle,UK,82495.0,60228.0,104030.0,Top-tier (80k+),True,Very good,False,25.0475406646729,55.1937217712402,2016.0,2085.0,1962.0,1604.0,6.3,9.1
+S199,Swiss International Scientific School FZ-LLC,Z07,Oud Metha/Al Jaddaf,Dubai Healthcare City,IB,100295.0,67287.0,134574.0,Top-tier (80k+),True,Very good,True,25.2085494995117,55.331629,2015.0,2610.0,2155.0,1436.0,21.1,22.0
+S200,The Apple International Community School,Z08,Deira/Bur Dubai,Al Karama,UK,21071.0,18981.0,23500.0,Value (<30k),False,Acceptable,False,25.2444705963135,55.301139831543,2021.0,1123.0,1025.0,182.0,9.6,83.4
+S201,The Aquila School,Z11,Silicon Oasis/Academic City,Dubailand,UK,60161.0,47555.0,76088.0,Premium (55-80k),True,Good,False,25.086540222168,55.3862800598145,2018.0,1281.0,1131.0,858.0,13.3,14.3
+S202,The Arbor School L.L.C,Z15,Al Furjan/Jebel Ali,Al Furjan,UK,78313.0,57456.0,95000.0,Premium (55-80k),True,Good,False,25.0236396789551,55.1375007629395,2018.0,1391.0,1240.0,838.0,12.2,18.4
+S203,The Central School,Z09,Al Qusais/Muhaisnah,Al Nahda Second,Indian,5235.0,4081.0,7183.0,Value (<30k),False,Acceptable,False,25.292537689209,55.3753967285156,1981.0,3978.0,3598.0,2991.0,10.6,10.0
+S204,The City School International Private,Z10,Mirdif/Al Warqa,Nadd Al Hamar,UK,19740.0,14442.0,34874.0,Value (<30k),False,Good,False,25.193606,55.388731,1989.0,1017.0,1006.0,752.0,1.1,10.6
+S205,The English College Dubai L.L.C,Z05,Jumeirah/Umm Suqeim,Umm Suqeim First,UK,56892.0,50915.0,66698.0,Premium (55-80k),True,Very good,False,25.16905,55.237469,1992.0,1498.0,1335.0,1046.0,12.2,12.7
+S206,The Indian Academy,Z09,Al Qusais/Muhaisnah,Muhaisnah Fourth,Indian,17631.0,11732.0,23249.0,Value (<30k),False,Good,False,25.2575340270996,55.386360168457,2012.0,1721.0,1571.0,815.0,9.5,28.3
+S207,The Indian High School,Z07,Oud Metha/Al Jaddaf,Oud Metha,Indian,7911.0,5525.0,10465.0,Value (<30k),False,Very good,False,25.240542,55.315133,1972.0,5500.0,5303.0,5295.0,3.7,1.3
+S208,The Indian High School-Branch,Z07,Oud Metha/Al Jaddaf,Al Garhoud,Indian,7665.0,21000.0,21000.0,Value (<30k),False,Good,False,25.2484359741211,55.3405799865723,1988.0,4209.0,4178.0,4208.0,0.7,0.0
+S209,The Indian International School (Dso Branch),Z11,Silicon Oasis/Academic City,Dubai Silicon Oasis,Indian,12570.0,21000.0,21000.0,Value (<30k),False,Good,False,25.115873336792,55.3759651184082,2011.0,3417.0,3143.0,2037.0,8.7,18.8
+S210,The International School of Choueifat,Z04,Al Barsha/Dubai Hills,Al Safouh First,UK,29851.0,21393.0,40944.0,Value (<30k),False,Acceptable,False,25.1071815490723,55.1716232299805,1994.0,3900.0,3954.0,3890.0,-1.4,0.1
+S211,The International School of Choueifat (Branch),Z16,Dubai South/Expo City,Dubai Investment Park First,UK,35676.0,25694.0,48927.0,Mid (30-55k),False,Acceptable,False,24.983802,55.15553,2012.0,2797.0,2985.0,2865.0,-6.3,-0.8
+S212,The Millenium School,Z09,Al Qusais/Muhaisnah,Al Qusais First,Indian,22353.0,17858.0,26259.0,Value (<30k),False,Very good,False,25.286631,55.367103,2000.0,2777.0,2756.0,2801.0,0.8,-0.3
+S213,The National Charity School for Boys L.L.C,Z07,Oud Metha/Al Jaddaf,Al Garhoud,UAE MoE,6695.0,5254.0,8457.0,Value (<30k),False,Acceptable,False,25.2385292053223,55.3462905883789,2021.0,1379.0,1478.0,,-6.7,
+S214,The National Charity School for Girls (Br of The National Charity School for Boys L.L.C),Z07,Oud Metha/Al Jaddaf,Al Garhoud,UAE MoE,6055.0,4614.0,8457.0,Value (<30k),False,Acceptable,False,25.2385215759277,55.345832824707,1984.0,1381.0,1461.0,4153.0,-5.5,-30.7
+S215,The Philippine School,Z09,Al Qusais/Muhaisnah,Muhaisnah Second,Other,9277.0,6295.0,15920.0,Value (<30k),False,Acceptable,False,25.2616385154826,55.4183029779873,2008.0,2581.0,2498.0,1420.0,3.3,22.0
+S217,The School of Research Science L.L.C,Z10,Mirdif/Al Warqa,Al Warqa Fourth,UK,51828.0,58787.0,77958.0,Mid (30-55k),False,Good,False,25.2010821755023,55.4392889832144,2003.0,3519.0,3259.0,3203.0,8.0,3.2
+S216,The School of Research Science US High School L.L.C,Z10,Mirdif/Al Warqa,Al Warqa Fourth,US,62076.0,58787.0,68431.0,Premium (55-80k),True,Acceptable,False,25.2003002166748,55.4393997192383,2020.0,720.0,814.0,508.0,-11.5,12.3
+S218,The Sheffield Private School L.L.C,Z09,Al Qusais/Muhaisnah,Al Nahda Second,UK,31153.0,23088.0,43540.0,Mid (30-55k),False,Good,False,25.293372,55.385719,2004.0,1211.0,1166.0,1003.0,3.9,6.5
+S219,The Westminster School - DUBAI BRANCH,Z09,Al Qusais/Muhaisnah,Al Qusais First,UK,12487.0,8899.0,17302.0,Value (<30k),False,Good,False,25.283053,55.370633,1988.0,5271.0,5222.0,5263.0,0.9,0.1
+S220,The Winchester School - DUBAI BRANCH,Z15,Al Furjan/Jebel Ali,Jebel Ali First,UK,21293.0,14607.0,32586.0,Value (<30k),False,Very good,False,25.040094,55.120922,2003.0,4270.0,4308.0,4205.0,-0.9,0.5
+S221,United International Private School L.L.C,Z09,Al Qusais/Muhaisnah,Muhaisnah First,Other,7874.0,5457.0,11990.0,Value (<30k),False,Acceptable,False,25.2773971557617,55.4087295532227,1992.0,1902.0,1824.0,1398.0,4.3,10.8
+S222,Universal American School - Branch,Z07,Oud Metha/Al Jaddaf,Ras Al Khor,Other,65734.0,39450.0,79955.0,Premium (55-80k),True,Very good,False,25.2214221954346,55.3654899597168,2005.0,1356.0,1233.0,1113.0,10.0,6.8
+S223,Uptown International School (Br. of Taaleem Management LLC),Z10,Mirdif/Al Warqa,Mirdif,IB,78150.0,61484.0,94246.0,Premium (55-80k),True,Very good,False,25.217987,55.423622,2012.0,1385.0,1368.0,1224.0,1.2,4.2
+S224,Vernus International Primary School - FZCO,Z11,Silicon Oasis/Academic City,Dubai Silicon Oasis,US,37702.0,34884.0,41445.0,Mid (30-55k),False,Acceptable,False,25.1236305236816,55.4024696350098,2020.0,282.0,250.0,230.0,12.8,7.0
+S225,Victory Heights Primary School L.L.C,Z02,Sports City/Motor City,Dubai Sports City,UK,47683.0,39216.0,53476.0,Mid (30-55k),False,Outstanding,False,25.035175,55.222477,2012.0,1040.0,1020.0,867.0,2.0,6.3
+S226,Woodlem Park School L.L.C,Z09,Al Qusais/Muhaisnah,Al Qusais First,Indian,18060.0,12312.0,23598.0,Value (<30k),False,Acceptable,False,25.282245,55.370429,2014.0,2665.0,2727.0,1517.0,-2.3,20.7

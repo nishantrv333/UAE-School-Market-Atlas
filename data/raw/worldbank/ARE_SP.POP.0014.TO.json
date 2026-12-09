@@ -1,0 +1,220 @@
+[
+ {
+  "page": 1,
+  "pages": 1,
+  "per_page": 100,
+  "total": 16,
+  "sourceid": "2",
+  "lastupdated": "2026-11-11"
+ },
+ [
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2025",
+   "value": 1839502
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2024",
+   "value": 1770017
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2023",
+   "value": 1712934
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2022",
+   "value": 1659913
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2021",
+   "value": 1580701
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2020",
+   "value": 1558652
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2019",
+   "value": 1572667
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2018",
+   "value": 1561755
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2017",
+   "value": 1546159
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2016",
+   "value": 1502080
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2015",
+   "value": 1431530
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2014",
+   "value": 1357398
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2013",
+   "value": 1294608
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2012",
+   "value": 1241795
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2011",
+   "value": 1194941
+  },
+  {
+   "indicator": {
+    "id": "SP.POP.0014.TO",
+    "value": "Population ages 0-14, total"
+   },
+   "country": {
+    "id": "AE",
+    "value": "United Arab Emirates"
+   },
+   "countryiso3code": "ARE",
+   "date": "2010",
+   "value": 1159216
+  }
+ ]
+]

@@ -1,0 +1,17 @@
+zone_id,zone_name,short_name,lat,lng,schools,students_2425,premium_schools,premium_students,premium_cagr_3y_pct,premium_outstanding_pct,nord_anglia_present,sales_12m,family_share_pct,rent_median_w,psf_w,units_due_2029,units_active,units_per_premium_seat,new_schools_2627,new_premium_2627,new_school_names
+Z13,"Arabian Ranches, Mudon, Majan & Al Barari",Arabian Ranches/Mudon,25.06,55.295,4,8274.0,2,2587.0,6.6,70.1,False,20750.0,20.8,110672.0,1522.0,43776.0,48621.0,16.92,1,0,Ash Mount School
+Z15,"Jebel Ali, Al Furjan & Discovery Gardens",Al Furjan/Jebel Ali,25.025,55.14,9,15294.0,2,1815.0,29.4,0.0,False,12298.0,7.0,63414.0,1812.0,11700.0,20432.0,6.45,0,0,
+Z14,"Town Square, Damac Lagoons & Al Yelayiss",Town Square/Damac Lagoons,25.0,55.29,1,1042.0,1,1042.0,20.4,0.0,False,7201.0,31.6,92391.0,1528.0,8241.0,16869.0,7.91,1,1,Dubai International Academy Town Square
+Z11,"Silicon Oasis, Academic City & International City",Silicon Oasis/Academic City,25.125,55.385,15,26876.0,6,13144.0,10.0,34.1,False,5587.0,1.9,45158.0,1030.0,5509.0,5509.0,0.42,0,0,
+Z10,"Mirdif, Al Warqa & Al Mizhar",Mirdif/Al Warqa,25.215,55.435,33,57199.0,3,2674.0,6.3,0.0,False,72.0,24.2,80000.0,866.0,0.0,0.0,0.0,0,0,
+Z09,"Al Qusais, Al Nahda & Muhaisnah",Al Qusais/Muhaisnah,25.278,55.385,47,77969.0,0,0.0,,,False,43.0,9.8,102975.0,1381.0,0.0,0.0,0.0,0,0,
+Z16,"Dubai South, Expo City & DIP",Dubai South/Expo City,24.95,55.18,3,5125.0,1,1774.0,13.0,0.0,False,18981.0,14.3,65257.0,1584.0,32105.0,36353.0,18.1,0,0,
+Z01,"Al Barsha South, JVC & Arjan",Al Barsha South/JVC,25.065,55.215,15,26980.0,10,14264.0,17.1,20.6,True,19746.0,3.3,64919.0,1551.0,25677.0,29988.0,1.8,1,1,Harrow International School Dubai
+Z06,"Downtown, Business Bay & Al Wasl",Downtown/Business Bay,25.2,55.268,8,10257.0,4,4758.0,24.2,0.0,False,12177.0,8.4,107524.0,2520.0,18066.0,25760.0,3.8,0,0,
+Z08,"Deira, Bur Dubai & Karama",Deira/Bur Dubai,25.262,55.3,9,6675.0,0,0.0,,,False,7656.0,10.5,101255.0,2925.0,8380.0,10813.0,16.76,1,0,Ambassador International Academy
+Z07,"Oud Metha, Healthcare City & Al Jaddaf",Oud Metha/Al Jaddaf,25.228,55.322,22,54308.0,3,6000.0,12.3,33.9,True,6328.0,12.4,111801.0,2311.0,6350.0,11563.0,1.06,0,0,
+Z02,"Sports City, Motor City & Damac Hills",Sports City/Motor City,25.035,55.245,8,12839.0,4,5969.0,21.5,42.9,False,13090.0,4.3,61343.0,1497.0,26956.0,28291.0,4.52,1,1,Queen Elizabeth's School Dubai Sports City
+Z03,"Marina, JLT, Palm & Emirates Hills",Marina/Emirates Hills,25.065,55.158,8,11803.0,6,8989.0,7.3,67.8,False,8993.0,16.9,131793.0,2144.0,7300.0,9739.0,0.81,0,0,
+Z12,"Meydan, MBR City & Nad Al Sheba",Meydan/Nad Al Sheba,25.16,55.315,4,4435.0,3,4338.0,16.8,0.0,False,5222.0,5.8,80415.0,2655.0,9358.0,16093.0,2.16,1,1,Rugby School Dubai
+Z04,"Al Barsha, Al Sufouh & Dubai Hills",Al Barsha/Dubai Hills,25.105,55.215,20,42515.0,12,23782.0,6.5,48.6,False,3754.0,16.1,122140.0,2300.0,3873.0,4363.0,0.16,0,0,
+Z05,"Jumeirah, Umm Suqeim & Al Quoz",Jumeirah/Umm Suqeim,25.165,55.235,19,25686.0,6,7170.0,11.6,30.9,False,228.0,20.0,160000.0,2884.0,236.0,236.0,0.03,1,1,The Scholars School
